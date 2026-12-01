@@ -1,0 +1,101 @@
+{
+ "id": "burton-m",
+ "checked": "2026-12",
+ "chartYear": "2026",
+ "sources": [
+  {
+   "label": "Official Burton Size Guide: Tops, Shirts, T-Shirts, Polos, Sweatshirts and Hoodies (chest) + Casual Trousers & Shorts (waist), cm",
+   "url": "https://www.burton.co.uk/pages/informational/size-guide"
+  }
+ ],
+ "rows": [
+  {
+   "label": "XS",
+   "chest": 86,
+   "waist": [
+    69,
+    72
+   ],
+   "_in": {
+    "chest": "34",
+    "waist": "27-28"
+   }
+  },
+  {
+   "label": "S",
+   "chest": [
+    91,
+    96.5
+   ],
+   "waist": [
+    79,
+    82
+   ],
+   "_in": {
+    "chest": "36-38",
+    "waist": "31-32"
+   }
+  },
+  {
+   "label": "M",
+   "chest": [
+    101,
+    107
+   ],
+   "waist": [
+    89,
+    92
+   ],
+   "_in": {
+    "chest": "40-42",
+    "waist": "35-36"
+   }
+  },
+  {
+   "label": "L",
+   "chest": [
+    112,
+    117
+   ],
+   "waist": [
+    99,
+    102
+   ],
+   "_in": {
+    "chest": "44-46",
+    "waist": "39-40"
+   }
+  },
+  {
+   "label": "XL",
+   "chest": [
+    122,
+    127
+   ],
+   "waist": [
+    109,
+    112
+   ],
+   "_in": {
+    "chest": "48-50",
+    "waist": "43-44"
+   }
+  },
+  {
+   "label": "2XL",
+   "chest": [
+    132,
+    137
+   ],
+   "waist": [
+    119,
+    122
+   ],
+   "_in": {
+    "chest": "52-54",
+    "waist": "47-48"
+   }
+  }
+ ],
+ "audit": "Old /size-guide 404s; guide is /pages/informational/size-guide. Chest from the Tops chart (XS-2XL, cm printed; XS is a single 86 cm / 34 in, other sizes are ranges), waist from the Casual Trousers & Shorts chart keyed on the same letters (that chart prints XXL where Tops prints 2XL; treated as the same size). Inches kept in _in. Old chest/waist far too small for M up: M 96/82 -> 101-107/89-92; XL 108/94 -> 122-127/109-112; XXL 115/101 -> 2XL 132-137/119-122. UK/US/EU removed: the tops chart prints letters only (the 34-46 numbers belong to the Suit Jacket chart). Duplicate of burton-menswear-m (same brand, same guide)."
+}

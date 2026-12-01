@@ -45,7 +45,7 @@ const CONFIG = {
   DEMO_MODE: false,
 };
 const GOOGLE_READY = /\.apps\.googleusercontent\.com$/.test(CONFIG.GOOGLE_CLIENT_ID);
-export const APP_VERSION = "v1.5.27";
+export const APP_VERSION = "v1.5.28";
 
 // ─── URL AUDIT REPORT (2026-03) ─────────────────────────────────────────────
 // Systematic review of all size chart source URLs. Network fetch not possible
@@ -3311,6 +3311,7 @@ const MEN_BRANDS = [
     sources:[{label:"Official size chart",url:"https://mckennaman.com/pages/calvin-klein",checked:"2026-03"}],
     notes:"US sizing. Modern, minimal American cut. Slim Fit range is genuinely slim. Underwear sizing separate and uses waist measurement.", fit:"Modern slim American fit",
     inconsistencyWarning:false, genericData:false, confidence:84,
+    auditFlag:"No official body chart: Calvin Klein UK's men's size guide (Dec 2026) gives only a size conversion for tops (XS = EU 44 = UK/US 34, as stored) with no chest or waist measurements, so these figures are unverified. Body numbers are printed only for shirts (by collar), tailoring, bottoms and plus sizes.", verifiedBy:"unverified",
     sizes:[
       {label:"XS",uk:"34",us:"XS",eu:"44",chest:90,waist:76},
       {label:"S",uk:"36",us:"S",eu:"46",chest:95,waist:81},
@@ -3876,18 +3877,22 @@ const MEN_BRANDS = [
 ],
   },
   {
-    id:"castore-m", name:"Castore", origin:"UK", tier:"sports", lastVerified:"2026-02",
-    sources:[{label:"Official size guide",url:"https://castore.com/pages/size-guide",checked:"2026-02"}],
+    id:"castore-m", name:"Castore", origin:"UK", tier:"sports", lastVerified:"2026-12",
+    sources:[{label:"Official Castore Size Guide, Men's (Body Measurements), cm",url:"https://castore.com/pages/size-guide",checked:"2026-12"}],
     notes:"UK premium technical sportswear. UK sizing. Engineering-first philosophy — very slim, performance-oriented. Endorsed by major sports clubs. Compression items run 1–2 sizes small. Size up.",
     fit:"Performance slim — size UP 1 from UK size", inconsistencyWarning:false, confidence:75,
+    verifiedBy:"official-page",
     sizes:[
-      {label:"XS",uk:"34",us:"XS",eu:"44",chest:84,waist:69},
-      {label:"S",uk:"36",us:"S",eu:"46",chest:88,waist:73},
-      {label:"M",uk:"38",us:"M",eu:"48",chest:92,waist:77},
-      {label:"L",uk:"40",us:"L",eu:"50",chest:97,waist:82},
-      {label:"XL",uk:"42",us:"XL",eu:"52",chest:103,waist:88},
-      {label:"XXL",uk:"44",us:"XXL",eu:"54",chest:110,waist:95},
-],
+      {label:"XS",chest:88.5,waist:74.5,hips:88.5,rng:{chest:[86,91],waist:[72,77],hips:[86,91]}},
+      {label:"S",chest:93.5,waist:79.5,hips:93.5,rng:{chest:[91,96],waist:[77,82],hips:[91,96]}},
+      {label:"M",chest:99,waist:85,hips:99,rng:{chest:[96,102],waist:[82,88],hips:[96,102]}},
+      {label:"L",chest:104.5,waist:90.5,hips:104.5,rng:{chest:[102,107],waist:[88,93],hips:[102,107]}},
+      {label:"XL",chest:109.5,waist:95.5,hips:109.5,rng:{chest:[107,112],waist:[93,98],hips:[107,112]}},
+      {label:"2XL",chest:114.5,waist:100,hips:114.5,rng:{chest:[112,117],waist:[98,102],hips:[112,117]}},
+      {label:"3XL",chest:119.5,waist:104.5,hips:119.5,rng:{chest:[117,122],waist:[102,107],hips:[117,122]}},
+      {label:"4XL",chest:124.5,waist:109.5,hips:124.5,rng:{chest:[122,127],waist:[107,112],hips:[122,127]}},
+      {label:"5XL",chest:129.5,waist:114.5,hips:129.5,rng:{chest:[127,132],waist:[112,117],hips:[127,132]}},
+    ],
   },
   {
     id:"jackwills-m", name:"Jack Wills", origin:"UK", tier:"mid", lastVerified:"2026-02",
@@ -3940,6 +3945,7 @@ const MEN_BRANDS = [
     sources:[{label:"Official size guide",url:"https://www.carhartt-wip.com/en_GB/size-guide",checked:"2026-02"}],
     notes:"Carhartt WIP (Work In Progress) is the European streetwear offshoot of US workwear giant Carhartt. EU sizing. Boxy, relaxed streetwear cut — somewhat larger than standard EU. The WIP Detroit jacket is an icon. Very high Depop presence.",
     fit:"Relaxed streetwear EU — runs LARGE, size down", inconsistencyWarning:false, confidence:82,
+    auditFlag:"No official body chart: Carhartt WIP's old size-guide page is gone and product pages give garment measurements only (flat chest width, sleeve and back length), not body sizes (Dec 2026). These figures are unverified; check each listing's own measurements.", verifiedBy:"unverified",
     sizes:[
       {label:"XS",uk:"34",us:"XS",eu:"44",chest:87,waist:72},
       {label:"S",uk:"36",us:"S",eu:"46",chest:93,waist:78},
@@ -4142,17 +4148,18 @@ const MEN_BRANDS = [
     ],
   },
   {
-    id:"champion-m", name:"Champion", origin:"US", tier:"sports", lastVerified:"2026-02",
-    sources:[{label:"Official size guide",url:"https://www.champion.com/pages/size-charts",checked:"2026-02"}],
+    id:"champion-m", name:"Champion", origin:"US", tier:"sports", lastVerified:"2026-12",
+    sources:[{label:"Official Champion size guides (Men's Tops, inches)",url:"https://www.champion.com/pages/size-guides",checked:"2026-12"}],
     notes:"Classic US sportswear/streetwear. US letter sizing. Hoodies, sweatshirts and t-shirts are generously cut American sizing. Performance sportswear runs more true. Huge demand for reverse-weave and logo hoodies on Depop. Size DOWN for fitted look.",
     fit:"Generous US sizing — classic hoodies: consider DOWN one", inconsistencyWarning:false, confidence:82,
+    verifiedBy:"official-page",
     sizes:[
-      {label:"XS",uk:"34–36",us:"XS",eu:"44–46",chest:88,waist:73},
-      {label:"S",uk:"36–38",us:"S",eu:"46–48",chest:93,waist:78},
-      {label:"M",uk:"38–40",us:"M",eu:"48–50",chest:99,waist:84},
-      {label:"L",uk:"40–42",us:"L",eu:"50–52",chest:105,waist:90},
-      {label:"XL",uk:"42–44",us:"XL",eu:"52–54",chest:111,waist:97},
-      {label:"XXL",uk:"44–46",us:"XXL",eu:"54–56",chest:118,waist:104},
+      {label:"XS",chest:86.35,waist:73.65,rng:{chest:[81.3,91.4],waist:[71.1,76.2]}},
+      {label:"S",chest:93.95,waist:78.75,rng:{chest:[91.4,96.5],waist:[76.2,81.3]}},
+      {label:"M",chest:100.3,waist:85.1,rng:{chest:[96.5,104.1],waist:[81.3,88.9]}},
+      {label:"L",chest:109.2,waist:94,rng:{chest:[104.1,114.3],waist:[88.9,99.1]}},
+      {label:"XL",chest:119.4,waist:105.45,rng:{chest:[114.3,124.5],waist:[99.1,111.8]}},
+      {label:"2XL",chest:129.55,waist:116.85,rng:{chest:[124.5,134.6],waist:[111.8,121.9]}},
     ],
   },
   {
@@ -4510,17 +4517,18 @@ const MEN_BRANDS = [
 ],
   },
   {
-    id:"burton-m", name:"Burton Menswear", origin:"UK", tier:"mid", lastVerified:"2026-03", chartYear:"2026",
-    sources:[{label:"Official size guide",url:"https://www.burton.co.uk/size-guide",checked:"2026-03"}],
+    id:"burton-m", name:"Burton Menswear", origin:"UK", tier:"mid", lastVerified:"2026-12", chartYear:"2026",
+    sources:[{label:"Official Burton Size Guide: Tops, Shirts, T-Shirts, Polos, Sweatshirts and Hoodies (chest) + Casual Trousers & Shorts (waist), cm",url:"https://www.burton.co.uk/pages/informational/size-guide",checked:"2026-12"}],
     notes:"British high-street menswear brand (now part of ASOS group). UK sizing — regular fit, true to UK chest size. Suits are well-priced and run true to chest/waist. Smart-casual shirts and trousers are reliable and consistent. A great secondhand pick for affordable smart workwear.",
     fit:"True to UK — regular fit", inconsistencyWarning:false, confidence:82,
+    verifiedBy:"official-page",
     sizes:[
-      {label:"XS",uk:"34",us:"XS",eu:"44",chest:86,waist:72},
-      {label:"S",uk:"36",us:"S",eu:"46",chest:90,waist:76},
-      {label:"M",uk:"38",us:"M",eu:"48",chest:96,waist:82},
-      {label:"L",uk:"40",us:"L",eu:"50",chest:102,waist:88},
-      {label:"XL",uk:"42",us:"XL",eu:"52",chest:108,waist:94},
-      {label:"XXL",uk:"44",us:"XXL",eu:"54",chest:115,waist:101},
+      {label:"XS",chest:86,waist:70.5,rng:{waist:[69,72]}},
+      {label:"S",chest:93.75,waist:80.5,rng:{chest:[91,96.5],waist:[79,82]}},
+      {label:"M",chest:104,waist:90.5,rng:{chest:[101,107],waist:[89,92]}},
+      {label:"L",chest:114.5,waist:100.5,rng:{chest:[112,117],waist:[99,102]}},
+      {label:"XL",chest:124.5,waist:110.5,rng:{chest:[122,127],waist:[109,112]}},
+      {label:"2XL",chest:134.5,waist:120.5,rng:{chest:[132,137],waist:[119,122]}},
     ],
   },
   {
@@ -4584,6 +4592,7 @@ const MEN_BRANDS = [
     sources:[{label:"Official size guide",url:"https://www.brutustrimfit.co.uk/size-guide",checked:"2026-03"}],
     notes:"British mod heritage brand famous for its Ben Sherman-rivalling check shirts since 1967. UK sizing — slim mod fit, traditionally cut narrow in the body. Great for slim builds; broader chests should size up. A cult secondhand buy for vintage mod and skinhead style enthusiasts.",
     fit:"Slim mod fit — size up if average to broader build", inconsistencyWarning:true, confidence:80,
+    auditFlag:"Not yet verified: Brutus Trimfit's stored site (brutustrimfit.co.uk, also tried .com) would not load (Dec 2026) and no other official Brutus shop could be found. Figures are from an older, unconfirmed source.", verifiedBy:"unverified",
     sizes:[
       {label:"S",uk:"36",us:"S",eu:"46",chest:88,waist:74},
       {label:"M",uk:"38",us:"M",eu:"48",chest:94,waist:80},
@@ -5227,18 +5236,18 @@ const MEN_BRANDS = [
   },
   // ── 50 additional men's brands added 2026-03 ─────────────────────────────
   {
-    id:"burton-menswear-m", name:"Burton Menswear", origin:"UK", tier:"mid", lastVerified:"2026-03", chartYear:"2026",
-    sources:[{label:"Official size guide",url:"https://www.burton.co.uk/pages/size-guide",checked:"2026-03"}],
+    id:"burton-menswear-m", name:"Burton Menswear", origin:"UK", tier:"mid", lastVerified:"2026-12", chartYear:"2026",
+    sources:[{label:"Official Burton Size Guide: Tops, Shirts, T-Shirts, Polos, Sweatshirts and Hoodies (chest) + Casual Trousers & Shorts (waist), cm",url:"https://www.burton.co.uk/pages/informational/size-guide",checked:"2026-12"}],
     notes:"Classic British menswear institution now online via Debenhams. Reliable UK sizing true to chest. Suits, shirts and occasion wear are their strongpoint. One of the most common menswear brands on Vinted and Depop for suits and smart-casual pieces.",
     fit:"True to UK chest — regular British fit", inconsistencyWarning:false, confidence:87,
+    verifiedBy:"official-page",
     sizes:[
-      {label:"XS",uk:"34",us:"XS",eu:"44",chest:86,waist:72},
-      {label:"S",uk:"36",us:"S",eu:"46",chest:92,waist:76},
-      {label:"M",uk:"38",us:"M",eu:"48",chest:97,waist:81},
-      {label:"L",uk:"40",us:"L",eu:"50",chest:102,waist:86},
-      {label:"XL",uk:"42",us:"XL",eu:"52",chest:107,waist:91},
-      {label:"XXL",uk:"44",us:"XXL",eu:"54",chest:112,waist:97},
-      {label:"3XL",uk:"46",us:"3XL",eu:"56",chest:117,waist:103},
+      {label:"XS",chest:86,waist:70.5,rng:{waist:[69,72]}},
+      {label:"S",chest:93.75,waist:80.5,rng:{chest:[91,96.5],waist:[79,82]}},
+      {label:"M",chest:104,waist:90.5,rng:{chest:[101,107],waist:[89,92]}},
+      {label:"L",chest:114.5,waist:100.5,rng:{chest:[112,117],waist:[99,102]}},
+      {label:"XL",chest:124.5,waist:110.5,rng:{chest:[122,127],waist:[109,112]}},
+      {label:"2XL",chest:134.5,waist:120.5,rng:{chest:[132,137],waist:[119,122]}},
     ],
   },
   {
@@ -5389,6 +5398,7 @@ const MEN_BRANDS = [
     sources:[{label:"Official size guide",url:"https://www.cpcompany.com/en-gb/size-guide",checked:"2026-03"}],
     notes:"Italian premium streetwear brand famous for the Goggle jacket. EU sizing with a relaxed Italian fit. Goggle jackets are among the most sought-after secondhand menswear pieces.",
     fit:"True to EU size — relaxed Italian fit", inconsistencyWarning:false, confidence:84,
+    auditFlag:"Not yet verified: C.P. Company's site shows a Cloudflare bot check before any page, including the size guide, will load (Dec 2026). Figures are from an older, unconfirmed source.", verifiedBy:"unverified",
     sizes:[
       {label:"XS",uk:"34",us:"XS",eu:"44",chest:88,waist:74},
       {label:"S",uk:"36",us:"S",eu:"46",chest:94,waist:80},
@@ -12670,6 +12680,7 @@ function MeasureGuideModal({ gender, onClose }) {
 
 // ─── ABOUT MODAL ─────────────────────────────────────────────────────────────
 const CHANGELOG = [
+  ["v1.5.28","2026-12-01","Data audit, batch 28: Burton (both entries), Castore and Champion men's charts re-checked against the brands' own size guides and corrected (e.g. Burton M is a 101–107 cm chest, not 96–97; Castore M is a 96–102 cm chest, not 92, and now runs XS–5XL with hips; Champion XL is a 114–125 cm chest, not 111). Brutus Trimfit, C.P. Company, Calvin Klein and Carhartt WIP flagged as unverified (site unreachable, bot check, or no official body chart)."],
   ["v1.5.27","2026-11-12","Data audit, batch 27: Belstaff, Ben Sherman, Berghaus, Bershka, Billabong and Brakeburn men's charts re-checked against the brands' own size guides and corrected (e.g. Bershka M is a 99 cm chest, not 92; Ben Sherman M is a 102 cm chest, not 97, and now runs XS–4XL; Berghaus now uses its own chest ranges, M 99–104 cm, instead of a retailer's chart; Belstaff S covers UK 36–38 at a 94–98 cm chest and now runs to 5XL with hips; Billabong XL is a 90–93 cm waist, not 98; Brakeburn uses its own chest ranges, M 97–102 cm). Asket (second entry) and Brothers We Stand flagged as unverified: their own sites give garment measurements only."],
   ["v1.5.26","2026-11-11","Data audit, batch 26: Animal, Arc'teryx and ASICS (both entries) men's charts re-checked against the brands' own size guides and corrected (e.g. Arc'teryx M is a 102 cm chest, not 94, and XL is 119 cm, not 106, with UK and EU sizes from its own chart; ASICS M is a 96–104 cm chest, not 93–94, and now runs S–3XL with hips; Animal M is 96–102 cm, not 97, and now runs XS–4XL). Albam, AMI Paris, Armor Lux and Asket flagged as unverified: their own sites give garment measurements, a size conversion or a picture-only chart, not readable body sizes."],
   ["v1.5.25","2026-11-11","Data audit, batch 25: Wallis, Weird Fish and Wrangler women's charts and the 66°North men's chart re-checked against the brands' own size guides and corrected (e.g. Wallis UK 14 is a 100 cm bust and 108 cm hip, not 96 and 100, and now lists UK 4–24; Weird Fish UK 14 is an 80 cm waist, not 82, and adds UK 20–22; Wrangler women's jeans now follow its own body chart for sizes 22–46, e.g. 28 is a 73.5 cm waist, not 71, with no invented UK sizes; 66°North M is a 102 cm chest, not 98, and adds hips). Vila (conversion image only, inconsistent hip values), Vince (its cm and inch charts disagree) and both A.P.C. men's entries (size conversions only, no body measurements) are flagged as unverified."],
