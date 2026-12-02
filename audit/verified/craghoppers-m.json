@@ -1,0 +1,62 @@
+{
+ "id": "craghoppers-m",
+ "checked": "2026-12",
+ "chartYear": "2026",
+ "sources": [
+  {
+   "label": "Official Craghoppers Sizing Guide (Men, Tops)",
+   "url": "https://www.craghoppers.com/sizing-guides/"
+  }
+ ],
+ "rows": [
+  {
+   "label": "XS",
+   "us": "36",
+   "eu": "46",
+   "chest": 91
+  },
+  {
+   "label": "S",
+   "us": "38",
+   "eu": "48",
+   "chest": 97
+  },
+  {
+   "label": "M",
+   "us": "40",
+   "eu": "50",
+   "chest": 102
+  },
+  {
+   "label": "L",
+   "us": "43",
+   "eu": "52-54",
+   "chest": 109
+  },
+  {
+   "label": "XL",
+   "us": "46",
+   "eu": "56",
+   "chest": 117
+  },
+  {
+   "label": "XXL",
+   "us": "49",
+   "eu": "58",
+   "chest": 124
+  },
+  {
+   "label": "3XL",
+   "us": "52",
+   "eu": "60-62",
+   "chest": 132
+  },
+  {
+   "label": "4XL",
+   "us": "55",
+   "eu": "64",
+   "chest": 140
+  }
+ ],
+ "audit": "Old /size-guides/ 404s; /size-guide redirects to /sizing-guides/. Men > Tops prints XS-4XL with one chest value (inches and cm; printed cm used) plus US, EU and FR rows (US and EU stored). S 91/77 -> 97; M 97/83 -> 102; L 103/89 -> 109; XL 110/96 -> 117; XXL 116/102 -> 124. XS, 3XL, 4XL added. Waist removed: the men's bottoms chart is keyed on waist inches (28-42), not letter sizes, so it can't be matched to these rows. UK removed (not printed; old UK 36-44 were conventions)."
+}

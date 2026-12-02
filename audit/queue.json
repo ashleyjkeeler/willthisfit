@@ -2382,7 +2382,9 @@
   "priority": 2,
   "stored_source": "champion.co.uk",
   "lastVerified": "2026-03",
-  "status": "todo"
+  "status": "verified",
+  "note": "champion.co.uk is parked; champion.com /pages/size-guides Men's Tops (inches converted), same chart as champion-m.",
+  "checked": "2026-12"
  },
  {
   "id": "colorfulstd-m",
@@ -2391,7 +2393,9 @@
   "priority": 2,
   "stored_source": "colorfulstandard.com",
   "lastVerified": "2026-03",
-  "status": "todo"
+  "status": "flagged",
+  "note": "Product-page Size Guide gives garment measurements only; no body chart; /pages/size-guide 404s.",
+  "checked": "2026-12"
  },
  {
   "id": "colorfulstandard-m",
@@ -2400,7 +2404,9 @@
   "priority": 2,
   "stored_source": "colorfulstandard.com",
   "lastVerified": "2026-03",
-  "status": "todo"
+  "status": "flagged",
+  "note": "Product-page Size Guide gives garment measurements only; no body chart; /pages/size-guide 404s.",
+  "checked": "2026-12"
  },
  {
   "id": "columbia-m",
@@ -2409,7 +2415,9 @@
   "priority": 2,
   "stored_source": "outsidersstore.com",
   "lastVerified": "2026-01",
-  "status": "todo"
+  "status": "flagged",
+  "note": "Press & Hold bot check on columbiasportswear.co.uk and columbia.com size pages.",
+  "checked": "2026-12"
  },
  {
   "id": "cottontraders-m",
@@ -2418,7 +2426,9 @@
   "priority": 2,
   "stored_source": "cottontraders.com",
   "lastVerified": "2026-02",
-  "status": "todo"
+  "status": "verified",
+  "note": "Guide moved to /size-chart/mens-size-chart.html; XS-5XL chest/waist cm.",
+  "checked": "2026-12"
  },
  {
   "id": "craghoppers-m",
@@ -2427,7 +2437,9 @@
   "priority": 2,
   "stored_source": "craghoppers.com",
   "lastVerified": "2026-02",
-  "status": "todo"
+  "status": "verified",
+  "note": "Guide moved to /sizing-guides/; Men's Tops XS-4XL chest + US/EU; waist not letter-keyed, omitted.",
+  "checked": "2026-12"
  },
  {
   "id": "crewcloths-m",
@@ -2436,7 +2448,9 @@
   "priority": 2,
   "stored_source": "crewclothing.co.uk",
   "lastVerified": "2026-03",
-  "status": "todo"
+  "status": "verified",
+  "note": "Guide moved to /pages/mens-fit-style-guides; XS-XXL chest/waist cm.",
+  "checked": "2026-12"
  },
  {
   "id": "dare2b-m",
@@ -2445,7 +2459,9 @@
   "priority": 2,
   "stored_source": "dare2b.com",
   "lastVerified": "2026-02",
-  "status": "todo"
+  "status": "verified",
+  "note": "/size-guide/ Mens Jackets/Tops chart XXS-5XL chest + EU; waist omitted (trouser charts disagree).",
+  "checked": "2026-12"
  },
  {
   "id": "debenhams-m",

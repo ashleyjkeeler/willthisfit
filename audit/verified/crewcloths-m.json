@@ -1,0 +1,80 @@
+{
+ "id": "crewcloths-m",
+ "checked": "2026-12",
+ "chartYear": "2026",
+ "sources": [
+  {
+   "label": "Official Crew Clothing Men's Fit and Size Guide (cm)",
+   "url": "https://www.crewclothing.co.uk/pages/mens-fit-style-guides"
+  }
+ ],
+ "rows": [
+  {
+   "label": "XS",
+   "chest": [
+    91,
+    95
+   ],
+   "waist": [
+    71,
+    76
+   ]
+  },
+  {
+   "label": "S",
+   "chest": [
+    96,
+    101
+   ],
+   "waist": [
+    77,
+    83
+   ]
+  },
+  {
+   "label": "M",
+   "chest": [
+    101,
+    105
+   ],
+   "waist": [
+    84,
+    90
+   ]
+  },
+  {
+   "label": "L",
+   "chest": [
+    106,
+    110
+   ],
+   "waist": [
+    91,
+    99
+   ]
+  },
+  {
+   "label": "XL",
+   "chest": [
+    111,
+    116
+   ],
+   "waist": [
+    101,
+    106
+   ]
+  },
+  {
+   "label": "XXL",
+   "chest": [
+    116,
+    122
+   ],
+   "waist": [
+    106,
+    112
+   ]
+  }
+ ],
+ "audit": "Old /size-guide 404s; Size Guides page (/pages/sizeguide) links to Men's Fit & Style Guides, which prints XS-XXL in inches and cm (printed cm used): collar, chest, sleeve, waist ranges. S 90/76 -> 96-101/77-83; M 96/82 -> 101-105/84-90; XL 108/94 -> 111-116/101-106; XXL 115/101 -> 116-122/106-112. XS added; 3XL removed (not in the chart). UK/US/EU removed (not printed; old UK 36-46 were conventions). Collar and sleeve not stored."
+}

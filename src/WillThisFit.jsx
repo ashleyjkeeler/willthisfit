@@ -45,7 +45,7 @@ const CONFIG = {
   DEMO_MODE: false,
 };
 const GOOGLE_READY = /\.apps\.googleusercontent\.com$/.test(CONFIG.GOOGLE_CLIENT_ID);
-export const APP_VERSION = "v1.5.28";
+export const APP_VERSION = "v1.5.29";
 
 // ─── URL AUDIT REPORT (2026-03) ─────────────────────────────────────────────
 // Systematic review of all size chart source URLs. Network fetch not possible
@@ -3564,6 +3564,7 @@ const MEN_BRANDS = [
     sources:[{label:"Official size guide (Outsiders Store UK stockist)",url:"https://www.outsidersstore.com/pages/columbia-size-guide",checked:"2026-03"}],
     notes:"US outdoor brand. Generous American cut designed for layering and movement. XL/XXL run very large vs UK equivalents. Fleece and softshell especially generous. Modern Classic/Relaxed fits larger than Performance.", fit:"Generous American outdoor — XL/XXL much larger than UK",
     inconsistencyWarning:false, genericData:false, confidence:84,
+    auditFlag:"Not yet verified: Columbia's UK site (columbiasportswear.co.uk) and its US size-guide page (columbia.com/t/size-fit) both show a 'Press & Hold' bot check before any chart loads (Dec 2026). The stored figures come from a stockist's copy and are unconfirmed.", verifiedBy:"unverified",
     sizes:[
       {label:"XS",uk:"34",us:"XS",eu:"44",chest:85,waist:71},
       {label:"S",uk:"36",us:"S",eu:"46",chest:93,waist:77},
@@ -4005,31 +4006,40 @@ const MEN_BRANDS = [
     ],
   },
   {
-    id:"dare2b-m", name:"Dare 2b", origin:"UK", tier:"outdoor", lastVerified:"2026-02",
-    sources:[{label:"Official size guide",url:"https://www.dare2b.com/size-guide",checked:"2026-02"}],
+    id:"dare2b-m", name:"Dare 2b", origin:"UK", tier:"outdoor", lastVerified:"2026-12",
+    sources:[{label:"Official Dare 2b Size Guide (Mens Jackets, Body Warmers, Mid Layers, T-Shirts)",url:"https://www.dare2b.com/size-guide/",checked:"2026-12"}],
     notes:"UK affordable outdoor/ski brand. UK chest sizing. Slim technical active cut. Ski jackets have more room for layering; base layers very fitted. Good value finds on Vinted.",
     fit:"Technical active UK cut — ski jackets more generous", inconsistencyWarning:false, confidence:74,
+    verifiedBy:"official-page",
     sizes:[
-      {label:"XS",uk:"34",us:"XS",eu:"44",chest:84,waist:69},
-      {label:"S",uk:"36",us:"S",eu:"46",chest:88,waist:73},
-      {label:"M",uk:"38",us:"M",eu:"48",chest:93,waist:78},
-      {label:"L",uk:"40",us:"L",eu:"50",chest:99,waist:84},
-      {label:"XL",uk:"42",us:"XL",eu:"52",chest:105,waist:90},
-      {label:"XXL",uk:"44",us:"XXL",eu:"54",chest:111,waist:96},
-],
+      {label:"XXS",eu:"44",chest:86},
+      {label:"XS",eu:"46",chest:92},
+      {label:"S",eu:"48",chest:97},
+      {label:"M",eu:"50",chest:102},
+      {label:"L",eu:"52-54",chest:107},
+      {label:"XL",eu:"56",chest:112},
+      {label:"XXL",eu:"58-60",chest:119},
+      {label:"3XL",eu:"62",chest:127},
+      {label:"4XL",eu:"64",chest:135},
+      {label:"5XL",eu:"66",chest:142},
+    ],
   },
   {
-    id:"craghoppers-m", name:"Craghoppers", origin:"UK", tier:"outdoor", lastVerified:"2026-02",
-    sources:[{label:"Official size guide",url:"https://www.craghoppers.com/size-guides/",checked:"2026-02"}],
+    id:"craghoppers-m", name:"Craghoppers", origin:"UK", tier:"outdoor", lastVerified:"2026-12",
+    sources:[{label:"Official Craghoppers Sizing Guide (Men, Tops)",url:"https://www.craghoppers.com/sizing-guides/",checked:"2026-12"}],
     notes:"UK expedition and travel wear brand. UK chest sizing. Generously cut for outdoor activity. Very popular with walkers, travellers, and second-hand charity shop shoppers. Technical fabrics age well.",
     fit:"Generous outdoor UK cut — built for movement", inconsistencyWarning:false, confidence:77,
+    verifiedBy:"official-page",
     sizes:[
-      {label:"S",uk:"36",us:"S",eu:"46",chest:91,waist:77},
-      {label:"M",uk:"38",us:"M",eu:"48",chest:97,waist:83},
-      {label:"L",uk:"40",us:"L",eu:"50",chest:103,waist:89},
-      {label:"XL",uk:"42",us:"XL",eu:"52",chest:110,waist:96},
-      {label:"XXL",uk:"44",us:"XXL",eu:"54",chest:116,waist:102},
-],
+      {label:"XS",us:"36",eu:"46",chest:91},
+      {label:"S",us:"38",eu:"48",chest:97},
+      {label:"M",us:"40",eu:"50",chest:102},
+      {label:"L",us:"43",eu:"52-54",chest:109},
+      {label:"XL",us:"46",eu:"56",chest:117},
+      {label:"XXL",us:"49",eu:"58",chest:124},
+      {label:"3XL",us:"52",eu:"60-62",chest:132},
+      {label:"4XL",us:"55",eu:"64",chest:140},
+    ],
   },
   {
     id:"timberland-m", name:"Timberland", origin:"US", tier:"mid", lastVerified:"2026-02",
@@ -4088,17 +4098,21 @@ const MEN_BRANDS = [
 ],
   },
   {
-    id:"cottontraders-m", name:"Cotton Traders", origin:"UK", tier:"mid", lastVerified:"2026-02",
-    sources:[{label:"Official size guide",url:"https://www.cottontraders.com/size-guide",checked:"2026-02"}],
+    id:"cottontraders-m", name:"Cotton Traders", origin:"UK", tier:"mid", lastVerified:"2026-12",
+    sources:[{label:"Official Cotton Traders Men's size guide (body measures, cm)",url:"https://www.cottontraders.com/size-chart/mens-size-chart.html",checked:"2026-12"}],
     notes:"UK catalogue brand popular with 50+ demographic. UK chest sizing. Very generous, relaxed, practical cuts. Highly consistent. Sizes to 5XL — excellent for larger sizing second-hand finds.",
     fit:"Very generous relaxed UK cut — size DOWN", inconsistencyWarning:false, confidence:84,
+    verifiedBy:"official-page",
     sizes:[
-      {label:"S",uk:"36",us:"S",eu:"46",chest:93,waist:78},
-      {label:"M",uk:"38",us:"M",eu:"48",chest:99,waist:84},
-      {label:"L",uk:"40",us:"L",eu:"50",chest:105,waist:90},
-      {label:"XL",uk:"42",us:"XL",eu:"52",chest:112,waist:97},
-      {label:"XXL",uk:"44",us:"XXL",eu:"54",chest:119,waist:104},
-      {label:"3XL",uk:"46",us:"3XL",eu:"56",chest:127,waist:112},
+      {label:"XS",chest:85,waist:71,rng:{chest:[84,86],waist:[68.5,73.5]}},
+      {label:"S",chest:92.5,waist:78.5,rng:{chest:[89,96],waist:[76,81]}},
+      {label:"M",chest:101.5,waist:86.5,rng:{chest:[99,104],waist:[84,89]}},
+      {label:"L",chest:110.25,waist:93.75,rng:{chest:[106.5,114],waist:[91,96.5]}},
+      {label:"XL",chest:120.25,waist:101.5,rng:{chest:[116.5,124],waist:[99,104]}},
+      {label:"2XL",chest:129.5,waist:109.25,rng:{chest:[127,132],waist:[106.5,112]}},
+      {label:"3XL",chest:138.25,waist:118,rng:{chest:[134.5,142],waist:[114,122]}},
+      {label:"4XL",chest:146.75,waist:127.25,rng:{chest:[144,149.5],waist:[124.5,130]}},
+      {label:"5XL",chest:154.5,waist:134.5,rng:{chest:[152,157],waist:[132,137]}},
     ],
   },
   {
@@ -4299,6 +4313,7 @@ const MEN_BRANDS = [
     sources:[{label:"Official size guide",url:"https://colorfulstandard.com/pages/size-guide",checked:"2026-03"}],
     notes:"Belgian brand making premium GOTS organic cotton essentials in 40+ colours. EU sizing — regular fit, true to size. One of the most consistent sizing brands in sustainable fashion. An exceptional secondhand find: basics barely show wear and the colours are distinctive.",
     fit:"True to EU — regular generous fit", inconsistencyWarning:false, confidence:89,
+    auditFlag:"No official body chart: Colorful Standard (Dec 2026) shows only garment measurements on each product's Size Guide (measured flat across the chest, e.g. Classic Organic Tee M = 52 cm), not body sizes, and its old size-guide page is gone. These figures are unverified, so check the garment measurements on each listing.", verifiedBy:"unverified",
     sizes:[
       {label:"XS",uk:"34",us:"XS",eu:"44",chest:88,waist:74},
       {label:"S",uk:"36",us:"S",eu:"46",chest:94,waist:80},
@@ -4434,17 +4449,18 @@ const MEN_BRANDS = [
     ],
   },
   {
-    id:"crewcloths-m", name:"Crew Clothing", origin:"UK", tier:"mid", lastVerified:"2026-03", chartYear:"2026",
-    sources:[{label:"Official size guide",url:"https://www.crewclothing.co.uk/size-guide",checked:"2026-03"}],
+    id:"crewcloths-m", name:"Crew Clothing", origin:"UK", tier:"mid", lastVerified:"2026-12", chartYear:"2026",
+    sources:[{label:"Official Crew Clothing Men's Fit and Size Guide (cm)",url:"https://www.crewclothing.co.uk/pages/mens-fit-style-guides",checked:"2026-12"}],
     notes:"British coastal casual brand inspired by Oxford rowing culture. UK sizing — relaxed regular fit, particularly in shirts and knitwear. Jeans and chinos true to waist. Quality construction; a popular secondhand choice for classic British casual. Sizes are consistent and reliable.",
     fit:"True to UK — relaxed regular fit", inconsistencyWarning:false, confidence:85,
+    verifiedBy:"official-page",
     sizes:[
-      {label:"S",uk:"36",us:"S",eu:"46",chest:90,waist:76},
-      {label:"M",uk:"38",us:"M",eu:"48",chest:96,waist:82},
-      {label:"L",uk:"40",us:"L",eu:"50",chest:102,waist:88},
-      {label:"XL",uk:"42",us:"XL",eu:"52",chest:108,waist:94},
-      {label:"XXL",uk:"44",us:"XXL",eu:"54",chest:115,waist:101},
-      {label:"3XL",uk:"46",us:"3XL",eu:"56",chest:122,waist:108},
+      {label:"XS",chest:93,waist:73.5,rng:{chest:[91,95],waist:[71,76]}},
+      {label:"S",chest:98.5,waist:80,rng:{chest:[96,101],waist:[77,83]}},
+      {label:"M",chest:103,waist:87,rng:{chest:[101,105],waist:[84,90]}},
+      {label:"L",chest:108,waist:95,rng:{chest:[106,110],waist:[91,99]}},
+      {label:"XL",chest:113.5,waist:103.5,rng:{chest:[111,116],waist:[101,106]}},
+      {label:"XXL",chest:119,waist:109,rng:{chest:[116,122],waist:[106,112]}},
     ],
   },
   {
@@ -5443,6 +5459,7 @@ const MEN_BRANDS = [
     sources:[{label:"Official size guide",url:"https://colorfulstandard.com/pages/size-guide",checked:"2026-03"}],
     notes:"Danish GOTS organic basics brand. Relaxed oversized fit — size down one for a fitted look. Classic Crew and Classic Hood are their hero pieces. Popular secondhand for quality basics that retain colour.",
     fit:"Oversized relaxed — size down one for fitted look", inconsistencyWarning:true, confidence:74,
+    auditFlag:"No official body chart: Colorful Standard (Dec 2026) shows only garment measurements on each product's Size Guide (measured flat across the chest, e.g. Classic Organic Tee M = 52 cm), not body sizes, and its old size-guide page is gone. These figures are unverified, so check the garment measurements on each listing.", verifiedBy:"unverified",
     sizes:[
       {label:"XS",uk:"34",us:"XS",eu:"44",chest:86,waist:71},
       {label:"S",uk:"36",us:"S",eu:"46",chest:91,waist:76},
@@ -5799,17 +5816,18 @@ const MEN_BRANDS = [
     ],
   },
   {
-    id:"champion-reverse-m", name:"Champion", origin:"US", tier:"mid", lastVerified:"2026-03", chartYear:"2026",
-    sources:[{label:"Official size guide",url:"https://www.champion.co.uk/pages/size-guide",checked:"2026-03"}],
+    id:"champion-reverse-m", name:"Champion", origin:"US", tier:"mid", lastVerified:"2026-12", chartYear:"2026",
+    sources:[{label:"Official Champion size guides (Men's Tops, inches)",url:"https://www.champion.com/pages/size-guides",checked:"2026-12"}],
     notes:"American sportswear brand, originator of the reverse weave hoodie. US sizing — relaxed American athletic fit. Reverse weave range runs true to size. Very popular secondhand; vintage Champion is especially sought after.",
     fit:"Relaxed American athletic fit — true to US size", inconsistencyWarning:false, confidence:83,
+    verifiedBy:"official-page",
     sizes:[
-      {label:"XS",uk:"34",us:"XS",eu:"44",chest:88,waist:74},
-      {label:"S",uk:"36",us:"S",eu:"46",chest:94,waist:80},
-      {label:"M",uk:"38",us:"M",eu:"48",chest:100,waist:86},
-      {label:"L",uk:"40",us:"L",eu:"50",chest:106,waist:92},
-      {label:"XL",uk:"42",us:"XL",eu:"52",chest:112,waist:98},
-      {label:"XXL",uk:"44",us:"XXL",eu:"54",chest:118,waist:104},
+      {label:"XS",chest:86.35,waist:73.65,rng:{chest:[81.3,91.4],waist:[71.1,76.2]}},
+      {label:"S",chest:93.95,waist:78.75,rng:{chest:[91.4,96.5],waist:[76.2,81.3]}},
+      {label:"M",chest:100.3,waist:85.1,rng:{chest:[96.5,104.1],waist:[81.3,88.9]}},
+      {label:"L",chest:109.2,waist:94,rng:{chest:[104.1,114.3],waist:[88.9,99.1]}},
+      {label:"XL",chest:119.4,waist:105.45,rng:{chest:[114.3,124.5],waist:[99.1,111.8]}},
+      {label:"2XL",chest:129.55,waist:116.85,rng:{chest:[124.5,134.6],waist:[111.8,121.9]}},
     ],
   },
   {
@@ -12680,6 +12698,7 @@ function MeasureGuideModal({ gender, onClose }) {
 
 // ─── ABOUT MODAL ─────────────────────────────────────────────────────────────
 const CHANGELOG = [
+  ["v1.5.29","2026-12-02","Data audit, batch 29: Champion (reverse weave entry), Cotton Traders, Craghoppers, Crew Clothing and Dare 2b men's charts re-checked against the brands' own size guides and corrected (e.g. Cotton Traders XL is a 116.5–124 cm chest, not 112, and now runs XS–5XL; Craghoppers M is a 102 cm chest, not 97; Crew Clothing M is a 101–105 cm chest, not 96; Dare 2b M is a 102 cm chest, not 93). Colorful Standard (both entries) and Columbia flagged as unverified (garment measurements only, or a bot check)."],
   ["v1.5.28","2026-12-01","Data audit, batch 28: Burton (both entries), Castore and Champion men's charts re-checked against the brands' own size guides and corrected (e.g. Burton M is a 101–107 cm chest, not 96–97; Castore M is a 96–102 cm chest, not 92, and now runs XS–5XL with hips; Champion XL is a 114–125 cm chest, not 111). Brutus Trimfit, C.P. Company, Calvin Klein and Carhartt WIP flagged as unverified (site unreachable, bot check, or no official body chart)."],
   ["v1.5.27","2026-11-12","Data audit, batch 27: Belstaff, Ben Sherman, Berghaus, Bershka, Billabong and Brakeburn men's charts re-checked against the brands' own size guides and corrected (e.g. Bershka M is a 99 cm chest, not 92; Ben Sherman M is a 102 cm chest, not 97, and now runs XS–4XL; Berghaus now uses its own chest ranges, M 99–104 cm, instead of a retailer's chart; Belstaff S covers UK 36–38 at a 94–98 cm chest and now runs to 5XL with hips; Billabong XL is a 90–93 cm waist, not 98; Brakeburn uses its own chest ranges, M 97–102 cm). Asket (second entry) and Brothers We Stand flagged as unverified: their own sites give garment measurements only."],
   ["v1.5.26","2026-11-11","Data audit, batch 26: Animal, Arc'teryx and ASICS (both entries) men's charts re-checked against the brands' own size guides and corrected (e.g. Arc'teryx M is a 102 cm chest, not 94, and XL is 119 cm, not 106, with UK and EU sizes from its own chart; ASICS M is a 96–104 cm chest, not 93–94, and now runs S–3XL with hips; Animal M is 96–102 cm, not 97, and now runs XS–4XL). Albam, AMI Paris, Armor Lux and Asket flagged as unverified: their own sites give garment measurements, a size conversion or a picture-only chart, not readable body sizes."],

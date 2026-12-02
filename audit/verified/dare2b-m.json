@@ -1,0 +1,64 @@
+{
+ "id": "dare2b-m",
+ "checked": "2026-12",
+ "chartYear": "2026",
+ "sources": [
+  {
+   "label": "Official Dare 2b Size Guide (Mens Jackets, Body Warmers, Mid Layers, T-Shirts)",
+   "url": "https://www.dare2b.com/size-guide/"
+  }
+ ],
+ "rows": [
+  {
+   "label": "XXS",
+   "eu": "44",
+   "chest": 86
+  },
+  {
+   "label": "XS",
+   "eu": "46",
+   "chest": 92
+  },
+  {
+   "label": "S",
+   "eu": "48",
+   "chest": 97
+  },
+  {
+   "label": "M",
+   "eu": "50",
+   "chest": 102
+  },
+  {
+   "label": "L",
+   "eu": "52-54",
+   "chest": 107
+  },
+  {
+   "label": "XL",
+   "eu": "56",
+   "chest": 112
+  },
+  {
+   "label": "XXL",
+   "eu": "58-60",
+   "chest": 119
+  },
+  {
+   "label": "3XL",
+   "eu": "62",
+   "chest": 127
+  },
+  {
+   "label": "4XL",
+   "eu": "64",
+   "chest": 135
+  },
+  {
+   "label": "5XL",
+   "eu": "66",
+   "chest": 142
+  }
+ ],
+ "audit": "/size-guide redirects to /size-guide/. Mens Jackets - Body Warmers - Mid Layers - T-Shirts chart: XXS-5XL, one chest value (inches and cm; printed cm used) and EU. XS 84/69 -> 92; M 93/78 -> 102; XL 105/90 -> 112; XXL 111/96 -> 119. XXS and 3XL-5XL added. Waist removed: the men's waist charts are for trousers and give different values for the same letter (e.g. M = 86 cm in the waist-size chart, 84-86 in the stretch-waistband chart), so neither is a tops waist. UK/US removed (not printed)."
+}
