@@ -45,7 +45,7 @@ const CONFIG = {
   DEMO_MODE: false,
 };
 const GOOGLE_READY = /\.apps\.googleusercontent\.com$/.test(CONFIG.GOOGLE_CLIENT_ID);
-export const APP_VERSION = "v1.5.29";
+export const APP_VERSION = "v1.5.30";
 
 // ─── URL AUDIT REPORT (2026-03) ─────────────────────────────────────────────
 // Systematic review of all size chart source URLs. Network fetch not possible
@@ -3532,17 +3532,20 @@ const MEN_BRANDS = [
     ],
   },
   {
-    id:"farah-m", name:"Farah", origin:"UK", tier:"mid", lastVerified:"2026-01",
-    sources:[{label:"Official size guide",url:"https://www.farah.co.uk/size-guide",checked:"2026-01"}],
+    id:"farah-m", name:"Farah", origin:"UK", tier:"mid", lastVerified:"2026-12",
+    sources:[{label:"Official Farah Size Guide (Tops: Chest (Body) cm; Elasticated Waistband Bottoms: Waist (Body) cm)",url:"https://www.farah.co.uk/pages/size-guide",checked:"2026-12"}],
     notes:"Classic British heritage menswear brand founded 1920. UK sizing. Chinos and trousers use waist×leg in inches — highly accurate. Shirts and knitwear run slightly boxy and generous.", fit:"Classic British — chinos use inch waist/leg",
     inconsistencyWarning:false, confidence:78,
+    verifiedBy:"official-page",
     sizes:[
-      {label:"S",uk:"36",us:"S",eu:"46",chest:92,waist:76},
-      {label:"M",uk:"38",us:"M",eu:"48",chest:97,waist:81},
-      {label:"L",uk:"40",us:"L",eu:"50",chest:103,waist:86},
-      {label:"XL",uk:"42",us:"XL",eu:"52",chest:109,waist:92},
-      {label:"XXL",uk:"44",us:"XXL",eu:"54",chest:115,waist:98},
-],
+      {label:"XS",eu:"44",chest:86.5,waist:72,rng:{chest:[84,89],waist:[70,74]}},
+      {label:"S",eu:"46",chest:93,waist:77.5,rng:{chest:[90,96],waist:[75,80]}},
+      {label:"M",eu:"48",chest:100,waist:83.5,rng:{chest:[97,103],waist:[81,86]}},
+      {label:"L",eu:"50",chest:106.5,waist:89,rng:{chest:[104,109],waist:[87,91]}},
+      {label:"XL",eu:"52",chest:112.5,waist:94,rng:{chest:[110,115],waist:[92,96]}},
+      {label:"XXL",eu:"54",chest:118.5,waist:99,rng:{chest:[116,121],waist:[97,101]}},
+      {label:"XXXL",eu:"56",chest:124,rng:{chest:[121,127]}},
+    ],
   },
   {
     id:"lululemon-m", name:"Lululemon", origin:"CA", tier:"sports", lastVerified:"2026-10",
@@ -3760,17 +3763,18 @@ const MEN_BRANDS = [
     ],
   },
   {
-    id:"ellesse-m", name:"Ellesse", origin:"IT", tier:"sports", lastVerified:"2026-01",
-    sources:[{label:"Official size guide",url:"https://www.ellesse.co.uk/en/size-guide",checked:"2026-01"}],
+    id:"ellesse-m", name:"Ellesse", origin:"IT", tier:"sports", lastVerified:"2026-12",
+    sources:[{label:"Official ellesse UK Size Guides (Men's Clothing Size Chart, cm and inches)",url:"https://ellesse.com/pages/size-guides",checked:"2026-12"}],
     notes:"Italian heritage sportswear. EU sizing, slim Italian cut. Tracksuits, polo shirts and anoraks run narrow through the chest — size up if broad. Heritage colourblock pieces especially slim.", fit:"Slim Italian cut — size UP if broad-chested",
     inconsistencyWarning:false, confidence:80,
+    verifiedBy:"official-page",
     sizes:[
-      {label:"XS",uk:"34",us:"XS",eu:"44",chest:85,waist:70},
-      {label:"S",uk:"36",us:"S",eu:"46",chest:89,waist:74},
-      {label:"M",uk:"38",us:"M",eu:"48",chest:94,waist:79},
-      {label:"L",uk:"40",us:"L",eu:"50",chest:100,waist:85},
-      {label:"XL",uk:"42",us:"XL",eu:"52",chest:106,waist:91},
-      {label:"XXL",uk:"44",us:"XXL",eu:"54",chest:113,waist:98},
+      {label:"XS",chest:89,waist:71,rng:{chest:[86.5,91.5]}},
+      {label:"S",chest:94,waist:76,rng:{chest:[91.5,96.5]}},
+      {label:"M",chest:99.25,waist:81,rng:{chest:[96.5,102]}},
+      {label:"L",chest:104.5,waist:86,rng:{chest:[102,107]}},
+      {label:"XL",chest:109.5,waist:91.5,rng:{chest:[107,112]}},
+      {label:"XXL",chest:114.5,waist:96.5,rng:{chest:[112,117]}},
     ],
   },
   {
@@ -3932,6 +3936,7 @@ const MEN_BRANDS = [
     sources:[{label:"Official size guide",url:"https://www.dickies.co.uk/size-guide",checked:"2026-02"}],
     notes:"US workwear heritage brand with strong streetwear crossover. US sizing — generous, boxy American cut. Waist-based sizing for trousers (inches). Very popular on Depop for the skate/workwear aesthetic.",
     fit:"Generous boxy American cut — waist in inches for trousers", inconsistencyWarning:false, confidence:78,
+    auditFlag:"No official body chart: Dickies' UK store (dickies.eu/en-gb; the stored dickies.co.uk is an unrelated marine company) gives garment measurements only on product pages, e.g. Regular T-Shirts M = 53–55 cm across the chest laid flat (Dec 2026), so these body figures are unverified.", verifiedBy:"unverified",
     sizes:[
       {label:"S",uk:"36",us:"S",eu:"46",chest:91,waist:76},
       {label:"M",uk:"38",us:"M",eu:"48",chest:97,waist:82},
@@ -4401,18 +4406,33 @@ const MEN_BRANDS = [
     ],
   },
   {
-    id:"dockers-m", name:"Dockers", origin:"US", tier:"mid", lastVerified:"2026-03", chartYear:"2026",
-    sources:[{label:"Official size guide",url:"https://www.dockers.com/GB/en_GB/size-guide",checked:"2026-03"}],
+    id:"dockers-m", name:"Dockers", origin:"US", tier:"mid", lastVerified:"2026-12", chartYear:"2026",
+    sources:[{label:"Official Dockers UK size guide (Bottom Waist Sizes, body measurements, cm) on the Original Chino Slim Fit product page",url:"https://uk.dockers.com/products/mens-slim-fit-original-chino-pants-a48620001",checked:"2026-12"}],
     notes:"Levi's offshoot brand, the inventor of the khaki chino. Waist/inseam sizing in inches — true to measurement, generous American cut. The Alpha stretch chino runs slightly slimmer than the Classic; choose accordingly. A versatile secondhand buy — barely-worn chinos appear frequently at good prices.",
     fit:"True to inch waist — generous American cut", inconsistencyWarning:false, confidence:85,
+    verifiedBy:"official-page",
     sizes:[
-      {label:"W28",uk:"28",us:"28",eu:"38",chest:null,waist:71},
-      {label:"W30",uk:"30",us:"30",eu:"40",chest:null,waist:76},
-      {label:"W32",uk:"32",us:"32",eu:"42",chest:null,waist:81},
-      {label:"W34",uk:"34",us:"34",eu:"44",chest:null,waist:86},
-      {label:"W36",uk:"36",us:"36",eu:"46",chest:null,waist:91},
-      {label:"W38",uk:"38",us:"38",eu:"48",chest:null,waist:97},
-      {label:"W40",uk:"40",us:"40",eu:"50",chest:null,waist:102},
+      {label:"W28",eu:"44/46",waist:71.75,hips:86.75,rng:{waist:[70.5,73],hips:[85.5,88]}},
+      {label:"W29",eu:"44/46",waist:74.25,hips:89.75,rng:{waist:[73,75.5],hips:[88.5,91]}},
+      {label:"W30",eu:"46/48",waist:76.75,hips:92.25,rng:{waist:[75.5,78],hips:[91,93.5]}},
+      {label:"W31",eu:"46/48",waist:79.25,hips:94.75,rng:{waist:[78,80.5],hips:[93.5,96]}},
+      {label:"W32",eu:"48/50",waist:81.75,hips:97.25,rng:{waist:[80.5,83],hips:[96,98.5]}},
+      {label:"W33",eu:"48/50",waist:84.5,hips:99.5,rng:{waist:[83,86],hips:[98.5,100.5]}},
+      {label:"W34",eu:"50",waist:86.75,hips:101.75,rng:{waist:[85.5,88],hips:[100.5,103]}},
+      {label:"W35",eu:"50",waist:89.5,hips:104,rng:{waist:[88,91],hips:[103,105]}},
+      {label:"W36",eu:"52",waist:92,hips:106.25,rng:{waist:[91,93],hips:[105,107.5]}},
+      {label:"W38",eu:"54",waist:97.25,hips:109,rng:{waist:[96,98.5],hips:[107.5,110.5]}},
+      {label:"W40",eu:"56",waist:102.25,hips:112,rng:{waist:[101,103.5],hips:[110.5,113.5]}},
+      {label:"W42",eu:"58",waist:107.25,hips:115.25,rng:{waist:[106,108.5],hips:[113.5,117]}},
+      {label:"W44",eu:"60",waist:112.25,hips:118.5,rng:{waist:[111,113.5],hips:[117,120]}},
+      {label:"W46",waist:117.25,hips:131.5,rng:{waist:[116,118.5],hips:[130,133]}},
+      {label:"W48",waist:122.75,hips:135.25,rng:{waist:[121.5,124],hips:[134,136.5]}},
+      {label:"W50",waist:127.75,hips:139.25,rng:{waist:[126.5,129],hips:[138,140.5]}},
+      {label:"W52",waist:132.75,hips:142.75,rng:{waist:[131.5,134],hips:[141.5,144]}},
+      {label:"W54",waist:137.75,hips:146.75,rng:{waist:[136.5,139],hips:[145.5,148]}},
+      {label:"W56",waist:142.75,hips:150.5,rng:{waist:[141.5,144],hips:[149,152]}},
+      {label:"W58",waist:147.75,hips:154.25,rng:{waist:[146.5,149],hips:[153,155.5]}},
+      {label:"W60",waist:153.25,hips:158.25,rng:{waist:[152,154.5],hips:[157,159.5]}},
     ],
   },
   {
@@ -4590,17 +4610,19 @@ const MEN_BRANDS = [
     ],
   },
   {
-    id:"drykorn-m", name:"Drykorn", origin:"DE", tier:"premium", lastVerified:"2026-03", chartYear:"2026",
-    sources:[{label:"Official size guide",url:"https://www.drykorn.com/en-gb/size-guide",checked:"2026-03"}],
+    id:"drykorn-m", name:"Drykorn", origin:"DE", tier:"premium", lastVerified:"2026-12", chartYear:"2026",
+    sources:[{label:"Official DRYKORN Size Chart (Men, Tops, cm)",url:"https://drykorn.com/en-gb/service/size-chart/",checked:"2026-12"}],
     notes:"German premium brand with a European slim-smart aesthetic. EU sizing — runs slim, particularly in shirts and blazers. Blazers are cut narrow in the shoulder and slim through the body. Size up two EU sizes vs UK chest (e.g. UK 40\" = EU 50 in Drykorn for a comfortable fit). Excellent quality secondhand buy for smart-casual.",
     fit:"Slim German cut — size up 1–2 EU sizes vs UK chest", inconsistencyWarning:true, confidence:82,
+    verifiedBy:"official-page",
     sizes:[
-      {label:"XS",uk:"34",us:"XS",eu:"44",chest:84,waist:70},
-      {label:"S",uk:"36",us:"S",eu:"46",chest:90,waist:76},
-      {label:"M",uk:"38",us:"M",eu:"48",chest:95,waist:81},
-      {label:"L",uk:"40",us:"L",eu:"50",chest:100,waist:86},
-      {label:"XL",uk:"42",us:"XL",eu:"52",chest:106,waist:92},
-      {label:"XXL",uk:"44",us:"XXL",eu:"54",chest:112,waist:98},
+      {label:"XS",eu:"44",chest:92},
+      {label:"S",eu:"46",chest:98.5},
+      {label:"M",eu:"48",chest:101.5},
+      {label:"L",eu:"50",chest:105.5},
+      {label:"XL",eu:"52",chest:109.5},
+      {label:"XXL",eu:"54",chest:114},
+      {label:"XXXL",eu:"56",chest:118},
     ],
   },
   {
@@ -4960,6 +4982,7 @@ const MEN_BRANDS = [
     sources:[{label:"Official size guide",url:"https://www.debenhams.com/pages/size-guide",checked:"2026-03"}],
     notes:"Former British department store brand, now online-only. Own-brand labels (Red Herring, Maine, Hammond & Co) all follow UK sizing and run true to size with a classic relaxed fit. A common secondhand find — Debenhams suit pieces and shirts frequently appear on Vinted at low prices.",
     fit:"True to UK — classic relaxed fit", inconsistencyWarning:false, confidence:70,
+    auditFlag:"Unverified: Debenhams (now an online marketplace) has no size guide on its own site (Dec 2026). The stored /pages/size-guide and /size-guide both 404, the FAQ has no size section, and own-brand product pages (e.g. Maine) show no size chart. Figures are from an older, unconfirmed source.", verifiedBy:"unverified",
     sizes:[
       {label:"S",uk:"36",us:"S",eu:"46",chest:91,waist:76},
       {label:"M",uk:"38",us:"M",eu:"48",chest:97,waist:82},
@@ -5718,15 +5741,19 @@ const MEN_BRANDS = [
     ],
   },
   {
-    id:"drakes-london-m", name:"Drake's London", origin:"UK", tier:"premium", lastVerified:"2026-03", chartYear:"2026",
-    sources:[{label:"Official size guide",url:"https://www.drakes.com/pages/size-guide",checked:"2026-03"}],
+    id:"drakes-london-m", name:"Drake's London", origin:"UK", tier:"premium", lastVerified:"2026-12", chartYear:"2026",
+    sources:[{label:"Official Drake's Size Guide (Body measurements, cm; Size conversion for EU)",url:"https://www.drakes.com/pages/size-guide",checked:"2026-12"}],
     notes:"British luxury heritage brand known for the finest ties, shirts and knitwear. UK sizing — classic tailored fit true to size. An elite secondhand find; pieces are timeless and quality is exceptional.",
     fit:"True to UK size — classic tailored fit", inconsistencyWarning:false, confidence:82,
+    verifiedBy:"official-page",
     sizes:[
-      {label:"S",uk:"36",us:"S",eu:"46",chest:92,waist:78},
-      {label:"M",uk:"38",us:"M",eu:"48",chest:98,waist:84},
-      {label:"L",uk:"40",us:"L",eu:"50",chest:104,waist:90},
-      {label:"XL",uk:"42",us:"XL",eu:"52",chest:110,waist:96},
+      {label:"XS",uk:"32",us:"32",eu:"42",chest:81.5,waist:67,hips:75},
+      {label:"S",uk:"34",us:"34",eu:"44",chest:86.5,waist:72,hips:80},
+      {label:"M",uk:"38",us:"38",eu:"48",chest:96.5,waist:82,hips:90},
+      {label:"L",uk:"42",us:"42",eu:"52",chest:106.5,waist:92,hips:100},
+      {label:"XL",uk:"46",us:"46",eu:"56",chest:116.5,waist:102,hips:110},
+      {label:"2XL",uk:"50",us:"50",eu:"60",chest:126.5,waist:112,hips:120},
+      {label:"3XL",uk:"54",us:"54",chest:136.5,waist:122,hips:130},
     ],
   },
   {
@@ -5835,6 +5862,7 @@ const MEN_BRANDS = [
     sources:[{label:"Official size guide",url:"https://www.fila.co.uk/pages/size-guide",checked:"2026-03"}],
     notes:"Italian heritage sports brand. EU sizing for clothing — track tops and training wear run slightly generous in the body. Retro sportswear pieces are very popular secondhand.",
     fit:"Slightly generous EU fit — true to chest for retro pieces", inconsistencyWarning:false, confidence:81,
+    auditFlag:"Not yet verified: Fila UK's old /pages/size-guide 404s and its product pages show the men's size guide as a picture only, with no readable table (Dec 2026). Figures are from an older, unconfirmed source.", verifiedBy:"unverified",
     sizes:[
       {label:"XS",uk:"34",us:"XS",eu:"44",chest:88,waist:74},
       {label:"S",uk:"36",us:"S",eu:"46",chest:94,waist:80},
@@ -12698,6 +12726,7 @@ function MeasureGuideModal({ gender, onClose }) {
 
 // ─── ABOUT MODAL ─────────────────────────────────────────────────────────────
 const CHANGELOG = [
+  ["v1.5.30","2026-12-03","Data audit, batch 30: Dockers, Drake's, Drykorn, Ellesse and Farah men's charts re-checked against the brands' own size guides and corrected (e.g. Drake's L is UK 42 at a 106.5 cm chest, not UK 40 at 104; Dockers W28 is EU 44/46, not 38, with a 70.5–73 cm waist, and now runs W28–W60 with seat; Ellesse M is a 96.5–102 cm chest, not 94; Farah M is a 97–103 cm chest, not 97, and now runs XS–XXXL; Drykorn M is a 101.5 cm chest, not 95). Debenhams (no size guide on its own site), Dickies (garment measurements only) and Fila (picture-only chart) flagged as unverified."],
   ["v1.5.29","2026-12-02","Data audit, batch 29: Champion (reverse weave entry), Cotton Traders, Craghoppers, Crew Clothing and Dare 2b men's charts re-checked against the brands' own size guides and corrected (e.g. Cotton Traders XL is a 116.5–124 cm chest, not 112, and now runs XS–5XL; Craghoppers M is a 102 cm chest, not 97; Crew Clothing M is a 101–105 cm chest, not 96; Dare 2b M is a 102 cm chest, not 93). Colorful Standard (both entries) and Columbia flagged as unverified (garment measurements only, or a bot check)."],
   ["v1.5.28","2026-12-01","Data audit, batch 28: Burton (both entries), Castore and Champion men's charts re-checked against the brands' own size guides and corrected (e.g. Burton M is a 101–107 cm chest, not 96–97; Castore M is a 96–102 cm chest, not 92, and now runs XS–5XL with hips; Champion XL is a 114–125 cm chest, not 111). Brutus Trimfit, C.P. Company, Calvin Klein and Carhartt WIP flagged as unverified (site unreachable, bot check, or no official body chart)."],
   ["v1.5.27","2026-11-12","Data audit, batch 27: Belstaff, Ben Sherman, Berghaus, Bershka, Billabong and Brakeburn men's charts re-checked against the brands' own size guides and corrected (e.g. Bershka M is a 99 cm chest, not 92; Ben Sherman M is a 102 cm chest, not 97, and now runs XS–4XL; Berghaus now uses its own chest ranges, M 99–104 cm, instead of a retailer's chart; Belstaff S covers UK 36–38 at a 94–98 cm chest and now runs to 5XL with hips; Billabong XL is a 90–93 cm waist, not 98; Brakeburn uses its own chest ranges, M 97–102 cm). Asket (second entry) and Brothers We Stand flagged as unverified: their own sites give garment measurements only."],

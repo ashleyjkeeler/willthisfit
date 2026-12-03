@@ -1,0 +1,49 @@
+{
+ "id": "drykorn-m",
+ "checked": "2026-12",
+ "chartYear": "2026",
+ "sources": [
+  {
+   "label": "Official DRYKORN Size Chart (Men, Tops, cm)",
+   "url": "https://drykorn.com/en-gb/service/size-chart/"
+  }
+ ],
+ "rows": [
+  {
+   "label": "XS",
+   "eu": "44",
+   "chest": 92
+  },
+  {
+   "label": "S",
+   "eu": "46",
+   "chest": 98.5
+  },
+  {
+   "label": "M",
+   "eu": "48",
+   "chest": 101.5
+  },
+  {
+   "label": "L",
+   "eu": "50",
+   "chest": 105.5
+  },
+  {
+   "label": "XL",
+   "eu": "52",
+   "chest": 109.5
+  },
+  {
+   "label": "XXL",
+   "eu": "54",
+   "chest": 114
+  },
+  {
+   "label": "XXXL",
+   "eu": "56",
+   "chest": 118
+  }
+ ],
+ "audit": "Old /en-gb/size-guide 404s; guide is Service > Size Chart. Men Tops: US size XS-XXXL, EU 44-56, chest cm (decimal commas, e.g. 98,5). XS 84 -> 92; M 95 -> 101.5; XL 106 -> 109.5; XXL 112 -> 114. XXXL added. Waist removed: the men's tops 'Waist (cm)' row (XS 87 to XXXL 112) is larger than the men's bottoms waists for the same letters and the women's chart uses the same word for what is clearly a hip row, so it is ambiguous. UK removed (not printed)."
+}

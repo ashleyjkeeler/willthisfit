@@ -1,0 +1,258 @@
+{
+ "id": "dockers-m",
+ "checked": "2026-12",
+ "chartYear": "2026",
+ "sources": [
+  {
+   "label": "Official Dockers UK size guide (Bottom Waist Sizes, body measurements, cm) on the Original Chino Slim Fit product page",
+   "url": "https://uk.dockers.com/products/mens-slim-fit-original-chino-pants-a48620001"
+  }
+ ],
+ "rows": [
+  {
+   "label": "W28",
+   "eu": "44/46",
+   "waist": [
+    70.5,
+    73
+   ],
+   "hips": [
+    85.5,
+    88
+   ]
+  },
+  {
+   "label": "W29",
+   "eu": "44/46",
+   "waist": [
+    73,
+    75.5
+   ],
+   "hips": [
+    88.5,
+    91
+   ]
+  },
+  {
+   "label": "W30",
+   "eu": "46/48",
+   "waist": [
+    75.5,
+    78
+   ],
+   "hips": [
+    91,
+    93.5
+   ]
+  },
+  {
+   "label": "W31",
+   "eu": "46/48",
+   "waist": [
+    78,
+    80.5
+   ],
+   "hips": [
+    93.5,
+    96
+   ]
+  },
+  {
+   "label": "W32",
+   "eu": "48/50",
+   "waist": [
+    80.5,
+    83
+   ],
+   "hips": [
+    96,
+    98.5
+   ]
+  },
+  {
+   "label": "W33",
+   "eu": "48/50",
+   "waist": [
+    83,
+    86
+   ],
+   "hips": [
+    98.5,
+    100.5
+   ]
+  },
+  {
+   "label": "W34",
+   "eu": "50",
+   "waist": [
+    85.5,
+    88
+   ],
+   "hips": [
+    100.5,
+    103
+   ]
+  },
+  {
+   "label": "W35",
+   "eu": "50",
+   "waist": [
+    88,
+    91
+   ],
+   "hips": [
+    103,
+    105
+   ]
+  },
+  {
+   "label": "W36",
+   "eu": "52",
+   "waist": [
+    91,
+    93
+   ],
+   "hips": [
+    105,
+    107.5
+   ]
+  },
+  {
+   "label": "W38",
+   "eu": "54",
+   "waist": [
+    96,
+    98.5
+   ],
+   "hips": [
+    107.5,
+    110.5
+   ]
+  },
+  {
+   "label": "W40",
+   "eu": "56",
+   "waist": [
+    101,
+    103.5
+   ],
+   "hips": [
+    110.5,
+    113.5
+   ]
+  },
+  {
+   "label": "W42",
+   "eu": "58",
+   "waist": [
+    106,
+    108.5
+   ],
+   "hips": [
+    113.5,
+    117
+   ]
+  },
+  {
+   "label": "W44",
+   "eu": "60",
+   "waist": [
+    111,
+    113.5
+   ],
+   "hips": [
+    117,
+    120
+   ]
+  },
+  {
+   "label": "W46",
+   "waist": [
+    116,
+    118.5
+   ],
+   "hips": [
+    130,
+    133
+   ]
+  },
+  {
+   "label": "W48",
+   "waist": [
+    121.5,
+    124
+   ],
+   "hips": [
+    134,
+    136.5
+   ]
+  },
+  {
+   "label": "W50",
+   "waist": [
+    126.5,
+    129
+   ],
+   "hips": [
+    138,
+    140.5
+   ]
+  },
+  {
+   "label": "W52",
+   "waist": [
+    131.5,
+    134
+   ],
+   "hips": [
+    141.5,
+    144
+   ]
+  },
+  {
+   "label": "W54",
+   "waist": [
+    136.5,
+    139
+   ],
+   "hips": [
+    145.5,
+    148
+   ]
+  },
+  {
+   "label": "W56",
+   "waist": [
+    141.5,
+    144
+   ],
+   "hips": [
+    149,
+    152
+   ]
+  },
+  {
+   "label": "W58",
+   "waist": [
+    146.5,
+    149
+   ],
+   "hips": [
+    153,
+    155.5
+   ]
+  },
+  {
+   "label": "W60",
+   "waist": [
+    152,
+    154.5
+   ],
+   "hips": [
+    157,
+    159.5
+   ]
+  }
+ ],
+ "audit": "Stored dockers.com/GB/en_GB/size-guide now redirects to the US site and 404s; the UK store (uk.dockers.com) shows the guide in each product's Size Guide. Body chart ('Measure 5-7 cm above your belly button'), waist and seat (stored as hips) ranges in cm. W28 71 -> 70.5-73; W32 81 -> 80.5-83; W36 91 -> 91-93; W40 102 -> 101-103.5. Stored EU sizes were wrong (W28 38 -> 44/46; W32 42 -> 48/50; W40 50 -> 56). W29, W31, W33, W35 and W42-W60 added as printed (no EU printed from W46). Hips added. UK/US removed (chart prints the Dockers waist size only). Chart prints overlapping waists for 33 (83-86) and 34 (85.5-88), kept as printed."
+}

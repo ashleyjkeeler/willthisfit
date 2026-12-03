@@ -2470,7 +2470,9 @@
   "priority": 2,
   "stored_source": "debenhams.com",
   "lastVerified": "2026-03",
-  "status": "todo"
+  "status": "flagged",
+  "note": "No size guide on debenhams.com (old URLs 404, FAQ and Maine product page have none).",
+  "checked": "2026-12"
  },
  {
   "id": "dickies-m",
@@ -2479,7 +2481,9 @@
   "priority": 2,
   "stored_source": "dickies.co.uk",
   "lastVerified": "2026-02",
-  "status": "todo"
+  "status": "flagged",
+  "note": "dickies.co.uk is a marine company; UK store dickies.eu/en-gb gives garment (flat chest) measurements only.",
+  "checked": "2026-12"
  },
  {
   "id": "dockers-m",
@@ -2488,7 +2492,9 @@
   "priority": 2,
   "stored_source": "dockers.com",
   "lastVerified": "2026-03",
-  "status": "todo"
+  "status": "verified",
+  "note": "uk.dockers.com product Size Guide, Bottom Waist Sizes body chart W28-W60, waist+seat cm, EU.",
+  "checked": "2026-12"
  },
  {
   "id": "drakes-london-m",
@@ -2497,7 +2503,9 @@
   "priority": 2,
   "stored_source": "drakes.com",
   "lastVerified": "2026-03",
-  "status": "todo"
+  "status": "verified",
+  "note": "/pages/size-guide body measurements, lettered rows XS-3XL, chest/waist/hips cm, UK/US + EU.",
+  "checked": "2026-12"
  },
  {
   "id": "drykorn-m",
@@ -2506,7 +2514,9 @@
   "priority": 2,
   "stored_source": "drykorn.com",
   "lastVerified": "2026-03",
-  "status": "todo"
+  "status": "verified",
+  "note": "/en-gb/service/size-chart/ Men Tops XS-XXXL chest + EU; ambiguous tops 'Waist' row omitted.",
+  "checked": "2026-12"
  },
  {
   "id": "ellesse-m",
@@ -2515,7 +2525,9 @@
   "priority": 2,
   "stored_source": "ellesse.co.uk",
   "lastVerified": "2026-01",
-  "status": "todo"
+  "status": "verified",
+  "note": "ellesse.com (UK, GBP) /pages/size-guides Men's Clothing chart XS-XXL chest range + waist cm.",
+  "checked": "2026-12"
  },
  {
   "id": "farah-m",
@@ -2524,7 +2536,9 @@
   "priority": 2,
   "stored_source": "farah.co.uk",
   "lastVerified": "2026-01",
-  "status": "todo"
+  "status": "verified",
+  "note": "/pages/size-guide Tops chest + EU XS-XXXL; waist from Elasticated Waistband Bottoms XS-XXL.",
+  "checked": "2026-12"
  },
  {
   "id": "fila-heritage-m",
@@ -2533,7 +2547,9 @@
   "priority": 2,
   "stored_source": "fila.co.uk",
   "lastVerified": "2026-03",
-  "status": "todo"
+  "status": "flagged",
+  "note": "fila.co.uk size guide 404s; product-page men's size guide is an image only.",
+  "checked": "2026-12"
  },
  {
   "id": "fila-m",
