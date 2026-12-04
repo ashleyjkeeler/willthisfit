@@ -45,7 +45,7 @@ const CONFIG = {
   DEMO_MODE: false,
 };
 const GOOGLE_READY = /\.apps\.googleusercontent\.com$/.test(CONFIG.GOOGLE_CLIENT_ID);
-export const APP_VERSION = "v1.5.30";
+export const APP_VERSION = "v1.5.31";
 
 // ─── URL AUDIT REPORT (2026-03) ─────────────────────────────────────────────
 // Systematic review of all size chart source URLs. Network fetch not possible
@@ -3435,17 +3435,19 @@ const MEN_BRANDS = [
     ],
   },
   {
-    id:"finisterre-m", name:"Finisterre", origin:"UK", tier:"sustainable", lastVerified:"2026-01",
-    sources:[{label:"Official size guide",url:"https://finisterre.com/pages/size-guide",checked:"2026-01"}],
+    id:"finisterre-m", name:"Finisterre", origin:"UK", tier:"sustainable", lastVerified:"2026-12",
+    sources:[{label:"Official Finisterre Size Guide (Men's Tops & Jackets, body chest/waist, cm)",url:"https://finisterre.com/pages/size-guide",checked:"2026-12"}],
     notes:"Cornish B Corp outdoor brand. Functional, generous cut for layering. UK chest sizing. Designed for cold-water sports and outdoor adventure — slightly large across shoulders for movement.", fit:"Generous outdoor cut — true to large end of size",
     inconsistencyWarning:false, confidence:75,
+    verifiedBy:"official-page",
     sizes:[
-      {label:"S",uk:"36",us:"S",eu:"46",chest:92,waist:78},
-      {label:"M",uk:"38",us:"M",eu:"48",chest:97,waist:83},
-      {label:"L",uk:"40",us:"L",eu:"50",chest:103,waist:89},
-      {label:"XL",uk:"42",us:"XL",eu:"52",chest:109,waist:95},
-      {label:"XXL",uk:"44",us:"XXL",eu:"54",chest:115,waist:101},
-],
+      {label:"XS",chest:88.5,waist:73.5,rng:{chest:[86,91],waist:[71,76]}},
+      {label:"S",chest:93.5,waist:78.5,rng:{chest:[91,96],waist:[76,81]}},
+      {label:"M",chest:98.5,waist:83.5,rng:{chest:[96,101],waist:[81,86]}},
+      {label:"L",chest:103.5,waist:88.5,rng:{chest:[101,106],waist:[86,91]}},
+      {label:"XL",chest:108.5,waist:93.5,rng:{chest:[106,111],waist:[91,96]}},
+      {label:"XXL",chest:113.5,waist:98.5,rng:{chest:[111,116],waist:[96,101]}},
+    ],
   },
   {
     id:"rapanui-m", name:"Rapanui", origin:"UK", tier:"sustainable", lastVerified:"2026-01",
@@ -4153,17 +4155,19 @@ const MEN_BRANDS = [
     ],
   },
   {
-    id:"gstar-m", name:"G-Star Raw", origin:"NL", tier:"premium", lastVerified:"2026-02",
-    sources:[{label:"Official size guide",url:"https://www.g-star.com/en_gb/size-guide",checked:"2026-02"}],
+    id:"gstar-m", name:"G-Star Raw", origin:"NL", tier:"premium", lastVerified:"2026-12",
+    sources:[{label:"Official G-Star RAW size guide (Men, Tops, cm)",url:"https://www.g-star.com/en_gb/size-guide?gender=men&guide=tops&unit=cm",checked:"2026-12"}],
     notes:"Dutch denim brand. EU sizing. Iconic raw denim construction — slim, technical cuts. Jeans use waist inch × inseam sizing. 3D Slim and Skinny jeans are very narrow. Overshirts and jackets run more generously. 887K Vinted listings.",
     fit:"Slim EU cut — jeans: use waist inches and check hip measurement", inconsistencyWarning:false, confidence:83,
+    verifiedBy:"official-page",
     sizes:[
-      {label:"XS",uk:"34",us:"XS",eu:"44",chest:84,waist:70},
-      {label:"S",uk:"36",us:"S",eu:"46",chest:88,waist:74},
-      {label:"M",uk:"38",us:"M",eu:"48",chest:93,waist:79},
-      {label:"L",uk:"40",us:"L",eu:"50",chest:99,waist:85},
-      {label:"XL",uk:"42",us:"XL",eu:"52",chest:105,waist:91},
-      {label:"XXL",uk:"44",us:"XXL",eu:"54",chest:111,waist:97},
+      {label:"XXS",chest:80,waist:66},
+      {label:"XS",chest:86,waist:72},
+      {label:"S",chest:92,waist:78},
+      {label:"M",chest:98,waist:84},
+      {label:"L",chest:104,waist:90},
+      {label:"XL",chest:112,waist:98},
+      {label:"XXL",chest:120,waist:106},
     ],
   },
   {
@@ -4186,6 +4190,7 @@ const MEN_BRANDS = [
     sources:[{label:"Official size guide",url:"https://www.fila.co.uk/size-guide",checked:"2026-02"}],
     notes:"Italian sportswear brand with strong retro heritage. EU sizing. Track jackets and polos run true to EU label. Very popular on Vinted and Depop for vintage and current streetwear. Consistent sizing across main lines.",
     fit:"True to EU label — consistent across ranges", inconsistencyWarning:false, confidence:82,
+    auditFlag:"Unverified: Fila UK's size guide pages 404 (Dec 2026) and the men's product-page size guide is an image (FILA_SIZE_GUIDE_MEN.png) with no readable table, so these chest and waist figures can't be confirmed from the page text.", verifiedBy:"unverified",
     sizes:[
       {label:"XS",uk:"34",us:"XS",eu:"44",chest:86,waist:71},
       {label:"S",uk:"36",us:"S",eu:"46",chest:90,waist:76},
@@ -4224,18 +4229,21 @@ const MEN_BRANDS = [
     ],
   },
   {
-    id:"georgeasda-m", name:"George (ASDA)", origin:"UK", tier:"value", lastVerified:"2026-02",
-    sources:[{label:"Official size guide",url:"https://direct.asda.com/george/size-guide",checked:"2026-02"}],
+    id:"georgeasda-m", name:"George (ASDA)", origin:"UK", tier:"value", lastVerified:"2026-12",
+    sources:[{label:"Official George at ASDA size guide (Men's Clothing, Men's Size Chart, cm) on product pages",url:"https://global.direct.asda.com/george/men/t-shirts/blue-studio-edit-supima-cotton-t-shirt/GEM1441651-23537,default,pd.html",checked:"2026-12"}],
     notes:"ASDA's in-house clothing. UK chest sizing. Very consistent and reliable — true to UK standard. Great value for basics and workwear second-hand. Suits, polo shirts, and knitwear are especially good finds on Vinted.",
     fit:"True to UK — very reliable value sizing", inconsistencyWarning:false, confidence:72,
+    verifiedBy:"official-page",
     sizes:[
-      {label:"S",uk:"36",us:"S",eu:"46",chest:91,waist:76},
-      {label:"M",uk:"38",us:"M",eu:"48",chest:97,waist:82},
-      {label:"L",uk:"40",us:"L",eu:"50",chest:103,waist:88},
-      {label:"XL",uk:"42",us:"XL",eu:"52",chest:109,waist:94},
-      {label:"XXL",uk:"44",us:"XXL",eu:"54",chest:115,waist:100},
-      {label:"3XL",uk:"46",us:"3XL",eu:"56",chest:121,waist:106},
-],
+      {label:"XS",chest:86.5,waist:71.25,rng:{chest:[84,89],waist:[68.5,74]}},
+      {label:"S",chest:94.5,waist:78.5,rng:{chest:[92,97],waist:[76,81]}},
+      {label:"M",chest:101.5,waist:86.5,rng:{chest:[99,104],waist:[84,89]}},
+      {label:"L",chest:109.5,waist:94.5,rng:{chest:[107,112],waist:[92,97]}},
+      {label:"XL",chest:116.5,waist:101.5,rng:{chest:[114,119],waist:[99,104]}},
+      {label:"2XL",chest:124.5,waist:109.5,rng:{chest:[122,127],waist:[107,112]}},
+      {label:"3XL",chest:132.5,waist:116.5,rng:{chest:[130,135],waist:[114,119]}},
+      {label:"4XL",chest:139.5,waist:124.5,rng:{chest:[137,142],waist:[122,127]}},
+    ],
   },
   // ── 50 additional men's brands ────────────────────────────────────────────
   {
@@ -4600,6 +4608,7 @@ const MEN_BRANDS = [
     sources:[{label:"Official size guide",url:"https://www.filippa-k.com/en/size-guide",checked:"2026-03"}],
     notes:"Stockholm luxury minimalist brand. EU sizing — slim Scandinavian cut, especially in tailoring. Knitwear runs true; trousers and blazers run slim through the body. A prestige secondhand find. Quality is exceptional and the aesthetic is timeless.",
     fit:"Slim Scandi cut — size up for tailoring if average UK build", inconsistencyWarning:true, confidence:84,
+    auditFlag:"No official body chart: Filippa K UK (Dec 2026) publishes a size conversion only, and product pages give garment measurements (e.g. ½ chest), not body sizes, so these figures are unverified. Note the official conversion puts XS at EU 42 / UK 32, S at EU 44–46 / UK 34–36, M at EU 48 / UK 38 and L at EU 50–52 / UK 40–42, not the one-to-one EU/UK sizes stored.", verifiedBy:"unverified",
     sizes:[
       {label:"XS",uk:"34",us:"XS",eu:"44",chest:84,waist:70},
       {label:"S",uk:"36",us:"S",eu:"46",chest:90,waist:76},
@@ -4881,6 +4890,7 @@ const MEN_BRANDS = [
     sources:[{label:"Official size guide",url:"https://www.folkclothing.com/pages/size-guide",checked:"2026-03"}],
     notes:"London independent menswear brand with a distinct anti-trend aesthetic. UK sizing — relaxed generous proportions, especially in outerwear and knitwear. Shirts are longer and boxier than most brands. A cult Depop brand with a loyal following; specific pieces can be hard to find and sell at a premium secondhand.",
     fit:"True to UK — relaxed boxy generous fit", inconsistencyWarning:false, confidence:82,
+    auditFlag:"No official body chart: Folk (Dec 2026) has no size-guide page (the old URL redirects to the homepage) and its product pages give garment measurements only (e.g. a tee's chest 50 cm flat for XS). Current tops are sold in XS–XXL, not the stored sizes 1–5. These figures are unverified.", verifiedBy:"unverified",
     sizes:[
       {label:"1",uk:"34–36",us:"XS–S",eu:"44–46",chest:88,waist:74},
       {label:"2",uk:"36–38",us:"S–M",eu:"46–48",chest:94,waist:80},
@@ -5034,17 +5044,21 @@ const MEN_BRANDS = [
     ],
   },
   {
-    id:"gabicci-m", name:"Gabicci", origin:"UK", tier:"mid", lastVerified:"2026-03", chartYear:"2026",
-    sources:[{label:"Official size guide",url:"https://www.gabicci.com/pages/size-guide",checked:"2026-03"}],
+    id:"gabicci-m", name:"Gabicci", origin:"UK", tier:"mid", lastVerified:"2026-12", chartYear:"2026",
+    sources:[{label:"Official Gabicci Heritage Size Guide (To Fit Chest Size, inches)",url:"https://gabicci.com/pages/heritage-size-guide",checked:"2026-12"},{label:"Official Gabicci Vintage Size Guide (To Fit Chest Size, inches)",url:"https://gabicci.com/pages/vintage-size-guide",checked:"2026-12"}],
     notes:"British retro menswear brand with a strong Mod and Northern Soul following. UK sizing — regular to slightly generous fit. The classic knitted polo shirt is their signature piece; true to UK chest. A cult secondhand brand: specific knit designs are highly collectible and sell quickly.",
     fit:"True to UK — regular generous fit", inconsistencyWarning:false, confidence:73,
+    verifiedBy:"official-page",
     sizes:[
-      {label:"S",uk:"36",us:"S",eu:"46",chest:91,waist:77},
-      {label:"M",uk:"38",us:"M",eu:"48",chest:97,waist:83},
-      {label:"L",uk:"40",us:"L",eu:"50",chest:103,waist:89},
-      {label:"XL",uk:"42",us:"XL",eu:"52",chest:109,waist:95},
-      {label:"XXL",uk:"44",us:"XXL",eu:"54",chest:115,waist:101},
-],
+      {label:"S",chest:96.5},
+      {label:"M",chest:101.6},
+      {label:"L",chest:106.7},
+      {label:"XL",chest:111.8},
+      {label:"2XL",chest:116.8},
+      {label:"3XL",chest:121.9},
+      {label:"4XL",chest:127},
+      {label:"5XL",chest:132.1},
+    ],
   },
   {
     id:"asicsm2-m", name:"Asics (Men)", origin:"JP", tier:"sports", lastVerified:"2026-11", chartYear:"2026",
@@ -5623,6 +5637,7 @@ const MEN_BRANDS = [
     sources:[{label:"Official size guide",url:"https://foret.com/pages/size-guide",checked:"2026-03"}],
     notes:"Copenhagen brand combining outdoor functionality with Scandinavian aesthetics. EU sizing — regular fit true to size. Premium fabrics including merino wool and recycled materials. Excellent secondhand find.",
     fit:"True to EU size — regular Scandi fit", inconsistencyWarning:false, confidence:81,
+    auditFlag:"Unverified: the stored foret.com is an unrelated French forestry-investment site. Forét's own site (foretstudio.dk) links to a size guide that returns 404, and its product pages show no size chart (Dec 2026), so these figures can't be confirmed.", verifiedBy:"unverified",
     sizes:[
       {label:"XS",uk:"34",us:"XS",eu:"44",chest:88,waist:74},
       {label:"S",uk:"36",us:"S",eu:"46",chest:94,waist:80},
@@ -12726,6 +12741,7 @@ function MeasureGuideModal({ gender, onClose }) {
 
 // ─── ABOUT MODAL ─────────────────────────────────────────────────────────────
 const CHANGELOG = [
+  ["v1.5.31","2026-12-04","Data audit, batch 31: Finisterre, G-Star RAW, Gabicci and George (ASDA) men's charts re-checked against the brands' own size guides and corrected (e.g. G-Star XL is a 112 cm chest, not 105, and now runs XXS–XXL; Gabicci M fits a 40\" (101.6 cm) chest, not 97 cm, and now runs S–5XL; George M is a 99–104 cm chest, not 97, and now runs XS–4XL; Finisterre now uses its published chest and waist ranges, XS–XXL). FILA (picture-only chart), Filippa K (size conversion and garment measurements only), Folk (garment measurements only) and Forét (size guide offline) flagged as unverified."],
   ["v1.5.30","2026-12-03","Data audit, batch 30: Dockers, Drake's, Drykorn, Ellesse and Farah men's charts re-checked against the brands' own size guides and corrected (e.g. Drake's L is UK 42 at a 106.5 cm chest, not UK 40 at 104; Dockers W28 is EU 44/46, not 38, with a 70.5–73 cm waist, and now runs W28–W60 with seat; Ellesse M is a 96.5–102 cm chest, not 94; Farah M is a 97–103 cm chest, not 97, and now runs XS–XXXL; Drykorn M is a 101.5 cm chest, not 95). Debenhams (no size guide on its own site), Dickies (garment measurements only) and Fila (picture-only chart) flagged as unverified."],
   ["v1.5.29","2026-12-02","Data audit, batch 29: Champion (reverse weave entry), Cotton Traders, Craghoppers, Crew Clothing and Dare 2b men's charts re-checked against the brands' own size guides and corrected (e.g. Cotton Traders XL is a 116.5–124 cm chest, not 112, and now runs XS–5XL; Craghoppers M is a 102 cm chest, not 97; Crew Clothing M is a 101–105 cm chest, not 96; Dare 2b M is a 102 cm chest, not 93). Colorful Standard (both entries) and Columbia flagged as unverified (garment measurements only, or a bot check)."],
   ["v1.5.28","2026-12-01","Data audit, batch 28: Burton (both entries), Castore and Champion men's charts re-checked against the brands' own size guides and corrected (e.g. Burton M is a 101–107 cm chest, not 96–97; Castore M is a 96–102 cm chest, not 92, and now runs XS–5XL with hips; Champion XL is a 114–125 cm chest, not 111). Brutus Trimfit, C.P. Company, Calvin Klein and Carhartt WIP flagged as unverified (site unreachable, bot check, or no official body chart)."],

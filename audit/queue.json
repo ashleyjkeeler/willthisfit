@@ -2558,7 +2558,9 @@
   "priority": 2,
   "stored_source": "fila.co.uk",
   "lastVerified": "2026-02",
-  "status": "todo"
+  "status": "flagged",
+  "note": "Size guide URLs 404; men's product-page guide is an image only.",
+  "checked": "2026-12-04"
  },
  {
   "id": "filippa-m",
@@ -2567,7 +2569,9 @@
   "priority": 2,
   "stored_source": "filippa-k.com",
   "lastVerified": "2026-03",
-  "status": "todo"
+  "status": "flagged",
+  "note": "Size guide is a conversion only; product pages give garment measurements.",
+  "checked": "2026-12-04"
  },
  {
   "id": "finisterre-m",
@@ -2576,7 +2580,9 @@
   "priority": 2,
   "stored_source": "finisterre.com",
   "lastVerified": "2026-01",
-  "status": "todo"
+  "status": "verified",
+  "note": "Men's Tops & Jackets chart, cm.",
+  "checked": "2026-12-04"
  },
  {
   "id": "folk-m",
@@ -2585,7 +2591,9 @@
   "priority": 2,
   "stored_source": "folkclothing.com",
   "lastVerified": "2026-03",
-  "status": "todo"
+  "status": "flagged",
+  "note": "No size-guide page; product pages give garment measurements only.",
+  "checked": "2026-12-04"
  },
  {
   "id": "foret-outdoor-m",
@@ -2594,7 +2602,9 @@
   "priority": 2,
   "stored_source": "foret.com",
   "lastVerified": "2026-03",
-  "status": "todo"
+  "status": "flagged",
+  "note": "foret.com is unrelated; foretstudio.dk size guide 404s, no product chart.",
+  "checked": "2026-12-04"
  },
  {
   "id": "gstar-m",
@@ -2603,7 +2613,9 @@
   "priority": 2,
   "stored_source": "g-star.com",
   "lastVerified": "2026-02",
-  "status": "todo"
+  "status": "verified",
+  "note": "Men's Tops size table, cm.",
+  "checked": "2026-12-04"
  },
  {
   "id": "gabicci-m",
@@ -2612,7 +2624,9 @@
   "priority": 2,
   "stored_source": "gabicci.com",
   "lastVerified": "2026-03",
-  "status": "todo"
+  "status": "verified",
+  "note": "Heritage + Vintage guides, To Fit Chest Size (inches).",
+  "checked": "2026-12-04"
  },
  {
   "id": "georgeasda-m",
@@ -2621,7 +2635,9 @@
   "priority": 2,
   "stored_source": "direct.asda.com",
   "lastVerified": "2026-02",
-  "status": "todo"
+  "status": "verified",
+  "note": "Product-page Men's Size Chart, cm; old URL 410.",
+  "checked": "2026-12-04"
  },
  {
   "id": "georgenorm-m",

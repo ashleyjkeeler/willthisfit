@@ -1,0 +1,49 @@
+{
+ "id": "gstar-m",
+ "checked": "2026-12",
+ "chartYear": "2026",
+ "sources": [
+  {
+   "label": "Official G-Star RAW size guide (Men, Tops, cm)",
+   "url": "https://www.g-star.com/en_gb/size-guide?gender=men&guide=tops&unit=cm"
+  }
+ ],
+ "rows": [
+  {
+   "label": "XXS",
+   "chest": 80,
+   "waist": 66
+  },
+  {
+   "label": "XS",
+   "chest": 86,
+   "waist": 72
+  },
+  {
+   "label": "S",
+   "chest": 92,
+   "waist": 78
+  },
+  {
+   "label": "M",
+   "chest": 98,
+   "waist": 84
+  },
+  {
+   "label": "L",
+   "chest": 104,
+   "waist": 90
+  },
+  {
+   "label": "XL",
+   "chest": 112,
+   "waist": 98
+  },
+  {
+   "label": "XXL",
+   "chest": 120,
+   "waist": 106
+  }
+ ],
+ "audit": "Same URL (now opens with ?gender=men&guide=tops&unit=cm). Men's Tops size table, cm: chest, waist, arm length, one value per size. Old XS 84/70 -> 86/72; M 93/79 -> 98/84; XL 105/91 -> 112/98; XXL 111/97 -> 120/106. XXS added. UK/US/EU removed: the conversion table prints letter sizes for every country (UK = XS..XXXL), no numeric UK/EU. XXXL appears in the conversion table but not the measurement table, so not added."
+}
