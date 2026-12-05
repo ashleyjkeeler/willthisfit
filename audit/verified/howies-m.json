@@ -1,0 +1,84 @@
+{
+ "id": "howies-m",
+ "checked": "2026-12",
+ "chartYear": "2026",
+ "sources": [
+  {
+   "label": "Official howies Sizing Guide (Men's & Unisex standard sizes)",
+   "url": "https://howies.co.uk/pages/size-chart"
+  }
+ ],
+ "rows": [
+  {
+   "label": "XS",
+   "chest": [
+    81,
+    86
+   ],
+   "waist": 71,
+   "_in": {
+    "chest": "32-34",
+    "waist": "28"
+   }
+  },
+  {
+   "label": "S",
+   "chest": [
+    86,
+    92
+   ],
+   "waist": 76,
+   "_in": {
+    "chest": "34-36",
+    "waist": "30"
+   }
+  },
+  {
+   "label": "M",
+   "chest": [
+    92,
+    97
+   ],
+   "waist": 82,
+   "_in": {
+    "chest": "36-38",
+    "waist": "32"
+   }
+  },
+  {
+   "label": "L",
+   "chest": [
+    99,
+    104
+   ],
+   "waist": 86,
+   "_in": {
+    "chest": "39-41",
+    "waist": "34"
+   }
+  },
+  {
+   "label": "XL",
+   "chest": [
+    104,
+    109
+   ],
+   "waist": 92,
+   "_in": {
+    "chest": "41-43",
+    "waist": "36"
+   }
+  },
+  {
+   "label": "XXL",
+   "chest": [
+    109,
+    116
+   ],
+   "_in": {
+    "chest": "43-45"
+   }
+  }
+ ],
+ "audit": "Stored /pages/size-guide 404s; the guide is /pages/size-chart (site search). Men's & Unisex standard sizes, 'to fit' chest range and waist, printed in inches and cm (cm used, inches in _in). The waist row has 5 values for 6 sizes, read by position as XS-XL; XXL has no published waist, so none is stored. UK/US/EU removed (not printed). Caveat: two printed cm values don't match their inches at 2.54 (XXL chest 45 in = 114.3 cm, printed 116; M waist 32 in = 81.3, printed 82); the printed cm is stored. S 91/77 -> 86-92/76; M 97/83 -> 92-97/82; L 103/89 -> 99-104/86; XL 109/95 -> 104-109/92; XXL 115/101 -> 109-116/no waist. XS added."
+}

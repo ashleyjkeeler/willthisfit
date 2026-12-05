@@ -2646,7 +2646,9 @@
   "priority": 2,
   "stored_source": "direct.asda.com",
   "lastVerified": "2026-03",
-  "status": "todo"
+  "status": "verified",
+  "note": "Men's Size Chart from George product-page size guide (global.direct.asda.com); same chart as georgeasda-m.",
+  "checked": "2026-12-05"
  },
  {
   "id": "gillet-m",
@@ -2655,7 +2657,9 @@
   "priority": 2,
   "stored_source": "peterwerth.co.uk",
   "lastVerified": "2026-03",
-  "status": "todo"
+  "status": "verified",
+  "note": "Peter Werth men's clothing size guide at /pages/men-s-size-guide-shoes-inches (S-XL).",
+  "checked": "2026-12-05"
  },
  {
   "id": "gramicci-m",
@@ -2664,7 +2668,9 @@
   "priority": 2,
   "stored_source": "gramicci.jp",
   "lastVerified": "2026-03",
-  "status": "todo"
+  "status": "flagged",
+  "note": "No size-guide page on gramicci.co.uk; product charts are garment measurements.",
+  "checked": "2026-12-05"
  },
  {
   "id": "hackett-m",
@@ -2673,7 +2679,9 @@
   "priority": 2,
   "stored_source": "hackett.com",
   "lastVerified": "2026-01",
-  "status": "todo"
+  "status": "flagged",
+  "note": "UK size guide (/uk/en_gb/size-guide/) is garment measurements; conversion contradicts stored UK/EU.",
+  "checked": "2026-12-05"
  },
  {
   "id": "hellyh-m",
@@ -2682,7 +2690,9 @@
   "priority": 2,
   "stored_source": "hellyhansen.com",
   "lastVerified": "2026-03",
-  "status": "todo"
+  "status": "verified",
+  "note": "Men's Jackets body chart (CM) at /en_gb/size-chart.",
+  "checked": "2026-12-05"
  },
  {
   "id": "howies-m",
@@ -2691,7 +2701,9 @@
   "priority": 2,
   "stored_source": "howies.co.uk",
   "lastVerified": "2026-03",
-  "status": "todo"
+  "status": "verified",
+  "note": "Men's & Unisex standard sizes at /pages/size-chart.",
+  "checked": "2026-12-05"
  },
  {
   "id": "howies-wales-m",
@@ -2700,7 +2712,9 @@
   "priority": 2,
   "stored_source": "howies.co.uk",
   "lastVerified": "2026-03",
-  "status": "todo"
+  "status": "verified",
+  "note": "Same chart as howies-m (/pages/size-chart).",
+  "checked": "2026-12-05"
  },
  {
   "id": "hugo-diffusion-m",
@@ -2709,7 +2723,9 @@
   "priority": 2,
   "stored_source": "hugoboss.com",
   "lastVerified": "2026-03",
-  "status": "todo"
+  "status": "flagged",
+  "note": "HUGO menswear size chart is conversions only.",
+  "checked": "2026-12-05"
  },
  {
   "id": "icebreaker-m",

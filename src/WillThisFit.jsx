@@ -45,7 +45,7 @@ const CONFIG = {
   DEMO_MODE: false,
 };
 const GOOGLE_READY = /\.apps\.googleusercontent\.com$/.test(CONFIG.GOOGLE_CLIENT_ID);
-export const APP_VERSION = "v1.5.31";
+export const APP_VERSION = "v1.5.32";
 
 // ─── URL AUDIT REPORT (2026-03) ─────────────────────────────────────────────
 // Systematic review of all size chart source URLs. Network fetch not possible
@@ -3713,6 +3713,7 @@ const MEN_BRANDS = [
     sources:[{label:"Official size guide",url:"https://www.hackett.com/gb/en/size-guide",checked:"2026-01"}],
     notes:"British premium menswear brand, classic English tailoring aesthetic. UK chest sizing. Slim, classic British cut — shirts especially fitted through the chest. Polo shirts run true.", fit:"Classic slim British tailoring — shirts run slim",
     inconsistencyWarning:false, confidence:86,
+    auditFlag:"Unverified: Hackett's UK size guide (Dec 2026) gives garment measurements per category (e.g. Polos chest XS 37 in, with shoulder and back length), not body measurements. Its conversion table puts XS = UK 36 = EU 46 and M = UK 40 = EU 50, two sizes above what is stored (XS = UK 34 = EU 44). Figures are from an older, unconfirmed source.", verifiedBy:"unverified",
     sizes:[
       {label:"XS",uk:"34",us:"XS",eu:"44",chest:86,waist:71},
       {label:"S",uk:"36",us:"S",eu:"46",chest:90,waist:75},
@@ -4492,18 +4493,19 @@ const MEN_BRANDS = [
     ],
   },
   {
-    id:"hellyh-m", name:"Helly Hansen", origin:"NO", tier:"sports", lastVerified:"2026-03", chartYear:"2026",
-    sources:[{label:"Official size guide",url:"https://www.hellyhansen.com/en_gb/size-guide",checked:"2026-03"}],
+    id:"hellyh-m", name:"Helly Hansen", origin:"NO", tier:"sports", lastVerified:"2026-12", chartYear:"2026",
+    sources:[{label:"Official Helly Hansen UK size chart (Men's Jackets, CM)",url:"https://www.hellyhansen.com/en_gb/size-chart",checked:"2026-12"}],
     notes:"Norwegian outdoor and sailing brand. EU sizing — technical outerwear runs true to size with a regular fit and layering allowance. Base layers run slim (designed for performance). Sailing jackets are particularly popular secondhand. Check if a jacket is a 'sailing' or 'mountain' cut — sailing cuts are more technical and fitted.",
     fit:"Outerwear true to EU — base layers slim/performance fit", inconsistencyWarning:true, confidence:84,
+    verifiedBy:"official-page",
     sizes:[
-      {label:"XS",uk:"34",us:"XS",eu:"44",chest:86,waist:72},
-      {label:"S",uk:"36",us:"S",eu:"46",chest:90,waist:76},
-      {label:"M",uk:"38",us:"M",eu:"48",chest:96,waist:82},
-      {label:"L",uk:"40",us:"L",eu:"50",chest:102,waist:88},
-      {label:"XL",uk:"42",us:"XL",eu:"52",chest:108,waist:94},
-      {label:"XXL",uk:"44",us:"XXL",eu:"54",chest:115,waist:101},
-      {label:"3XL",uk:"46",us:"3XL",eu:"56",chest:122,waist:108},
+      {label:"XS",chest:93,waist:80,hips:92},
+      {label:"S",chest:97,waist:84,hips:96},
+      {label:"M",chest:103,waist:90,hips:102},
+      {label:"L",chest:109,waist:96,hips:108},
+      {label:"XL",chest:117,waist:104,hips:116},
+      {label:"XXL",chest:125,waist:112,hips:124},
+      {label:"XXXL",chest:133,waist:120,hips:132},
     ],
   },
   {
@@ -4548,17 +4550,19 @@ const MEN_BRANDS = [
 ],
   },
   {
-    id:"howies-m", name:"Howies", origin:"UK", tier:"sustainable", lastVerified:"2026-03", chartYear:"2026",
-    sources:[{label:"Official size guide",url:"https://www.howies.co.uk/pages/size-guide",checked:"2026-03"}],
+    id:"howies-m", name:"Howies", origin:"UK", tier:"sustainable", lastVerified:"2026-12", chartYear:"2026",
+    sources:[{label:"Official howies Sizing Guide (Men's & Unisex standard sizes)",url:"https://howies.co.uk/pages/size-chart",checked:"2026-12"}],
     notes:"Welsh outdoor and cycling brand using organic and recycled fabrics with a strong ethical stance. UK sizing — true to size with a relaxed outdoor fit. Jeans and chinos particularly popular. A great secondhand find — quality is excellent and the brand has a loyal following.",
     fit:"True to UK — relaxed outdoor fit", inconsistencyWarning:false, confidence:72,
+    verifiedBy:"official-page",
     sizes:[
-      {label:"S",uk:"36",us:"S",eu:"46",chest:91,waist:77},
-      {label:"M",uk:"38",us:"M",eu:"48",chest:97,waist:83},
-      {label:"L",uk:"40",us:"L",eu:"50",chest:103,waist:89},
-      {label:"XL",uk:"42",us:"XL",eu:"52",chest:109,waist:95},
-      {label:"XXL",uk:"44",us:"XXL",eu:"54",chest:115,waist:101},
-],
+      {label:"XS",chest:83.5,waist:71,rng:{chest:[81,86]}},
+      {label:"S",chest:89,waist:76,rng:{chest:[86,92]}},
+      {label:"M",chest:94.5,waist:82,rng:{chest:[92,97]}},
+      {label:"L",chest:101.5,waist:86,rng:{chest:[99,104]}},
+      {label:"XL",chest:106.5,waist:92,rng:{chest:[104,109]}},
+      {label:"XXL",chest:112.5,rng:{chest:[109,116]}},
+    ],
   },
   {
     id:"burton-m", name:"Burton Menswear", origin:"UK", tier:"mid", lastVerified:"2026-12", chartYear:"2026",
@@ -4722,6 +4726,7 @@ const MEN_BRANDS = [
     sources:[{label:"Official size guide",url:"https://gramicci.jp/pages/size-guide",checked:"2026-03"}],
     notes:"Japanese outdoor-casual brand famous for their G-shorts and climbing pants. Japanese sizing — runs small vs UK. A UK M fits a Gramicci L in most tops; use the waist measurement for bottoms. The signature G-short and trail pants have an elastic waistband and are sized generously in the seat for movement. Very popular streetwear-adjacent secondhand pick.",
     fit:"Japanese sizing — UK M = Gramicci L in tops; use waist measurement for bottoms", inconsistencyWarning:true, confidence:82,
+    auditFlag:"Unverified: Gramicci's UK store (gramicci.co.uk; stored gramicci.jp guide 404s) has no size-guide page, and product pages show garment measurements only (e.g. Classic Oxford shirt: chest width S 53 cm, i.e. flat). Its labels map UK S = Asia S = US XS (Dec 2026). Figures are from an older, unconfirmed source.", verifiedBy:"unverified",
     sizes:[
       {label:"S",uk:"34–36",us:"XS–S",eu:"44–46",chest:88,waist:74},
       {label:"M",uk:"36–38",us:"S–M",eu:"46–48",chest:94,waist:80},
@@ -5002,17 +5007,20 @@ const MEN_BRANDS = [
 ],
   },
   {
-    id:"georgenorm-m", name:"George at Asda (Men)", origin:"UK", tier:"value", lastVerified:"2026-03", chartYear:"2026",
-    sources:[{label:"Official size guide",url:"https://direct.asda.com/george/size-guide",checked:"2026-03"}],
+    id:"georgenorm-m", name:"George at Asda (Men)", origin:"UK", tier:"value", lastVerified:"2026-12", chartYear:"2026",
+    sources:[{label:"Official George at ASDA size guide (Men's Clothing, Men's Size Chart, cm) on product pages",url:"https://global.direct.asda.com/george/men/t-shirts/blue-studio-edit-supima-cotton-t-shirt/GEM1441651-23537,default,pd.html",checked:"2026-12"}],
     notes:"George at Asda's menswear — outstanding value everyday basics. UK sizing — true to size with a classic relaxed fit. School shirts, formal trousers and knitwear appear frequently secondhand in barely-worn condition. A practical secondhand buy for everyday basics at minimal cost.",
     fit:"True to UK — relaxed classic fit", inconsistencyWarning:false, confidence:80,
+    verifiedBy:"official-page",
     sizes:[
-      {label:"S",uk:"36",us:"S",eu:"46",chest:90,waist:76},
-      {label:"M",uk:"38",us:"M",eu:"48",chest:96,waist:82},
-      {label:"L",uk:"40",us:"L",eu:"50",chest:102,waist:88},
-      {label:"XL",uk:"42",us:"XL",eu:"52",chest:108,waist:94},
-      {label:"XXL",uk:"44",us:"XXL",eu:"54",chest:115,waist:101},
-      {label:"3XL",uk:"46",us:"3XL",eu:"56",chest:122,waist:108},
+      {label:"XS",chest:86.5,waist:71.25,rng:{chest:[84,89],waist:[68.5,74]}},
+      {label:"S",chest:94.5,waist:78.5,rng:{chest:[92,97],waist:[76,81]}},
+      {label:"M",chest:101.5,waist:86.5,rng:{chest:[99,104],waist:[84,89]}},
+      {label:"L",chest:109.5,waist:94.5,rng:{chest:[107,112],waist:[92,97]}},
+      {label:"XL",chest:116.5,waist:101.5,rng:{chest:[114,119],waist:[99,104]}},
+      {label:"2XL",chest:124.5,waist:109.5,rng:{chest:[122,127],waist:[107,112]}},
+      {label:"3XL",chest:132.5,waist:116.5,rng:{chest:[130,135],waist:[114,119]}},
+      {label:"4XL",chest:139.5,waist:124.5,rng:{chest:[137,142],waist:[122,127]}},
     ],
   },
   {
@@ -5218,16 +5226,16 @@ const MEN_BRANDS = [
     ],
   },
   {
-    id:"gillet-m", name:"Gillette Clothing (Peter Werth)", origin:"UK", tier:"mid", lastVerified:"2026-03", chartYear:"2026",
-    sources:[{label:"Official size guide",url:"https://www.peterwerth.co.uk/pages/size-guide",checked:"2026-03"}],
+    id:"gillet-m", name:"Gillette Clothing (Peter Werth)", origin:"UK", tier:"mid", lastVerified:"2026-12", chartYear:"2026",
+    sources:[{label:"Official Peter Werth size guide (Men's clothing size guide, centimetres)",url:"https://www.peterwerth.co.uk/pages/men-s-size-guide-shoes-inches",checked:"2026-12"}],
     notes:"Peter Werth is a British classic menswear brand with a mid-century British aesthetic — knitwear, shirts and casual trousers. UK sizing — true to size with a traditional regular fit. A reliable secondhand pick for classic British smart-casual.",
     fit:"True to UK — traditional regular fit", inconsistencyWarning:false, confidence:79,
+    verifiedBy:"official-page",
     sizes:[
-      {label:"S",uk:"36",us:"S",eu:"46",chest:90,waist:76},
-      {label:"M",uk:"38",us:"M",eu:"48",chest:96,waist:82},
-      {label:"L",uk:"40",us:"L",eu:"50",chest:102,waist:88},
-      {label:"XL",uk:"42",us:"XL",eu:"52",chest:108,waist:94},
-      {label:"XXL",uk:"44",us:"XXL",eu:"54",chest:115,waist:101},
+      {label:"S",chest:94,waist:76,rng:{chest:[91.5,96.5]}},
+      {label:"M",chest:99.25,waist:81,rng:{chest:[96.5,102]}},
+      {label:"L",chest:104.5,waist:86,rng:{chest:[102,107]}},
+      {label:"XL",chest:109.5,waist:91.5,rng:{chest:[107,112]}},
     ],
   },
   {
@@ -5581,6 +5589,7 @@ const MEN_BRANDS = [
     sources:[{label:"Official size guide",url:"https://www.hugoboss.com/uk/size-guide.html",checked:"2026-03"}],
     notes:"Hugo Boss's more casual fashion-forward diffusion line. EU sizing — slim contemporary European cut. Size up one if you prefer a relaxed fit. Good secondhand brand for smart-casual.",
     fit:"Slim EU fit — size up one from UK equivalent", inconsistencyWarning:true, confidence:83,
+    auditFlag:"Unverified: HUGO's UK menswear size chart (Dec 2026, linked from HUGO product pages) gives size conversions only (XS = EU 44 = UK 34R, as stored) and no body measurements, so these chest and waist figures are unverified.", verifiedBy:"unverified",
     sizes:[
       {label:"XS",uk:"34",us:"XS",eu:"44",chest:87,waist:73},
       {label:"S",uk:"36",us:"S",eu:"46",chest:92,waist:78},
@@ -5700,17 +5709,18 @@ const MEN_BRANDS = [
     ],
   },
   {
-    id:"howies-wales-m", name:"Howies", origin:"UK/WA", tier:"sustainable", lastVerified:"2026-03", chartYear:"2026",
-    sources:[{label:"Official size guide",url:"https://www.howies.co.uk/pages/size-guide",checked:"2026-03"}],
+    id:"howies-wales-m", name:"Howies", origin:"UK/WA", tier:"sustainable", lastVerified:"2026-12", chartYear:"2026",
+    sources:[{label:"Official howies Sizing Guide (Men's & Unisex standard sizes)",url:"https://howies.co.uk/pages/size-chart",checked:"2026-12"}],
     notes:"Welsh sustainable brand using organic cotton and recycled fibres. UK sizing — regular comfortable fit true to size. Merino base layers are their standout product. A sustainable pioneer with excellent secondhand availability.",
     fit:"True to UK size — regular comfortable fit", inconsistencyWarning:false, confidence:82,
+    verifiedBy:"official-page",
     sizes:[
-      {label:"XS",uk:"34",us:"XS",eu:"44",chest:87,waist:73},
-      {label:"S",uk:"36",us:"S",eu:"46",chest:93,waist:79},
-      {label:"M",uk:"38",us:"M",eu:"48",chest:99,waist:85},
-      {label:"L",uk:"40",us:"L",eu:"50",chest:105,waist:91},
-      {label:"XL",uk:"42",us:"XL",eu:"52",chest:111,waist:97},
-      {label:"XXL",uk:"44",us:"XXL",eu:"54",chest:117,waist:103},
+      {label:"XS",chest:83.5,waist:71,rng:{chest:[81,86]}},
+      {label:"S",chest:89,waist:76,rng:{chest:[86,92]}},
+      {label:"M",chest:94.5,waist:82,rng:{chest:[92,97]}},
+      {label:"L",chest:101.5,waist:86,rng:{chest:[99,104]}},
+      {label:"XL",chest:106.5,waist:92,rng:{chest:[104,109]}},
+      {label:"XXL",chest:112.5,rng:{chest:[109,116]}},
     ],
   },
   {
@@ -12741,6 +12751,7 @@ function MeasureGuideModal({ gender, onClose }) {
 
 // ─── ABOUT MODAL ─────────────────────────────────────────────────────────────
 const CHANGELOG = [
+  ["v1.5.32","2026-12-05","Data audit, batch 32: George at Asda (second men's entry), Peter Werth, Helly Hansen and Howies (both entries) men's charts re-checked against the brands' own size guides and corrected (e.g. Helly Hansen M is a 103 cm chest, not 96, and now runs XS–XXXL with hips; Peter Werth M is a 96.5–102 cm chest, not 96, and runs S–XL only; Howies M is a 92–97 cm chest, not 97–99, and now runs XS–XXL; George M is a 99–104 cm chest, not 96). Gramicci, Hackett London and HUGO are flagged: they publish garment measurements or size conversions only, with no body chart."],
   ["v1.5.31","2026-12-04","Data audit, batch 31: Finisterre, G-Star RAW, Gabicci and George (ASDA) men's charts re-checked against the brands' own size guides and corrected (e.g. G-Star XL is a 112 cm chest, not 105, and now runs XXS–XXL; Gabicci M fits a 40\" (101.6 cm) chest, not 97 cm, and now runs S–5XL; George M is a 99–104 cm chest, not 97, and now runs XS–4XL; Finisterre now uses its published chest and waist ranges, XS–XXL). FILA (picture-only chart), Filippa K (size conversion and garment measurements only), Folk (garment measurements only) and Forét (size guide offline) flagged as unverified."],
   ["v1.5.30","2026-12-03","Data audit, batch 30: Dockers, Drake's, Drykorn, Ellesse and Farah men's charts re-checked against the brands' own size guides and corrected (e.g. Drake's L is UK 42 at a 106.5 cm chest, not UK 40 at 104; Dockers W28 is EU 44/46, not 38, with a 70.5–73 cm waist, and now runs W28–W60 with seat; Ellesse M is a 96.5–102 cm chest, not 94; Farah M is a 97–103 cm chest, not 97, and now runs XS–XXXL; Drykorn M is a 101.5 cm chest, not 95). Debenhams (no size guide on its own site), Dickies (garment measurements only) and Fila (picture-only chart) flagged as unverified."],
   ["v1.5.29","2026-12-02","Data audit, batch 29: Champion (reverse weave entry), Cotton Traders, Craghoppers, Crew Clothing and Dare 2b men's charts re-checked against the brands' own size guides and corrected (e.g. Cotton Traders XL is a 116.5–124 cm chest, not 112, and now runs XS–5XL; Craghoppers M is a 102 cm chest, not 97; Crew Clothing M is a 101–105 cm chest, not 96; Dare 2b M is a 102 cm chest, not 93). Colorful Standard (both entries) and Columbia flagged as unverified (garment measurements only, or a bot check)."],

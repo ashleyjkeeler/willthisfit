@@ -1,0 +1,91 @@
+{
+ "id": "hellyh-m",
+ "checked": "2026-12",
+ "chartYear": "2026",
+ "sources": [
+  {
+   "label": "Official Helly Hansen UK size chart (Men's Jackets, CM)",
+   "url": "https://www.hellyhansen.com/en_gb/size-chart"
+  }
+ ],
+ "rows": [
+  {
+   "label": "XS",
+   "chest": 93,
+   "waist": 80,
+   "hips": 92,
+   "_in": {
+    "chest": "36,5",
+    "waist": "31,5",
+    "hips": "36"
+   }
+  },
+  {
+   "label": "S",
+   "chest": 97,
+   "waist": 84,
+   "hips": 96,
+   "_in": {
+    "chest": "38",
+    "waist": "33",
+    "hips": "38"
+   }
+  },
+  {
+   "label": "M",
+   "chest": 103,
+   "waist": 90,
+   "hips": 102,
+   "_in": {
+    "chest": "40,5",
+    "waist": "35,5",
+    "hips": "40"
+   }
+  },
+  {
+   "label": "L",
+   "chest": 109,
+   "waist": 96,
+   "hips": 108,
+   "_in": {
+    "chest": "43",
+    "waist": "38",
+    "hips": "42,5"
+   }
+  },
+  {
+   "label": "XL",
+   "chest": 117,
+   "waist": 104,
+   "hips": 116,
+   "_in": {
+    "chest": "46",
+    "waist": "41",
+    "hips": "45,5"
+   }
+  },
+  {
+   "label": "XXL",
+   "chest": 125,
+   "waist": 112,
+   "hips": 124,
+   "_in": {
+    "chest": "49",
+    "waist": "44",
+    "hips": "49"
+   }
+  },
+  {
+   "label": "XXXL",
+   "chest": 133,
+   "waist": 120,
+   "hips": 132,
+   "_in": {
+    "chest": "52,5",
+    "waist": "47",
+    "hips": "52"
+   }
+  }
+ ],
+ "audit": "Stored /en_gb/size-guide 404s; the UK guide is /en_gb/size-chart. Men's Jackets body chart (the only men's upper-body chart), CM tab: chest/waist/hip (inches tab in _in, printed with decimal commas). XS 86/72 -> 93/80; M 96/82 -> 103/90; XL 108/94 -> 117/104; 3XL 122/108 -> XXXL 133/120. Hips added; height and sleeve not stored. UK/US/EU removed (not printed). Caveat: the site's CM and inch values are entered separately and don't always agree at 2.54 (e.g. XXL chest 49 in = 124.5 cm but printed 125; L waist 38 in = 96.5 but printed 96; XS hip 36 in = 91.4 but printed 92); the printed CM values are stored."
+}
