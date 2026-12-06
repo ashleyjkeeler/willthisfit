@@ -45,7 +45,7 @@ const CONFIG = {
   DEMO_MODE: false,
 };
 const GOOGLE_READY = /\.apps\.googleusercontent\.com$/.test(CONFIG.GOOGLE_CLIENT_ID);
-export const APP_VERSION = "v1.5.32";
+export const APP_VERSION = "v1.5.33";
 
 // ─── URL AUDIT REPORT (2026-03) ─────────────────────────────────────────────
 // Systematic review of all size chart source URLs. Network fetch not possible
@@ -4523,17 +4523,20 @@ const MEN_BRANDS = [
     ],
   },
   {
-    id:"icebreaker-m", name:"Icebreaker", origin:"NZ", tier:"sustainable", lastVerified:"2026-03", chartYear:"2026",
-    sources:[{label:"Official size guide",url:"https://www.icebreaker.com/en-gb/size-guide",checked:"2026-03"}],
+    id:"icebreaker-m", name:"Icebreaker", origin:"NZ", tier:"sustainable", lastVerified:"2026-12", chartYear:"2026",
+    sources:[{label:"Official icebreaker UK product-page Size chart, Men's 125 Sphere T-Shirt (chest, cm)",url:"https://eu.icebreaker.com/en-gb/products/merino-blend-125-cool-lite-sphere-short-sleeve-t-shirt-ib0a56zm01c",checked:"2026-12"},{label:"Official icebreaker UK product-page Size chart, Men's 260 Oasis Half Zip base layer (same chart)",url:"https://eu.icebreaker.com/en-gb/products/260-oasis-half-zip-ibb04372580",checked:"2026-12"}],
     notes:"New Zealand merino wool outdoor brand. EU/UK sizing — base layers run slim (next-to-skin performance fit), mid layers regular. Merino is temperature-regulating and naturally odour-resistant — an outstanding secondhand buy. Check the grams weight (150/200/260/320g) — heavier = warmer and thicker.",
     fit:"Base layers slim — mid layers true to EU", inconsistencyWarning:true, confidence:77,
+    verifiedBy:"official-page",
     sizes:[
-      {label:"S",uk:"36",us:"S",eu:"46",chest:90,waist:75},
-      {label:"M",uk:"38",us:"M",eu:"48",chest:95,waist:80},
-      {label:"L",uk:"40",us:"L",eu:"50",chest:101,waist:86},
-      {label:"XL",uk:"42",us:"XL",eu:"52",chest:107,waist:92},
-      {label:"XXL",uk:"44",us:"XXL",eu:"54",chest:113,waist:98},
-],
+      {label:"XS",chest:86.5,rng:{chest:[84,89]}},
+      {label:"S",chest:91.5,rng:{chest:[89,94]}},
+      {label:"M",chest:98,rng:{chest:[94,102]}},
+      {label:"L",chest:106,rng:{chest:[102,110]}},
+      {label:"XL",chest:114,rng:{chest:[110,118]}},
+      {label:"XXL",chest:122,rng:{chest:[118,126]}},
+      {label:"XXXL",chest:130,rng:{chest:[126,134]}},
+    ],
   },
   {
     id:"montane-m", name:"Montane", origin:"UK", tier:"sports", lastVerified:"2026-03", chartYear:"2026",
@@ -4882,13 +4885,14 @@ const MEN_BRANDS = [
     sources:[{label:"Official size guide",url:"https://kestin.co/pages/size-guide",checked:"2026-03"}],
     notes:"Edinburgh brand making exceptional men's shirts and trousers with a focus on natural fabrics. UK sizing — true to size with an easy regular fit. Particularly known for their Japanese cotton shirts and drawcord trousers. Quality is outstanding; a growing secondhand following on Depop.",
     fit:"True to UK — easy regular fit", inconsistencyWarning:false, confidence:72,
+    auditFlag:"No official body chart: Kestin (Dec 2026) has no size-guide page (the old URL 404s). Product 'Size & Fit Guide' charts are garment measurements laid flat (e.g. Raeburn shirt S across chest 54.5 cm), with a 'Chest Size' column (S 36-38 … XXL 44-46) that states no unit and isn't labelled as a body measurement, so these figures are unverified.", verifiedBy:"unverified",
     sizes:[
       {label:"S",uk:"36",us:"S",eu:"46",chest:91,waist:76},
       {label:"M",uk:"38",us:"M",eu:"48",chest:96,waist:81},
       {label:"L",uk:"40",us:"L",eu:"50",chest:101,waist:86},
       {label:"XL",uk:"42",us:"XL",eu:"52",chest:107,waist:92},
       {label:"XXL",uk:"44",us:"XXL",eu:"54",chest:113,waist:98},
-],
+    ],
   },
   {
     id:"folk-m", name:"Folk", origin:"UK", tier:"premium", lastVerified:"2026-03", chartYear:"2026",
@@ -4934,17 +4938,22 @@ const MEN_BRANDS = [
 ],
   },
   {
-    id:"kappa-m", name:"Kappa", origin:"IT", tier:"sports", lastVerified:"2026-03", chartYear:"2026",
-    sources:[{label:"Official size guide",url:"https://www.kappa.com/en-gb/size-guide",checked:"2026-03"}],
+    id:"kappa-m", name:"Kappa", origin:"IT", tier:"sports", lastVerified:"2026-12", chartYear:"2026",
+    sources:[{label:"Official Kappa Men's Size Guide — Jackets, Fleece, Active Jerseys, T-shirts & Polo Shirts (body measurements, cm)",url:"https://www.kappa.com/pages/mens-size-guide",checked:"2026-12"}],
     notes:"Italian sportswear brand famous for its omini logo and banda side stripes, beloved in football and terraces culture. EU sizing — slim Italian fit, runs small vs UK. A UK M typically fits a Kappa L. Tracksuits and banda tops are the most sought-after secondhand pieces — iconic and highly collectible.",
     fit:"Slim Italian fit — size up one vs UK", inconsistencyWarning:true, confidence:82,
+    verifiedBy:"official-page",
     sizes:[
-      {label:"XS",uk:"34",us:"XS",eu:"44",chest:82,waist:68},
-      {label:"S",uk:"36",us:"S",eu:"46",chest:86,waist:72},
-      {label:"M",uk:"38",us:"M",eu:"48",chest:92,waist:78},
-      {label:"L",uk:"40",us:"L",eu:"50",chest:98,waist:84},
-      {label:"XL",uk:"42",us:"XL",eu:"52",chest:104,waist:90},
-      {label:"XXL",uk:"44",us:"XXL",eu:"54",chest:110,waist:96},
+      {label:"XS",uk:"32R",eu:"42",chest:85,waist:66,hips:81},
+      {label:"S",uk:"34R",eu:"44",chest:91,waist:72,hips:87},
+      {label:"M",uk:"36R",eu:"46",chest:97,waist:78,hips:93},
+      {label:"L",uk:"38R",eu:"48",chest:103,waist:84,hips:99},
+      {label:"XL",uk:"40/42R",eu:"50/52",chest:109,waist:90,hips:105},
+      {label:"2XL",uk:"44/46R",eu:"54/56",chest:115,waist:96,hips:111},
+      {label:"3XL",eu:"58/60",chest:121,waist:102,hips:117},
+      {label:"4XL",uk:"52R",eu:"62",chest:127,waist:108,hips:123},
+      {label:"5XL",uk:"54R",eu:"64",chest:133,waist:114,hips:129},
+      {label:"6XL",uk:"56R",eu:"66",chest:139,waist:120,hips:135},
     ],
   },
   {
@@ -5156,17 +5165,19 @@ const MEN_BRANDS = [
 ],
   },
   {
-    id:"kathmandu-m", name:"Kathmandu", origin:"NZ", tier:"mid", lastVerified:"2026-03", chartYear:"2026",
-    sources:[{label:"Official size guide",url:"https://www.kathmandu.co.uk/size-guide",checked:"2026-03"}],
+    id:"kathmandu-m", name:"Kathmandu", origin:"NZ", tier:"mid", lastVerified:"2026-12", chartYear:"2026",
+    sources:[{label:"Official Kathmandu UK product-page 'Size and fit', Men's tops (body measurements, cm), Men's Mitre Peak Organic Cotton T-Shirt",url:"https://www.kathmandu.co.uk/products/mns-mitre-peak-organic-cotton-s-s-tee-pure-navy",checked:"2026-12"},{label:"Official Kathmandu UK product-page 'Size and fit', Men's tops (same chart), Men's Trailhead Fleece Jacket",url:"https://www.kathmandu.co.uk/products/mns-trailhead-fleece-jacket-redwood",checked:"2026-12"}],
     notes:"New Zealand outdoor brand with a strong UK presence. UK/AU sizing — true to size with a regular outdoor fit. Down jackets and waterproofs are their hero products; both have a standard layering allowance. Good value outdoor secondhand pick — quality is well above the price point.",
     fit:"True to UK/AU — regular outdoor fit", inconsistencyWarning:false, confidence:82,
+    verifiedBy:"official-page",
     sizes:[
-      {label:"XS",uk:"34",us:"XS",eu:"44",chest:86,waist:72},
-      {label:"S",uk:"36",us:"S",eu:"46",chest:92,waist:78},
-      {label:"M",uk:"38",us:"M",eu:"48",chest:98,waist:84},
-      {label:"L",uk:"40",us:"L",eu:"50",chest:104,waist:90},
-      {label:"XL",uk:"42",us:"XL",eu:"52",chest:110,waist:96},
-      {label:"XXL",uk:"44",us:"XXL",eu:"54",chest:117,waist:103},
+      {label:"XS",chest:86,waist:73,hips:85,rng:{chest:[83,89],waist:[70,76],hips:[82,88]}},
+      {label:"S",chest:92,waist:79,hips:91,rng:{chest:[89,95],waist:[76,82],hips:[88,94]}},
+      {label:"M",chest:98,waist:85,hips:97,rng:{chest:[95,101],waist:[82,88],hips:[94,100]}},
+      {label:"L",chest:104,waist:91,hips:103,rng:{chest:[101,107],waist:[88,94],hips:[100,106]}},
+      {label:"XL",chest:110.5,waist:97.5,hips:109.5,rng:{chest:[107,114],waist:[94,101],hips:[106,113]}},
+      {label:"XXL",chest:118,waist:105,hips:117,rng:{chest:[114,122],waist:[101,109],hips:[113,121]}},
+      {label:"XXXL",chest:126,waist:113,hips:125,rng:{chest:[122,130],waist:[109,117],hips:[121,129]}},
     ],
   },
   {
@@ -5253,18 +5264,22 @@ const MEN_BRANDS = [
     ],
   },
   {
-    id:"johnlewis-m", name:"John Lewis (Men)", origin:"UK", tier:"mid", lastVerified:"2026-03", chartYear:"2026",
-    sources:[{label:"Official size guide",url:"https://www.johnlewis.com/our-services/size-guide",checked:"2026-03"}],
+    id:"johnlewis-m", name:"John Lewis (Men)", origin:"UK", tier:"mid", lastVerified:"2026-12", chartYear:"2026",
+    sources:[{label:"Official John Lewis product-page Size chart, John Lewis Supima Cotton Regular Fit Crew Neck T-Shirt (men's chest, body measurements)",url:"https://www.johnlewis.com/john-lewis-supima-cotton-regular-fit-crew-neck-t-shirt/black/p6030384",checked:"2026-12"},{label:"Official John Lewis product-page Size chart, John Lewis Cotton Regular Fit Textured Stripe T-Shirt (same chart)",url:"https://www.johnlewis.com/john-lewis-cotton-regular-fit-textured-stripe-t-shirt-navy-off-white/p115542099",checked:"2026-12"}],
     notes:"John Lewis own-brand menswear — reliable quality basics and smart-casual. UK sizing true to size with a classic relaxed British fit. Suits, shirts and knitwear are all well-made. A good secondhand buy for barely-worn formalwear and quality basics.",
     fit:"True to UK — classic relaxed British fit", inconsistencyWarning:false, confidence:78,
+    verifiedBy:"official-page",
     sizes:[
-      {label:"XS",uk:"34",us:"XS",eu:"44",chest:86,waist:71},
-      {label:"S",uk:"36",us:"S",eu:"46",chest:91,waist:76},
-      {label:"M",uk:"38",us:"M",eu:"48",chest:97,waist:82},
-      {label:"L",uk:"40",us:"L",eu:"50",chest:103,waist:88},
-      {label:"XL",uk:"42",us:"XL",eu:"52",chest:109,waist:94},
-      {label:"XXL",uk:"44",us:"XXL",eu:"54",chest:116,waist:101},
-],
+      {label:"XS",chest:84.5,rng:{chest:[82,87]}},
+      {label:"S",chest:92,rng:{chest:[89,95]}},
+      {label:"M",chest:99.5,rng:{chest:[97,102]}},
+      {label:"L",chest:106.5,rng:{chest:[104,109]}},
+      {label:"XL",chest:114.5,rng:{chest:[112,117]}},
+      {label:"XXL",chest:122,rng:{chest:[119,125]}},
+      {label:"XXXL",chest:129.5,rng:{chest:[127,132]}},
+      {label:"XXXXL",chest:137,rng:{chest:[135,139]}},
+      {label:"XXXXXL",chest:144.5,rng:{chest:[142,147]}},
+    ],
   },
   {
     id:"seasalt-m", name:"Seasalt Cornwall (Men)", origin:"UK", tier:"mid", lastVerified:"2026-10", chartYear:"2026",
@@ -5561,6 +5576,7 @@ const MEN_BRANDS = [
     sources:[{label:"Official size guide",url:"https://www.johnsmedley.com/pages/size-guide",checked:"2026-03"}],
     notes:"Oldest merino wool manufacturer in the world, based in Derbyshire. UK sizing — fine-gauge knitwear runs true to size with a classic tailored silhouette. An exceptional secondhand buy; quality lasts decades.",
     fit:"True to UK size — classic tailored knitwear fit", inconsistencyWarning:false, confidence:88,
+    auditFlag:"No official body chart: John Smedley UK (Dec 2026) has no size-guide page (the old URL 404s). Each product's 'Size & Fit Guide' is per fit (Standard, Easy) and gives body length, chest circumference and sleeve length that read as garment measurements (e.g. Standard Fit M chest 40\", body length 26–27\"), not body sizes, so these figures are unverified.", verifiedBy:"unverified",
     sizes:[
       {label:"S",uk:"36",us:"S",eu:"46",chest:92,waist:78},
       {label:"M",uk:"38",us:"M",eu:"48",chest:98,waist:84},
@@ -5724,17 +5740,19 @@ const MEN_BRANDS = [
     ],
   },
   {
-    id:"icebreaker-merino-m", name:"Icebreaker", origin:"NZ", tier:"sustainable", lastVerified:"2026-03", chartYear:"2026",
-    sources:[{label:"Official size guide",url:"https://www.icebreaker.com/en-gb/size-guide",checked:"2026-03"}],
+    id:"icebreaker-merino-m", name:"Icebreaker", origin:"NZ", tier:"sustainable", lastVerified:"2026-12", chartYear:"2026",
+    sources:[{label:"Official icebreaker UK product-page Size chart, Men's 125 Sphere T-Shirt (chest, cm)",url:"https://eu.icebreaker.com/en-gb/products/merino-blend-125-cool-lite-sphere-short-sleeve-t-shirt-ib0a56zm01c",checked:"2026-12"},{label:"Official icebreaker UK product-page Size chart, Men's 260 Oasis Half Zip base layer (same chart)",url:"https://eu.icebreaker.com/en-gb/products/260-oasis-half-zip-ibb04372580",checked:"2026-12"}],
     notes:"New Zealand merino wool brand. Base layers run slim for performance; mid-layers more relaxed. Merino tops should fit close to the body for temperature regulation. Excellent sustainable secondhand find.",
     fit:"Base layers slim — mid-layers relaxed. Use chest measurement", inconsistencyWarning:true, confidence:83,
+    verifiedBy:"official-page",
     sizes:[
-      {label:"XS",uk:"34",us:"XS",eu:"44",chest:87,waist:73},
-      {label:"S",uk:"36",us:"S",eu:"46",chest:92,waist:78},
-      {label:"M",uk:"38",us:"M",eu:"48",chest:97,waist:83},
-      {label:"L",uk:"40",us:"L",eu:"50",chest:102,waist:88},
-      {label:"XL",uk:"42",us:"XL",eu:"52",chest:108,waist:94},
-      {label:"XXL",uk:"44",us:"XXL",eu:"54",chest:114,waist:100},
+      {label:"XS",chest:86.5,rng:{chest:[84,89]}},
+      {label:"S",chest:91.5,rng:{chest:[89,94]}},
+      {label:"M",chest:98,rng:{chest:[94,102]}},
+      {label:"L",chest:106,rng:{chest:[102,110]}},
+      {label:"XL",chest:114,rng:{chest:[110,118]}},
+      {label:"XXL",chest:122,rng:{chest:[118,126]}},
+      {label:"XXXL",chest:130,rng:{chest:[126,134]}},
     ],
   },
   {
@@ -12751,6 +12769,7 @@ function MeasureGuideModal({ gender, onClose }) {
 
 // ─── ABOUT MODAL ─────────────────────────────────────────────────────────────
 const CHANGELOG = [
+  ["v1.5.33","2026-12-06","Data audit, batch 33: Icebreaker (both entries), John Lewis, Kappa and Kathmandu men's charts re-checked against the brands' own size guides and corrected (e.g. Kappa M is a 97 cm chest, not 92, with EU 46 / UK 36R rather than EU 48 / UK 38, and now runs XS–6XL with hips; Icebreaker XL is a 110–118 cm chest, not 107, and now runs XS–XXXL; John Lewis XL is a 112–117 cm chest, not 109, and now runs XS–XXXXXL; Kathmandu now uses its chest, waist and hip ranges, e.g. M 95–101 / 82–88 / 94–100 cm). John Smedley and Kestin are flagged: they publish garment measurements only, with no body chart."],
   ["v1.5.32","2026-12-05","Data audit, batch 32: George at Asda (second men's entry), Peter Werth, Helly Hansen and Howies (both entries) men's charts re-checked against the brands' own size guides and corrected (e.g. Helly Hansen M is a 103 cm chest, not 96, and now runs XS–XXXL with hips; Peter Werth M is a 96.5–102 cm chest, not 96, and runs S–XL only; Howies M is a 92–97 cm chest, not 97–99, and now runs XS–XXL; George M is a 99–104 cm chest, not 96). Gramicci, Hackett London and HUGO are flagged: they publish garment measurements or size conversions only, with no body chart."],
   ["v1.5.31","2026-12-04","Data audit, batch 31: Finisterre, G-Star RAW, Gabicci and George (ASDA) men's charts re-checked against the brands' own size guides and corrected (e.g. G-Star XL is a 112 cm chest, not 105, and now runs XXS–XXL; Gabicci M fits a 40\" (101.6 cm) chest, not 97 cm, and now runs S–5XL; George M is a 99–104 cm chest, not 97, and now runs XS–4XL; Finisterre now uses its published chest and waist ranges, XS–XXL). FILA (picture-only chart), Filippa K (size conversion and garment measurements only), Folk (garment measurements only) and Forét (size guide offline) flagged as unverified."],
   ["v1.5.30","2026-12-03","Data audit, batch 30: Dockers, Drake's, Drykorn, Ellesse and Farah men's charts re-checked against the brands' own size guides and corrected (e.g. Drake's L is UK 42 at a 106.5 cm chest, not UK 40 at 104; Dockers W28 is EU 44/46, not 38, with a 70.5–73 cm waist, and now runs W28–W60 with seat; Ellesse M is a 96.5–102 cm chest, not 94; Farah M is a 97–103 cm chest, not 97, and now runs XS–XXXL; Drykorn M is a 101.5 cm chest, not 95). Debenhams (no size guide on its own site), Dickies (garment measurements only) and Fila (picture-only chart) flagged as unverified."],

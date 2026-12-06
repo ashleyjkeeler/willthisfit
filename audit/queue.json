@@ -2734,7 +2734,9 @@
   "priority": 2,
   "stored_source": "icebreaker.com",
   "lastVerified": "2026-03",
-  "status": "todo"
+  "status": "verified",
+  "note": "Product-page Size chart (eu.icebreaker.com/en-gb), men's chest ranges cm; old size-guide URL 404s.",
+  "checked": "2026-12-06"
  },
  {
   "id": "icebreaker-merino-m",
@@ -2743,7 +2745,9 @@
   "priority": 2,
   "stored_source": "icebreaker.com",
   "lastVerified": "2026-03",
-  "status": "todo"
+  "status": "verified",
+  "note": "Same official chart as icebreaker-m.",
+  "checked": "2026-12-06"
  },
  {
   "id": "johnlewis-m",
@@ -2752,7 +2756,9 @@
   "priority": 2,
   "stored_source": "johnlewis.com",
   "lastVerified": "2026-03",
-  "status": "todo"
+  "status": "verified",
+  "note": "Product-page Size chart on JL own-brand men's tops (body chest, cm/in); old size-guide page empty.",
+  "checked": "2026-12-06"
  },
  {
   "id": "johnsmedley-m",
@@ -2761,7 +2767,9 @@
   "priority": 2,
   "stored_source": "johnsmedley.com",
   "lastVerified": "2026-03",
-  "status": "todo"
+  "status": "flagged",
+  "note": "Size-guide URL 404s; product Size & Fit Guides are per-fit garment measurements.",
+  "checked": "2026-12-06"
  },
  {
   "id": "kappa-m",
@@ -2770,7 +2778,9 @@
   "priority": 2,
   "stored_source": "kappa.com",
   "lastVerified": "2026-03",
-  "status": "todo"
+  "status": "verified",
+  "note": "kappa.com/pages/mens-size-guide, tops chart (chest/waist/low hip, cm, EU/UK).",
+  "checked": "2026-12-06"
  },
  {
   "id": "kathmandu-m",
@@ -2779,7 +2789,9 @@
   "priority": 2,
   "stored_source": "kathmandu.co.uk",
   "lastVerified": "2026-03",
-  "status": "todo"
+  "status": "verified",
+  "note": "Product-page Size and fit, Men's tops (chest/waist/hip ranges, cm); /size-guide 404s.",
+  "checked": "2026-12-06"
  },
  {
   "id": "kestin-m",
@@ -2788,7 +2800,9 @@
   "priority": 2,
   "stored_source": "kestin.co",
   "lastVerified": "2026-03",
-  "status": "todo"
+  "status": "flagged",
+  "note": "Size-guide URL 404s; product guides are garment laid flat with unit-less 'Chest Size' column.",
+  "checked": "2026-12-06"
  },
  {
   "id": "komodo-m",
@@ -2797,7 +2811,9 @@
   "priority": 2,
   "stored_source": "komodo.co.uk",
   "lastVerified": "2026-03",
-  "status": "todo"
+  "status": "skipped",
+  "note": "komodo.co.uk did not load in the built-in browser (two attempts timed out, 2026-12-06); retry next run.",
+  "checked": "2026-12-06"
  },
  {
   "id": "ksubi-denim-m",

@@ -1,0 +1,123 @@
+{
+ "id": "kathmandu-m",
+ "checked": "2026-12",
+ "chartYear": "2026",
+ "sources": [
+  {
+   "label": "Official Kathmandu UK product-page 'Size and fit', Men's tops (body measurements, cm), Men's Mitre Peak Organic Cotton T-Shirt",
+   "url": "https://www.kathmandu.co.uk/products/mns-mitre-peak-organic-cotton-s-s-tee-pure-navy"
+  },
+  {
+   "label": "Official Kathmandu UK product-page 'Size and fit', Men's tops (same chart), Men's Trailhead Fleece Jacket",
+   "url": "https://www.kathmandu.co.uk/products/mns-trailhead-fleece-jacket-redwood"
+  }
+ ],
+ "rows": [
+  {
+   "label": "XS",
+   "chest": [
+    83,
+    89
+   ],
+   "waist": [
+    70,
+    76
+   ],
+   "hips": [
+    82,
+    88
+   ]
+  },
+  {
+   "label": "S",
+   "chest": [
+    89,
+    95
+   ],
+   "waist": [
+    76,
+    82
+   ],
+   "hips": [
+    88,
+    94
+   ]
+  },
+  {
+   "label": "M",
+   "chest": [
+    95,
+    101
+   ],
+   "waist": [
+    82,
+    88
+   ],
+   "hips": [
+    94,
+    100
+   ]
+  },
+  {
+   "label": "L",
+   "chest": [
+    101,
+    107
+   ],
+   "waist": [
+    88,
+    94
+   ],
+   "hips": [
+    100,
+    106
+   ]
+  },
+  {
+   "label": "XL",
+   "chest": [
+    107,
+    114
+   ],
+   "waist": [
+    94,
+    101
+   ],
+   "hips": [
+    106,
+    113
+   ]
+  },
+  {
+   "label": "XXL",
+   "chest": [
+    114,
+    122
+   ],
+   "waist": [
+    101,
+    109
+   ],
+   "hips": [
+    113,
+    121
+   ]
+  },
+  {
+   "label": "XXXL",
+   "chest": [
+    122,
+    130
+   ],
+   "waist": [
+    109,
+    117
+   ],
+   "hips": [
+    121,
+    129
+   ]
+  }
+ ],
+ "audit": "Stored /size-guide and /pages/size-guide 404. The product-page 'Size and fit' panel gives a 'Men's tops' chart ('All measurements are in cm. Sizes are for New Zealand, Australia and UK markets', with 'How to measure your body'): chest, waist and hip ranges XS-XXXL; identical on a T-shirt and a fleece jacket. UK/US/EU removed (not printed). XS 86/72 -> 83-89/70-76; S 92/78 -> 89-95/76-82; M 98/84 -> 95-101/82-88; L 104/90 -> 101-107/88-94; XL 110/96 -> 107-114/94-101; XXL 117/103 -> 114-122/101-109. Hips added; XXXL added."
+}
