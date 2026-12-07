@@ -1,0 +1,108 @@
+{
+ "id": "mamut-m",
+ "checked": "2026-12",
+ "chartYear": "2026",
+ "sources": [
+  {
+   "label": "Official Mammut UK 'Size & Fit Guides' — Men's Top Sizes (body measurements, cm) on the Sender IN Hooded Jacket Men page",
+   "url": "https://www.mammut.com/uk/en/products/1013-03470-5118/sender-in-hooded-jacket-men"
+  },
+  {
+   "label": "Same chart on the Stoney HS Hooded Jacket Men page",
+   "url": "https://www.mammut.com/uk/en/products/1010-31010-7579/stoney-hs-hooded-jacket-men"
+  }
+ ],
+ "rows": [
+  {
+   "label": "S",
+   "chest": [
+    88,
+    91
+   ],
+   "waist": [
+    74,
+    77
+   ],
+   "hips": [
+    87,
+    90
+   ]
+  },
+  {
+   "label": "M",
+   "chest": [
+    92,
+    99
+   ],
+   "waist": [
+    78,
+    85
+   ],
+   "hips": [
+    91,
+    98
+   ]
+  },
+  {
+   "label": "L",
+   "chest": [
+    100,
+    107
+   ],
+   "waist": [
+    86,
+    93
+   ],
+   "hips": [
+    99,
+    106
+   ]
+  },
+  {
+   "label": "XL",
+   "chest": [
+    108,
+    115
+   ],
+   "waist": [
+    94,
+    102
+   ],
+   "hips": [
+    107,
+    114
+   ]
+  },
+  {
+   "label": "XXL",
+   "chest": [
+    116,
+    123
+   ],
+   "waist": [
+    103,
+    112
+   ],
+   "hips": [
+    115,
+    122
+   ]
+  },
+  {
+   "label": "3XL",
+   "chest": [
+    124,
+    131
+   ],
+   "waist": [
+    113,
+    121
+   ],
+   "hips": [
+    123,
+    130
+   ]
+  }
+ ],
+ "audit": "Stored /uk/en/size-guide 404s and the help centre has no size article. Product-page 'Size & Fit Guides' -> Men's Top Sizes (CM tab; 'How to measure' gives body instructions for chest, waist, hip), identical on two men's jackets. S 90/76 -> 88-91/74-77; M 96/82 -> 92-99/78-85; L 102/88 -> 100-107/86-93; XL 108/94 -> 108-115/94-102; XXL 115/101 -> 116-123/103-112. XS removed (chart starts at S); 3XL and hips added. UK/US/EU removed (not printed)."
+}

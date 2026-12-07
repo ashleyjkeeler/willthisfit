@@ -2822,7 +2822,9 @@
   "priority": 2,
   "stored_source": "ksubi.com",
   "lastVerified": "2026-03",
-  "status": "todo"
+  "status": "verified",
+  "note": "Men's chart on ksubi.com/pages/size-guide (inches; jeans-size rows, waist/hip).",
+  "checked": "2026-12-07"
  },
  {
   "id": "leecooper-m",
@@ -2831,7 +2833,9 @@
   "priority": 2,
   "stored_source": "leecooper.com",
   "lastVerified": "2026-03",
-  "status": "todo"
+  "status": "flagged",
+  "note": "leecooper.com has no shop or size guide; /size-guide 404s.",
+  "checked": "2026-12-07"
  },
  {
   "id": "leejeans-m",
@@ -2840,7 +2844,9 @@
   "priority": 2,
   "stored_source": "lee.com",
   "lastVerified": "2026-03",
-  "status": "todo"
+  "status": "verified",
+  "note": "eu.lee.com/uk-en/size-charts.html Men's Bottoms (cm, natural waist/hips).",
+  "checked": "2026-12-07"
  },
  {
   "id": "lee-denim-m",
@@ -2849,7 +2855,9 @@
   "priority": 2,
   "stored_source": "lee.com",
   "lastVerified": "2026-03",
-  "status": "todo"
+  "status": "verified",
+  "note": "Same Lee Men's Bottoms chart as leejeans-m.",
+  "checked": "2026-12-07"
  },
  {
   "id": "lylescott-m",
@@ -2858,7 +2866,9 @@
   "priority": 2,
   "stored_source": "lyleandscott.com",
   "lastVerified": "2026-01",
-  "status": "todo"
+  "status": "verified",
+  "note": "lyleandscott.com/pages/size-guides Men's Clothing (cm ranges).",
+  "checked": "2026-12-07"
  },
  {
   "id": "lyle2-m",
@@ -2867,7 +2877,9 @@
   "priority": 2,
   "stored_source": "lyleandscott.com",
   "lastVerified": "2026-03",
-  "status": "todo"
+  "status": "verified",
+  "note": "Same Men's Clothing chart; 3XL only in separate Big & Tall chart, not merged.",
+  "checked": "2026-12-07"
  },
  {
   "id": "maharishi-m",
@@ -2876,7 +2888,9 @@
   "priority": 2,
   "stored_source": "maharishi.com",
   "lastVerified": "2026-03",
-  "status": "todo"
+  "status": "flagged",
+  "note": "maharishi.com redirects to unrelated maharishi.org; maharishistore.com gives garment measurements only.",
+  "checked": "2026-12-07"
  },
  {
   "id": "mamut-m",
@@ -2885,7 +2899,9 @@
   "priority": 2,
   "stored_source": "mammut.com",
   "lastVerified": "2026-03",
-  "status": "todo"
+  "status": "verified",
+  "note": "Product-page Men's Top Sizes chart (cm, chest/waist/hip), same on two jackets.",
+  "checked": "2026-12-07"
  },
  {
   "id": "matalan-m",

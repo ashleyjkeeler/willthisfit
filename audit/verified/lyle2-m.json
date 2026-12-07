@@ -1,0 +1,104 @@
+{
+ "id": "lyle2-m",
+ "checked": "2026-12",
+ "chartYear": "2026",
+ "sources": [
+  {
+   "label": "Official Lyle & Scott Size Guides — Menswear, Men's Clothing (body measurements, cm; IN tab kept in _in)",
+   "url": "https://www.lyleandscott.com/pages/size-guides"
+  }
+ ],
+ "rows": [
+  {
+   "label": "XS",
+   "chest": [
+    84,
+    89
+   ],
+   "waist": [
+    71,
+    75
+   ],
+   "_in": {
+    "chest": "33-35",
+    "waist": "28-29.5"
+   }
+  },
+  {
+   "label": "S",
+   "chest": [
+    92,
+    97
+   ],
+   "waist": [
+    76,
+    81
+   ],
+   "_in": {
+    "chest": "36-38",
+    "waist": "30-32"
+   }
+  },
+  {
+   "label": "M",
+   "chest": [
+    99,
+    104
+   ],
+   "waist": [
+    84,
+    89
+   ],
+   "_in": {
+    "chest": "39-41",
+    "waist": "33-35"
+   }
+  },
+  {
+   "label": "L",
+   "chest": [
+    107,
+    112
+   ],
+   "waist": [
+    91,
+    97
+   ],
+   "_in": {
+    "chest": "42-44",
+    "waist": "36-38"
+   }
+  },
+  {
+   "label": "XL",
+   "chest": [
+    114,
+    119
+   ],
+   "waist": [
+    99,
+    104
+   ],
+   "_in": {
+    "chest": "45-47",
+    "waist": "39-41"
+   }
+  },
+  {
+   "label": "XXL",
+   "chest": [
+    122,
+    127
+   ],
+   "waist": [
+    107,
+    112
+   ],
+   "_in": {
+    "chest": "48-50",
+    "waist": "42-44"
+   }
+  }
+ ],
+ "audit": "Same brand and Men's Clothing chart as lylescott-m. S 92/78 -> 92-97/76-81; M 98/84 -> 99-104/84-89; XL 110/96 -> 114-119/99-104; XXL 117/103 -> 122-127/107-112. XS added; 3XL removed (the regular chart ends at XXL; 3XL exists only in the separate Big & Tall chart: 1XL 114-119/99-104, 2XL 125-130/107-112, 3XL 135-140/114-119, 4XL 145-150/122-127, 5XL 150-155/130-135 cm, which was not merged into this entry). UK/US/EU removed (not printed)."
+}
