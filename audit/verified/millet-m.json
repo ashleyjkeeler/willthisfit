@@ -1,0 +1,119 @@
+{
+ "id": "millet-m",
+ "checked": "2026-12",
+ "chartYear": "2026",
+ "sources": [
+  {
+   "label": "Official Millet size guide — Men apparel (body measurements, cm): chest chart and 'Alpha' waist/hip chart, EU English store (no UK store)",
+   "url": "https://www.millet.com/eu_en/size-guide/"
+  }
+ ],
+ "rows": [
+  {
+   "label": "XS",
+   "chest": [
+    85,
+    91
+   ],
+   "waist": [
+    69,
+    75
+   ],
+   "hips": [
+    85,
+    91
+   ]
+  },
+  {
+   "label": "S",
+   "chest": [
+    91,
+    97
+   ],
+   "waist": [
+    75,
+    81
+   ],
+   "hips": [
+    91,
+    97
+   ]
+  },
+  {
+   "label": "M",
+   "chest": [
+    97,
+    103
+   ],
+   "waist": [
+    81,
+    87
+   ],
+   "hips": [
+    97,
+    103
+   ]
+  },
+  {
+   "label": "L",
+   "chest": [
+    103,
+    109
+   ],
+   "waist": [
+    87,
+    93
+   ],
+   "hips": [
+    103,
+    109
+   ]
+  },
+  {
+   "label": "XL",
+   "chest": [
+    109,
+    115
+   ],
+   "waist": [
+    93,
+    99
+   ],
+   "hips": [
+    109,
+    115
+   ]
+  },
+  {
+   "label": "2XL",
+   "chest": [
+    115,
+    121
+   ],
+   "waist": [
+    99,
+    105
+   ],
+   "hips": [
+    115,
+    121
+   ]
+  },
+  {
+   "label": "3XL",
+   "chest": [
+    121,
+    127
+   ],
+   "waist": [
+    105,
+    111
+   ],
+   "hips": [
+    121,
+    127
+   ]
+  }
+ ],
+ "audit": "millet.fr/en/size-guide now lands on millet.com and 404s; millet.com/gb_en/ is a 404, so there is no UK store and the EU English guide is used (the site otherwise localised this browser to Spain). Men apparel, 'Measure your body', cm. Chest from the tops chart (EU SIZE XS-3XL); waist and hips from the 'Alpha' chart on the same page keyed on the same letters (inseam not stored). S 89/74 -> chest 91-97/waist 75-81; M 95/80 -> 97-103/81-87; L 101/86 -> 103-109/87-93; XL 107/92 -> 109-115/93-99; XXL 113/98 -> 2XL 115-121/99-105 (label as printed). XS and 3XL added; hips added. UK/US/EU fields removed (chart prints only the letter 'EU SIZE'). Baselayer (S/M, L/XL, XXL) and Numeric (FR 36-54) charts not stored."
+}

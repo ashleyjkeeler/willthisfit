@@ -1,0 +1,172 @@
+{
+ "id": "napapijri-m",
+ "checked": "2026-12",
+ "chartYear": "2026",
+ "sources": [
+  {
+   "label": "Official Napapijri UK Sizing Charts — Men sizing chart, Jackets & Tops (CM tab; IN tab kept in _in), GB/GBP store",
+   "url": "https://www.napapijri.com/en-gb/pages/size-chart"
+  },
+  {
+   "label": "Linked as 'Size guide' from the Damavand Jumper Men product page",
+   "url": "https://www.napapijri.com/en-gb/products/damavand-jumper-np0a4gju176"
+  }
+ ],
+ "rows": [
+  {
+   "label": "XS",
+   "uk": "36",
+   "eu": "46",
+   "chest": [
+    88,
+    92
+   ],
+   "waist": [
+    78,
+    82
+   ],
+   "hips": [
+    86,
+    90
+   ],
+   "_in": {
+    "chest": "35-36",
+    "waist": "31-32",
+    "hips": "34-35.5"
+   }
+  },
+  {
+   "label": "S",
+   "uk": "38",
+   "eu": "48",
+   "chest": [
+    92,
+    96
+   ],
+   "waist": [
+    82,
+    86
+   ],
+   "hips": [
+    90,
+    94
+   ],
+   "_in": {
+    "chest": "36.5-37.5",
+    "waist": "32.5-33.5",
+    "hips": "36-37"
+   }
+  },
+  {
+   "label": "M",
+   "uk": "40",
+   "eu": "50",
+   "chest": [
+    96,
+    100
+   ],
+   "waist": [
+    86,
+    90
+   ],
+   "hips": [
+    94,
+    98
+   ],
+   "_in": {
+    "chest": "38-39",
+    "waist": "34-35.5",
+    "hips": "37.5-38.5"
+   }
+  },
+  {
+   "label": "L",
+   "uk": "42",
+   "eu": "52",
+   "chest": [
+    100,
+    104
+   ],
+   "waist": [
+    90,
+    94
+   ],
+   "hips": [
+    98,
+    102
+   ],
+   "_in": {
+    "chest": "39.5-41",
+    "waist": "36-37",
+    "hips": "39-40"
+   }
+  },
+  {
+   "label": "XL",
+   "uk": "48",
+   "eu": "56",
+   "chest": [
+    104,
+    111
+   ],
+   "waist": [
+    94,
+    101
+   ],
+   "hips": [
+    102,
+    109
+   ],
+   "_in": {
+    "chest": "41.5-43.5",
+    "waist": "37.5-39.5",
+    "hips": "40.5-43"
+   }
+  },
+  {
+   "label": "XXL",
+   "uk": "50",
+   "eu": "58",
+   "chest": [
+    111,
+    118
+   ],
+   "waist": [
+    101,
+    108
+   ],
+   "hips": [
+    109,
+    116
+   ],
+   "_in": {
+    "chest": "44-46.5",
+    "waist": "40-42.5",
+    "hips": "43.5-45.5"
+   }
+  },
+  {
+   "label": "3XL",
+   "uk": "54",
+   "eu": "62",
+   "chest": [
+    118,
+    125
+   ],
+   "waist": [
+    108,
+    115
+   ],
+   "hips": [
+    116,
+    123
+   ],
+   "_in": {
+    "chest": "47-49",
+    "waist": "43-45",
+    "hips": "46-48.5"
+   }
+  }
+ ],
+ "audit": "napapijri.co.uk now redirects to napapijri.com/en-gb (GB, GBP); /size-guide 404s, the guide is /pages/size-chart (a men's jumper's 'Size guide' links there). Men sizing chart -> Jackets & Tops, 'Size & Fit' with a 'How to Measure' tab; opens in inches, CM tab used (inches in _in). Labels printed 'Xl', 'Xxl', '3xl' stored as XL, XXL, 3XL. Old values were single numbers; now ranges: S 88/74 -> chest 92-96/waist 82-86; M 94/80 -> 96-100/86-90; L 100/86 -> 100-104/90-94; XL 106/92 -> 104-111/94-101; XXL 112/98 -> 111-118/101-108; 3XL 118/104 -> 118-125/108-115. XS and hips added. UK and IT/DE (stored as EU) rows from 'Show International Sizes', as printed: every conversion row jumps at XL (UK 42 -> 48, IT/DE 52 -> 56), so XL = UK 48, XXL = UK 50, 3XL = UK 54 (old data had 42/44/46). US removed (not printed). FR and ES rows not stored."
+}

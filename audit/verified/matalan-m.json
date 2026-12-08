@@ -1,0 +1,102 @@
+{
+ "id": "matalan-m",
+ "checked": "2026-12",
+ "chartYear": "2026",
+ "sources": [
+  {
+   "label": "Official Matalan product-page Size Guide — 'Casual Wear - To Fit Dual Sizes' (cm and inches) on the Navy Heavyweight T-Shirt",
+   "url": "https://www.matalan.co.uk/p/clothing/navy-heavyweight-t-shirt/17850806/"
+  },
+  {
+   "label": "Same chart on the Black Relaxed Hoodie",
+   "url": "https://www.matalan.co.uk/p/clothing/black-relaxed-hoodie/17849228/"
+  }
+ ],
+ "rows": [
+  {
+   "label": "S",
+   "chest": 94,
+   "waist": 81,
+   "_in": {
+    "chest": "37\"",
+    "waist": "32\""
+   }
+  },
+  {
+   "label": "M",
+   "chest": [
+    97,
+    102
+   ],
+   "waist": [
+    84,
+    89
+   ],
+   "_in": {
+    "chest": "38 - 40\"",
+    "waist": "33 - 35\""
+   }
+  },
+  {
+   "label": "L",
+   "chest": [
+    104,
+    109
+   ],
+   "waist": [
+    91,
+    96
+   ],
+   "_in": {
+    "chest": "41 - 43\"",
+    "waist": "36 -38\""
+   }
+  },
+  {
+   "label": "XL",
+   "chest": [
+    112,
+    117
+   ],
+   "waist": [
+    99,
+    104
+   ],
+   "_in": {
+    "chest": "44 - 46\"",
+    "waist": "39 - 41\""
+   }
+  },
+  {
+   "label": "XXL",
+   "chest": [
+    119,
+    124
+   ],
+   "waist": [
+    107,
+    112
+   ],
+   "_in": {
+    "chest": "47 - 49\"",
+    "waist": "42 - 44\""
+   }
+  },
+  {
+   "label": "XXXL",
+   "chest": [
+    127,
+    132
+   ],
+   "waist": [
+    115,
+    120
+   ],
+   "_in": {
+    "chest": "50 - 52\"",
+    "waist": "45 - 47\""
+   }
+  }
+ ],
+ "audit": "Stored /content/size-guide and /size-guide 404; Help Centre has no size article. Product-page Size Guide 'CASUAL WEAR - TO FIT DUAL SIZES' (to-fit = body), identical on a men's t-shirt and a hoodie; printed cm used, inches kept in _in. S 93/78 -> 94/81; M 100/85 -> 97-102/84-89; L 107/92 -> 104-109/91-96; XL 113/98 -> 112-117/99-104; XXL 120/105 -> 119-124/107-112; 3XL 127/112 -> XXXL 127-132/115-120 (label as printed). UK/US/EU removed (not printed in this chart). A second 'TO FIT CHEST / WAIST' table (single chest/waist values 92-127 cm, no size labels) was not stored, as it maps no letter sizes."
+}

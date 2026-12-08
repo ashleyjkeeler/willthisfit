@@ -1,0 +1,75 @@
+{
+ "id": "musto-m",
+ "checked": "2026-12",
+ "chartYear": "2026",
+ "sources": [
+  {
+   "label": "Official Musto UK size guide — Men's & Unisex Jackets & Tops (cm), linked as 'Size Chart' from men's jacket pages",
+   "url": "https://www.musto.com/en_gb/inside-musto/size-guide/unisex-jackets-tops-technical-trousers"
+  },
+  {
+   "label": "Linked from the Men's Corsica Jacket (and the Men's Westmoor Waterproof Jacket)",
+   "url": "https://www.musto.com/en_gb/m-corsica-jkt-82615?color=105"
+  }
+ ],
+ "rows": [
+  {
+   "label": "XS",
+   "chest": 85,
+   "waist": 72,
+   "hips": 87
+  },
+  {
+   "label": "S",
+   "chest": 92,
+   "waist": 79,
+   "hips": 94
+  },
+  {
+   "label": "M",
+   "chest": 99,
+   "waist": 86,
+   "hips": 101
+  },
+  {
+   "label": "MB",
+   "chest": 106,
+   "waist": 93,
+   "hips": 108
+  },
+  {
+   "label": "L",
+   "chest": [
+    106,
+    111
+   ],
+   "waist": 93,
+   "hips": 108
+  },
+  {
+   "label": "LB",
+   "chest": 113,
+   "waist": 100,
+   "hips": 116
+  },
+  {
+   "label": "XL",
+   "chest": 113,
+   "waist": 100,
+   "hips": 116
+  },
+  {
+   "label": "XXL",
+   "chest": 120,
+   "waist": 108,
+   "hips": 123
+  },
+  {
+   "label": "3XL",
+   "chest": 127,
+   "waist": 115,
+   "hips": 130
+  }
+ ],
+ "audit": "Stored /en-gb/size-guide 404s (the bare domain localised this browser to Spain; the UK store is /en_gb/, GBP). Men's jacket pages link 'Size Chart' to 'Men's & Unisex Jackets & Tops' (same link on two jackets): UK sizes XS-3XL plus MB and LB ('Medium Broad' = large girth, medium height; 'Large Broad' = XL girth, large height), chest/waist/hip cm, with height and sleeve rows. S 91/76 -> 92/79/94; M 97/82 -> 99/86/101; L 103/88 -> 106-111/93/108; XL 109/94 -> 113/100/116; XXL 115/100 -> 120/108/123; 3XL 122/107 -> 127/115/130. XS, MB, LB and hips added. UK/US/EU fields removed (no conversions printed). Caveat: the main size-guide page (/en_gb/inside-musto/size-guide) shows an older-looking version of this chart under 'Unisex Jackets, Tops & Technical Trousers' with height and chest only, printing L chest as 106 rather than 106-111 and different heights; the product-linked page was used."
+}

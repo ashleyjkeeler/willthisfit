@@ -1,0 +1,108 @@
+{
+ "id": "moncler-down-m",
+ "checked": "2026-12",
+ "chartYear": "2026",
+ "sources": [
+  {
+   "label": "Official Moncler GB product-page 'Find my size' drawer -> 'Size Chart' tab (cm; 'How to measure' gives body instructions), country set to United Kingdom, on the Drisfall Short Down Jacket",
+   "url": "https://www.moncler.com/en-gb/men/outerwear/short-down-jackets/drisfall-short-down-jacket-dark-blue-L20911A00173597X2779.html"
+  },
+  {
+   "label": "Same chart on the Lencois Long Down Jacket",
+   "url": "https://www.moncler.com/en-gb/men/outerwear/long-down-jackets/lencoise-hooded-long-down-jacket-dark-blue-L20911C00012597YD776.html"
+  }
+ ],
+ "rows": [
+  {
+   "label": "00",
+   "uk": "32",
+   "us": "XXS",
+   "eu": "42",
+   "chest": 84,
+   "waist": 72,
+   "hips": 88
+  },
+  {
+   "label": "0",
+   "uk": "34",
+   "us": "XS",
+   "eu": "44",
+   "chest": 88,
+   "waist": 76,
+   "hips": 92
+  },
+  {
+   "label": "1",
+   "uk": "36",
+   "us": "S",
+   "eu": "46",
+   "chest": 92,
+   "waist": 80,
+   "hips": 96
+  },
+  {
+   "label": "2",
+   "uk": "38",
+   "us": "M",
+   "eu": "48",
+   "chest": 96,
+   "waist": 84,
+   "hips": 100
+  },
+  {
+   "label": "3",
+   "uk": "40",
+   "us": "L",
+   "eu": "50",
+   "chest": 100,
+   "waist": 88,
+   "hips": 104
+  },
+  {
+   "label": "4",
+   "uk": "42",
+   "us": "XL",
+   "eu": "52",
+   "chest": 106,
+   "waist": 94,
+   "hips": 110
+  },
+  {
+   "label": "5",
+   "uk": "44",
+   "us": "XXL",
+   "eu": "54",
+   "chest": 112,
+   "waist": 100,
+   "hips": 116
+  },
+  {
+   "label": "6",
+   "uk": "46",
+   "us": "3XL",
+   "eu": "56",
+   "chest": 118,
+   "waist": 106,
+   "hips": 122
+  },
+  {
+   "label": "7",
+   "uk": "48",
+   "us": "4XL",
+   "eu": "58",
+   "chest": 124,
+   "waist": 112,
+   "hips": 128
+  },
+  {
+   "label": "8",
+   "uk": "50",
+   "us": "5XL",
+   "eu": "60",
+   "chest": 128,
+   "waist": 116,
+   "hips": 132
+  }
+ ],
+ "audit": "Stored /en-gb/size-guide 404s. Product-page 'Find my size' opens a drawer; its 'Size Chart' tab prints Moncler sizes 00-8 with chest/waist/hips in cm and a country row (the 'Find my size' tab is a height/weight recommender and was not used). UK row read with the country set to United Kingdom (00=32 ... 8=50; the size picker also shows 0 = UK 34, 3 = UK 40); US letters and Italy sizes (Germany prints the same) from the same selector, Italy stored as EU. Same on two down jackets. 0 88/74 -> 88/76; 1 94/80 -> 92/80; 2 100/86 -> 96/84; 3 106/92 -> 100/88; 4 112/98 -> 106/94; 5 118/104 -> 112/100. UK '34-35' style ranges replaced by single printed UK sizes. Sizes 00, 6, 7, 8 and hips added. France row (38-56) not stored."
+}

@@ -2910,7 +2910,9 @@
   "priority": 2,
   "stored_source": "matalan.co.uk",
   "lastVerified": "2026-02",
-  "status": "todo"
+  "status": "verified",
+  "note": "Product-page 'Casual Wear - To Fit Dual Sizes' chart (cm+in, chest/waist), same on a tee and a hoodie.",
+  "checked": "2026-12-08"
  },
  {
   "id": "merclon-m",
@@ -2919,7 +2921,9 @@
   "priority": 2,
   "stored_source": "merclondon.co.uk",
   "lastVerified": "2026-03",
-  "status": "todo"
+  "status": "verified",
+  "note": "Now merc.com; Men's Top chart (body, chest only, cm via toggle), UK/GBP store.",
+  "checked": "2026-12-08"
  },
  {
   "id": "millet-m",
@@ -2928,7 +2932,9 @@
   "priority": 2,
   "stored_source": "millet.fr",
   "lastVerified": "2026-03",
-  "status": "todo"
+  "status": "verified",
+  "note": "No UK store; millet.com/eu_en size guide, Men apparel chest + Alpha waist/hip (cm).",
+  "checked": "2026-12-08"
  },
  {
   "id": "moncler-down-m",
@@ -2937,7 +2943,9 @@
   "priority": 2,
   "stored_source": "moncler.com",
   "lastVerified": "2026-03",
-  "status": "todo"
+  "status": "verified",
+  "note": "Product-page 'Size Chart' tab (00-8, chest/waist/hips cm, UK/US/IT rows), same on two down jackets.",
+  "checked": "2026-12-08"
  },
  {
   "id": "montane-m",
@@ -2946,7 +2954,9 @@
   "priority": 2,
   "stored_source": "montane.com",
   "lastVerified": "2026-03",
-  "status": "todo"
+  "status": "verified",
+  "note": "/pages/size-guides Men chart (cm+in): chest (upper wear) and waist (legwear); same on product page.",
+  "checked": "2026-12-08"
  },
  {
   "id": "montane-trail-m",
@@ -2955,7 +2965,9 @@
   "priority": 2,
   "stored_source": "montane.com",
   "lastVerified": "2026-03",
-  "status": "todo"
+  "status": "verified",
+  "note": "Same Men chart as montane-m (no separate trail chart); confirmed on a trail-running tee.",
+  "checked": "2026-12-08"
  },
  {
   "id": "musto-m",
@@ -2964,7 +2976,9 @@
   "priority": 2,
   "stored_source": "musto.com",
   "lastVerified": "2026-01",
-  "status": "todo"
+  "status": "verified",
+  "note": "Product-linked 'Men's & Unisex Jackets & Tops' page (XS-3XL + MB/LB, cm); main guide page shows an older chest-only version.",
+  "checked": "2026-12-08"
  },
  {
   "id": "napapijri-m",
@@ -2973,7 +2987,9 @@
   "priority": 2,
   "stored_source": "napapijri.co.uk",
   "lastVerified": "2026-01",
-  "status": "todo"
+  "status": "verified",
+  "note": "Now napapijri.com/en-gb; /pages/size-chart Men Jackets & Tops, CM tab, ranges + UK/IT rows.",
+  "checked": "2026-12-08"
  },
  {
   "id": "newbalance-m",
