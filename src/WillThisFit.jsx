@@ -27,13 +27,15 @@ import { useState, useEffect, useMemo, useCallback, useRef } from "react";
 import Wardrobe, { api as apiCall } from "./Wardrobe.jsx";
 import { Mark, Wordmark } from "./brand.jsx";
 import { IntegratePage, PressPage, PoweredBy } from "./Pages.jsx";
+import Stats from "./Stats.jsx";
+import { track, trackLanding, trackSettled } from "./track.js";
 
 // ─── URL STATE: deep links (?brand=&size=…), /embed, /press, /integrate ─────
 const URLQ = typeof window !== "undefined" ? new URLSearchParams(window.location.search) : new URLSearchParams();
 const URLPATH = typeof window !== "undefined" ? window.location.pathname : "/";
 const EMBED = URLPATH.startsWith("/embed");
 const pickQ = (key, list, d) => (list.includes(URLQ.get(key)) ? URLQ.get(key) : d);
-const INITIAL_MODE = URLPATH.startsWith("/press") ? "press" : URLPATH.startsWith("/integrate") ? "integrate"
+const INITIAL_MODE = URLPATH.startsWith("/press") ? "press" : URLPATH.startsWith("/integrate") ? "integrate" : URLPATH.startsWith("/stats") ? "stats"
   : ({ convert: "converter", measure: "finder", wardrobe: "wardrobe", history: "history", shoes: "shoes", sizes: "profile" })[URLQ.get("mode")] || "converter";
 
 // ─── API CONFIG (replace with real values) ──────────────────────────────────
@@ -45,7 +47,7 @@ const CONFIG = {
   DEMO_MODE: false,
 };
 const GOOGLE_READY = /\.apps\.googleusercontent\.com$/.test(CONFIG.GOOGLE_CLIENT_ID);
-export const APP_VERSION = "v1.5.36";
+export const APP_VERSION = "v1.6.0";
 
 // ─── URL AUDIT REPORT (2026-03) ─────────────────────────────────────────────
 // Systematic review of all size chart source URLs. Network fetch not possible
@@ -10784,9 +10786,9 @@ export default function App() {
   const setMode = useCallback((m) => {
     setModeRaw(m);
     if (EMBED || typeof window === "undefined") return;
-    const path = m === "press" ? "/press" : m === "integrate" ? "/integrate" : "/";
+    const path = m === "press" ? "/press" : m === "integrate" ? "/integrate" : m === "stats" ? "/stats" : "/";
     if (window.location.pathname !== path) window.history.pushState({}, "", path);
-    if (m === "press" || m === "integrate") window.scrollTo(0, 0);
+    if (m === "press" || m === "integrate" || m === "stats") window.scrollTo(0, 0);
   }, []);
   // Embedded widget: tell the host page our height so its iframe can fit us exactly.
   useEffect(() => {
@@ -10797,7 +10799,7 @@ export default function App() {
     return () => ro.disconnect();
   }, []);
   useEffect(() => {
-    const onPop = () => { const p = window.location.pathname; setModeRaw(p.startsWith("/press") ? "press" : p.startsWith("/integrate") ? "integrate" : "converter"); };
+    const onPop = () => { const p = window.location.pathname; setModeRaw(p.startsWith("/press") ? "press" : p.startsWith("/integrate") ? "integrate" : p.startsWith("/stats") ? "stats" : "converter"); };
     window.addEventListener("popstate", onPop);
     return () => window.removeEventListener("popstate", onPop);
   }, []);
@@ -10855,6 +10857,7 @@ export default function App() {
   }, []);
   const googleLoaded = useGoogleAuth((u, token, exp) => {
     setUser(u); setIdToken(token); setShowLogin(false); setAuthNote("");
+    track("signin");
     try { sessionStorage.setItem("wtf_session", JSON.stringify({ user: u, token, exp })); } catch { /* ignore */ }
   });
   const signOut = useCallback(() => {
@@ -10863,6 +10866,13 @@ export default function App() {
     try { window.google?.accounts.id.disableAutoSelect(); } catch { /* ignore */ }
   }, []);
   const onAuthError = useCallback(() => { signOut(); setAuthNote("Your sign-in has expired. Please sign in again."); setShowLogin(true); }, [signOut]);
+  // ── Anonymous usage counts (see src/track.js and netlify/functions/event.js) ──
+  useEffect(() => { trackLanding(EMBED ? "embed_view" : "view"); }, []);
+  useEffect(() => { if (fromSize.trim()) trackSettled("convert", `${gender}|${fromSystem}|${fromSize.trim()}`); }, [gender, fromSystem, fromSize]);
+  useEffect(() => {
+    const filled = [bust, waist, hips].filter((v) => Number(v) > 0);
+    if (filled.length >= 2) trackSettled("measure", `${gender}|${filled.map((v) => Math.round(Number(v))).join("|")}`);
+  }, [gender, bust, waist, hips]);
   useEffect(() => {
     if (!idToken) return;
     apiCall("/api/me", { token: idToken }).then((d) => setKudos(d.kudos)).catch((e) => { if (e.status === 401) onAuthError(); });
@@ -11197,7 +11207,7 @@ export default function App() {
 
       </>)}
       {/* ── HERO ── */}
-      {!EMBED&&mode!=="press"&&mode!=="integrate"&&(<>
+      {!EMBED&&!["press","integrate","stats"].includes(mode)&&(<>
 
       <div className="hero-wrap" style={{position:"relative",overflow:"hidden",minHeight:"clamp(230px,28vw,340px)",display:"flex",flexDirection:"column",justifyContent:"space-between",gap:16,padding:"clamp(18px,3vw,36px) clamp(16px,4vw,44px) 14px"}} >
         <img
@@ -11338,6 +11348,7 @@ export default function App() {
       <div style={{maxWidth:1240,margin:"0 auto",padding:EMBED?"12px 14px 16px":"28px var(--px) 64px",background:"var(--c-bg)"}}>
         {mode==="integrate"&&<IntegratePage brandNames={[...new Set([...WOMEN_BRANDS,...MEN_BRANDS,...KIDS_BRANDS].map(b=>b.name))].sort()}/>}
         {mode==="press"&&<PressPage facts={PRESS_FACTS}/>}
+        {mode==="stats"&&<Stats user={user} token={idToken} onSignIn={()=>setShowLogin(true)} onAuthError={onAuthError} dark={dark}/>}
 
         {/* CONVERTER */}
         {mode==="converter"&&(
@@ -12079,7 +12090,7 @@ export default function App() {
       </div>
 
       {/* ── WHY SECOND-HAND SIZING MATTERS ── */}
-      {!EMBED&&mode!=="press"&&mode!=="integrate"&&(<>
+      {!EMBED&&!["press","integrate","stats"].includes(mode)&&(<>
 
       <div style={{background:dark?"#0f1d14":"white",borderTop:`1px solid ${dark?"#1e3228":"#e8e4dc"}`,padding:"56px var(--px)"}}>
         <div style={{maxWidth:900,margin:"0 auto"}}>
@@ -12214,6 +12225,7 @@ export default function App() {
           </div>
           <div>
             <div className="ins" style={{fontSize:10,fontWeight:700,letterSpacing:"0.12em",textTransform:"uppercase",opacity:0.4,marginBottom:12}}>WillThisFit</div>
+            <a href="/size-guide/" className="ins" style={{display:"block",color:"rgba(255,255,255,0.65)",fontSize:13,padding:"4px 0",textUnderlineOffset:3}}>Brand size guides A–Z</a>
             {[["integrate","Add WillThisFit to your site","/integrate"],["press","Press and brand","/press"]].map(([m,t,href])=>(
               <a key={m} href={href} className="ins" onClick={e=>{e.preventDefault();setMode(m);}} style={{display:"block",color:"rgba(255,255,255,0.65)",fontSize:13,padding:"4px 0",textUnderlineOffset:3}}>{t}</a>
             ))}
@@ -12223,7 +12235,7 @@ export default function App() {
             <div className="ins" style={{fontSize:10,fontWeight:700,letterSpacing:"0.12em",textTransform:"uppercase",opacity:0.4,marginBottom:12}}>Data quality</div>
             <p className="ins" style={{fontSize:13,opacity:0.6,lineHeight:1.7}}>
               500+ brands · 3,300+ sizes<br/>
-              Last audit: Oct 2026 (34 charts re-checked against official guides)<br/>
+              {PRESS_FACTS.verified} charts re-checked against the brand's own guide since Oct 2026<br/>
               Brands we couldn't confirm are marked 🔍<br/>
               Audit continues brand by brand, winter 2026
             </p>
@@ -12848,6 +12860,7 @@ function MeasureGuideModal({ gender, onClose }) {
 
 // ─── ABOUT MODAL ─────────────────────────────────────────────────────────────
 const CHANGELOG = [
+  ["v1.6.0","2026-12-09","Brand size guides: every brand now has its own page at willthisfit.me/size-guide/ (480 pages, plus Marks & Spencer vintage sizes by decade), readable without the app, with a cm/inch switch, sortable columns you can show or hide, the audit status and the brand's own source. Pages are built from the same data as the app, and only charts re-checked against the brand's own guide are offered to search engines. Anonymous visit counts: no cookies, no IP addresses stored, Do Not Track respected (details in Privacy). The Wardrobe leaderboard now opens once 10 people have joined it; until then it invites founding contributors. Footer audit figure now counts itself instead of saying 34."],
   ["v1.5.36","2026-12-09","Data audit, batch 36: New Balance, Norrøna, On and Organic Basics men's charts re-checked against the brands' own size guides and corrected (e.g. New Balance M is a 97–104 cm chest, not 102, and now runs XS–3XL with hips, from New Balance itself rather than a stockist; On M is a 97–102 cm chest, not 94; Norrøna XL is a 109–114 cm chest, not 108; Organic Basics publishes chest only, so waist was removed and XS dropped). Norse Projects, Nudie Jeans (both entries) and Oliver Spencer flagged: none publishes a body chart (Nudie Jeans and Oliver Spencer give garment measurements only). Conversions not printed by a brand were removed."],
   ["v1.5.35","2026-12-08","Data audit, batch 35: Matalan, Merc London, Millet, Moncler, Montane (both entries), Musto and Napapijri men's charts re-checked against the brands' own size guides and corrected (e.g. Moncler size 3 is a 100 cm chest and UK 40, not 106 cm and UK 40–41, and now runs 00–8 with hips; Musto L is a 106–111 cm chest, not 103, and adds the Medium Broad and Large Broad sizes; Montane XL is a 112 cm chest, not 108; Merc XL is a 109–114 cm chest, not 108, with no waist printed for tops; Napapijri now uses its chest, waist and hip ranges, and its own UK conversion, which prints XL as UK 48). Conversions not printed by a brand were removed."],
   ["v1.5.34","2026-12-07","Data audit, batch 34: Ksubi, Lee (both entries), Lyle & Scott (both entries) and Mammut men's charts re-checked against the brands' own size guides and corrected (e.g. Lyle & Scott M is a 99–104 cm chest, not 97, and now runs XS–XXL; Mammut M is a 92–99 cm chest, not 96, and now runs S–3XL with hips; Lee W32 is an 82.5 cm natural waist, not 81, and now runs W22–W50 with hips; Ksubi W32 is an 86.4 cm (34 in) body waist, not 81, with hips). Lee Cooper (no size guide on its own site) and Maharishi (garment measurements only) are flagged."],
@@ -12906,16 +12919,17 @@ function HelpModal({ onClose }) {
         </div>
         <H>Convert</H><P>Pick the size system you know (e.g. UK), enter your size, and see what it corresponds to at every brand, with body measurements in cm or inches.</P>
         <H>Measure</H><P>Enter your bust/chest, waist and hips. Brands are ranked by how closely their size chart matches your body. Use "How to measure" for tips.</P>
-        <H>My Wardrobe and kudos</H><P>Sign in with Google and open Wardrobe to log clothes you own: the brand, the size on the label and how it fits you. Each report helps other second-hand shoppers, and you earn kudos: 2 for a fit verdict, 5 for two or more flat garment measurements, and 3 extra if you're the first to report that brand and size (up to 40 a day). Removing an item removes its kudos. Join the leaderboard in Wardrobe → Settings with a display name of your choice; it's opt-in, and your email and measurements are never shown. You can delete your account there too.</P>
+        <H>My Wardrobe and kudos</H><P>Sign in with Google and open Wardrobe to log clothes you own: the brand, the size on the label and how it fits you. Each report helps other second-hand shoppers, and you earn kudos: 2 for a fit verdict, 5 for two or more flat garment measurements, and 3 extra if you're the first to report that brand and size (up to 40 a day). Removing an item removes its kudos. Join the leaderboard in Wardrobe → Settings with a display name of your choice; it's opt-in, and your email and measurements are never shown. The leaderboard opens once 10 people have joined it. You can delete your account there too.</P>
         <H>My Sizes</H><P>Save sizes that fit you so we can work out your measurements and suggest sizes at other brands.</P>
         <H>Vintage sizes (Year)</H><P>A size 12 from 1985 isn’t the same as a size 12 today. Pick a decade under “Year” and, where we have evidence, the brand’s sizes from that decade replace today’s. Our decade figures come only from evidence we can point to: the brand’s own dated garment labels that print the body measurements they were made to fit (“to fit bust 34in, hips 36in”), as recorded in the brand’s archive. So far that’s Marks &amp; Spencer women’s sizes from the 1950s to the 1990s, from 290+ dated labels in the M&amp;S Company Archive. Where we don’t have evidence for a brand and decade, we say so and show today’s chart. If you have an old label with “to fit” measurements and know roughly when it was bought, send the details via Contribute.</P>
+        <H>Brand size guides</H><P>Every brand has its own page, listed A–Z at <a href="/size-guide/">willthisfit.me/size-guide</a>, so you can open or share one brand's chart without the app. Each page shows the audit status (✓ re-checked against the brand's own guide, 🔍 couldn't be confirmed, or not yet re-checked), the sources, and a cm/inch switch. Click a column heading to sort; use Columns to hide ones you don't need. Marks &amp; Spencer vintage sizes by decade have a page too.</P>
         <H>Shoes</H><P>Compare UK, EU, US and cm shoe sizes by brand.</P>
         <H>How accurate is the data?</H><P>Every brand shows a confidence score, a last-verified date and a link to its source. Charts are body measurements published by the brand; individual garments vary, so check the item's own measurements when a listing gives them. "Data quality" explains how entries are checked.</P>
         <H>Ranges and audit notes</H><P>Many brands publish a range for each size (e.g. bust 86–90 cm). We show the range exactly as published, and the Measure tab treats any measurement inside it as a perfect match. Where a brand only publishes inches, we convert at exactly 2.54 cm per inch. A red 🔍 note means we couldn't confirm that brand's figures on its own website at the last audit, so treat them with caution.</P>
         <H>Spotted a mistake?</H><P>Use "+ Contribute" to submit a correction. Signing in with Google lets us credit you and follow up.</P>
         <H>Add it to your site</H><P>Shops, sellers and bloggers can put the size checker on their own pages: see "Add WillThisFit to your site" in the footer for the one-line code, an iframe option and a ready-made link for marketplace listings. Links like willthisfit.me/?brand=Zara&amp;size=M open with the brand and size filled in.</P>
         <H>Press and logos</H><P>The Press page (in the footer) has a short description, key facts, logos to download and the design system.</P>
-        <H>Privacy</H><P>No analytics or tracking cookies. See the <a href="/privacy.html" target="_blank" rel="noopener">privacy policy</a>.</P>
+        <H>Privacy</H><P>No cookies and no advertising trackers. We count visits anonymously so we know which pages help people: we store the page, the site you came from and a daily code that can't be traced back to you or linked across days, never your IP address. If your browser sends Do Not Track or Global Privacy Control, nothing is counted. See the <a href="/privacy.html" target="_blank" rel="noopener">privacy policy</a>.</P>
         <H>What's new</H>
         {CHANGELOG.map(([v,d,t])=>(<P key={v}><strong>{v}</strong> <span style={{color:"var(--c-ink-3)"}}>({d})</span> — {t}</P>))}
         <button className="btn ins" onClick={onClose} style={{marginTop:12,padding:"10px 22px",background:"var(--c-brand)",color:"white",borderRadius:8,fontSize:14,fontWeight:600}}>Close</button>
@@ -13100,6 +13114,7 @@ function SubmitModal({ onClose, user, setShowLogin }) {
     setState("loading");
     try {
       await submitToAirtable({ type, ...form });
+      track("contribute");
       setState("done");
     } catch {
       setState("error");

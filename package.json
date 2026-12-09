@@ -1,13 +1,15 @@
 {
   "name": "willthisfit",
   "private": true,
-  "version": "0.0.0",
+  "version": "1.6.0",
   "type": "module",
   "scripts": {
     "dev": "vite",
-    "build": "vite build",
+    "build": "vite build && node scripts/build-pages.mjs dist",
     "lint": "eslint .",
-    "preview": "vite preview"
+    "preview": "vite preview",
+    "pages": "node scripts/build-pages.mjs dist",
+    "test": "node tests/api.test.mjs && node tests/pages.test.mjs"
   },
   "dependencies": {
     "jose": "^5.10.0",

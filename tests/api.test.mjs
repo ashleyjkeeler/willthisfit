@@ -18,7 +18,7 @@ const token = (sub, extra = {}) => new SignJWT({ email: `${sub}@x.com`, name: `U
   .setAudience(process.env.GOOGLE_CLIENT_ID).setSubject(sub).setIssuedAt().setExpirationTime("1h").sign(privateKey);
 
 // ── in-memory PostgREST ──
-const T = { users: [], wardrobe_items: [], kudos_events: [] };
+const T = { users: [], wardrobe_items: [], kudos_events: [], events: [] };
 let seq = 1; const uuid = () => `00000000-0000-4000-8000-${String(seq++).padStart(12, "0")}`;
 const match = (row, params) => [...params].every(([k, v]) => {
   if (["select", "order", "limit", "on_conflict"].includes(k)) return true;
@@ -41,6 +41,7 @@ globalThis.fetch = async (url, opt = {}) => {
   assert.equal(opt.headers.Authorization, undefined, "new-style keys must not go in Authorization");
   const body = opt.body ? JSON.parse(opt.body) : null; const now = new Date().toISOString();
   let out;
+  if (table === "analytics_summary") return new Response(JSON.stringify({ days: body.days, daily: [], events: [{ name: "view", count: T.events.length }], sources: [], pages: [], countries: [], devices: [], accounts: { users: T.users.length } }), { status: 200 });
   if (m === "GET") { const src = T[table] || views(table); out = src.filter((r) => match(r, p)); if (p.get("order")?.startsWith("kudos.desc")) out.sort((a, b) => b.kudos - a.kudos); if (p.get("order")?.startsWith("created_at.desc")) out = out.reverse(); if (p.get("limit")) out = out.slice(0, +p.get("limit")); }
   else if (m === "POST") {
     out = [];
@@ -61,6 +62,9 @@ const me = (await import("../netlify/functions/me.js")).default;
 const wardrobe = (await import("../netlify/functions/wardrobe.js")).default;
 const leaderboard = (await import("../netlify/functions/leaderboard.js")).default;
 const community = (await import("../netlify/functions/community-fit.js")).default;
+const eventMod = await import("../netlify/functions/event.js");
+const event = eventMod.default;
+const stats = (await import("../netlify/functions/stats.js")).default;
 const call = async (fn, method, path, tok, body) => {
   const res = await fn(new Request("https://willthisfit.me" + path, { method, headers: tok ? { authorization: "Bearer " + tok } : {}, body: body ? JSON.stringify(body) : undefined }));
   return { status: res.status, body: await res.json() };
@@ -127,6 +131,39 @@ ok(r.body.rows.length === 1 && r.body.rows[0].reports === 3 && r.body.rows[0].ju
 // delete account
 r = await call(me, "DELETE", "/api/me", B);
 ok(r.body.deleted && !T.users.some((u) => u.google_sub === "bob") && !T.wardrobe_items.some((i) => i.id === bobId), "account deletion cascades");
+
+// analytics: event intake
+const send = (body, headers = {}, ctx = { ip: "203.0.113.9", geo: { country: { code: "GB" } } }) =>
+  event(new Request("https://willthisfit.me/api/event", { method: "POST", headers: { "user-agent": "Mozilla/5.0 (iPhone; CPU iPhone OS 17_0) Mobile/15E148", "content-type": "text/plain", ...headers }, body: typeof body === "string" ? body : JSON.stringify(body) }), ctx);
+let res = await send({ name: "view", path: "/size-guide/zara-women/?brand=Zara&size=12", ref: "https://www.reddit.com/r/Vinted/comments/x", utm_source: "Reddit Post!", utm_campaign: "launch" });
+ok(res.status === 204 && T.events.length === 1, "event stored, 204");
+const ev = T.events[0];
+ok(ev.path === "/size-guide/zara-women/" && ev.ref_host === "reddit.com" && ev.utm_source === "reddit-post-" && ev.country === "GB" && ev.device === "mobile", "event cleaned: no query string, host only, tags normalised");
+ok(/^[0-9a-f]{16}$/.test(ev.visitor) && !JSON.stringify(ev).includes("203.0.113.9") && !JSON.stringify(ev).includes("iPhone"), "no IP or user agent stored, only a 16-char hash");
+await send({ name: "convert" });
+ok(T.events[1].visitor === ev.visitor, "same visitor on the same day hashes the same");
+await send({ name: "convert" }, {}, { ip: "198.51.100.1" });
+ok(T.events[2].visitor !== ev.visitor, "different IP, different visitor");
+ok(eventMod.visitorHash("2026-12-09", "1.2.3.4", "ua", "s") !== eventMod.visitorHash("2026-12-10", "1.2.3.4", "ua", "s"), "hash changes every day");
+const n0 = T.events.length;
+await send({ name: "view" }, { "user-agent": "Googlebot/2.1 (+http://www.google.com/bot.html)" });
+await send({ name: "view" }, { dnt: "1" });
+await send({ name: "steal_data" });
+await send("not json");
+ok(T.events.length === n0, "bots, Do Not Track, unknown events and junk are dropped");
+await send({ name: "view", ref: "https://willthisfit.me/size-guide/" });
+ok(T.events.at(-1).ref_host === null, "own site is not a referrer");
+ok((await event(new Request("https://willthisfit.me/api/event"), {})).status === 405, "GET not allowed");
+
+// analytics: stats are reviewer-only
+ok((await call(stats, "GET", "/api/stats")).status === 401, "stats need sign-in");
+const C = await token("carol");
+ok((await call(stats, "GET", "/api/stats", C)).status === 403, "non-reviewer gets 403");
+T.users.find((u) => u.google_sub === "carol").is_reviewer = true;
+r = await call(stats, "GET", "/api/stats?days=7", C);
+ok(r.status === 200 && r.body.days === 7 && r.body.accounts.users >= 1, "reviewer gets summary");
+r = await call(stats, "GET", "/api/stats?days=9999", C);
+ok(r.body.days === 30, "out-of-range days falls back to 30");
 
 console.log(`api tests: ${pass} passed`);
 srv.close();

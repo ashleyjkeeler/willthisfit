@@ -1,6 +1,11 @@
 // My Wardrobe: clothes that fit (or don't), kudos and the leaderboard.
 // Talks only to our own /api/* functions; the server checks the Google sign-in.
 import { useState, useEffect, useMemo, useCallback } from "react";
+import { track } from "./track.js";
+
+// The public leaderboard stays hidden until this many people are on it: an empty or
+// two-name board makes the site look unused. Until then we show an invitation instead.
+const LEADERBOARD_MIN = 10;
 
 export async function api(path, { method = "GET", body, token } = {}) {
   const res = await fetch(path, {
@@ -37,7 +42,7 @@ export default function Wardrobe({ user, token, onAuthError, onSignIn, onSignOut
   const [more, setMore] = useState(false);
   const [busy, setBusy] = useState(false);
   const [msg, setMsg] = useState(null);
-  const [board, setBoard] = useState({ period: "month", rows: null });
+  const [board, setBoard] = useState({ period: "month", rows: null, onBoard: null });
   const [settingsOpen, setSettingsOpen] = useState(false);
   const [settings, setSettings] = useState(null);
 
@@ -58,6 +63,13 @@ export default function Wardrobe({ user, token, onAuthError, onSignIn, onSignOut
     } catch (e) { fail(e); setItems([]); }
   }, [token, fail, setKudos]);
   useEffect(() => { load(); }, [load]);
+
+  // How many people are on the all-time board decides whether the board is shown at all.
+  useEffect(() => {
+    let live = true;
+    api("/api/leaderboard?period=all").then((d) => live && setBoard((b) => ({ ...b, onBoard: d.rows.length }))).catch(() => live && setBoard((b) => ({ ...b, onBoard: 0 })));
+    return () => { live = false; };
+  }, [kudos?.total]);
 
   useEffect(() => {
     let live = true;
@@ -80,6 +92,7 @@ export default function Wardrobe({ user, token, onAuthError, onSignIn, onSignOut
       const body = { ...form, brand_id: matchedBrand?.id || null, overall_fit: form.overall_fit || null, bought_year: form.bought_year ? +form.bought_year : null, bought_on: form.bought_on || null };
       delete body.gender;
       const r = await api("/api/wardrobe", { method: "POST", token, body });
+      track("wardrobe_add");
       setItems((xs) => [r.item, ...(xs || [])]);
       setKudos(r.kudos);
       const pts = r.earned.reduce((s, p) => s + p.points, 0);
@@ -268,13 +281,26 @@ export default function Wardrobe({ user, token, onAuthError, onSignIn, onSignOut
 }
 
 function Leaderboard({ board, setBoard, ink, soft, line, optedIn, onJoin }) {
+  if (board.onBoard === null) return null;
+  if (board.onBoard < LEADERBOARD_MIN) {
+    const left = LEADERBOARD_MIN - board.onBoard;
+    return (
+      <div style={{ marginTop: 18, textAlign: "left" }}>
+        <h3 style={{ fontSize: 17, color: ink, margin: 0, fontWeight: 600 }}>🌱 Founding contributors</h3>
+        <p className="ins" style={{ fontSize: 13, color: soft, lineHeight: 1.6, margin: "6px 0 0" }}>
+          The leaderboard opens once {LEADERBOARD_MIN} people have joined it{board.onBoard > 0 ? ` (${left} place${left === 1 ? "" : "s"} to go)` : ""}. Log an item you own and join to be one of the first names on it.
+        </p>
+        {onJoin && !optedIn && <button className="btn ins" onClick={onJoin} style={{ marginTop: 10, fontSize: 12, color: "#2d7a4a", background: "none", textDecoration: "underline", padding: 0 }}>Join the leaderboard</button>}
+      </div>
+    );
+  }
   return (
     <div style={{ marginTop: 18, textAlign: "left" }}>
       <div style={{ display: "flex", justifyContent: "space-between", alignItems: "center", flexWrap: "wrap", gap: 8 }}>
         <h3 style={{ fontSize: 17, color: ink, margin: 0, fontWeight: 600 }}>🏆 Leaderboard</h3>
         <div style={{ display: "flex", gap: 6 }}>
           {[["month", "This month"], ["all", "All time"]].map(([p, l]) => (
-            <button key={p} className="btn ins" onClick={() => board.period !== p && setBoard({ period: p, rows: null })} style={{ padding: "5px 12px", borderRadius: 16, fontSize: 12, border: `1px solid ${board.period === p ? "#2d7a4a" : line}`, background: board.period === p ? "#2d7a4a" : "transparent", color: board.period === p ? "white" : soft }}>{l}</button>
+            <button key={p} className="btn ins" onClick={() => board.period !== p && setBoard((b) => ({ ...b, period: p, rows: null }))} style={{ padding: "5px 12px", borderRadius: 16, fontSize: 12, border: `1px solid ${board.period === p ? "#2d7a4a" : line}`, background: board.period === p ? "#2d7a4a" : "transparent", color: board.period === p ? "white" : soft }}>{l}</button>
           ))}
         </div>
       </div>
