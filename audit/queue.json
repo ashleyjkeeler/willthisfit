@@ -2998,7 +2998,9 @@
   "priority": 2,
   "stored_source": "moresports.com",
   "lastVerified": "2026-01",
-  "status": "todo"
+  "status": "verified",
+  "note": "Old source was a retailer. NB UK Customer Care Apparel Size Guide, Men's chart (cm, chest/waist/hips).",
+  "checked": "2026-12-09"
  },
  {
   "id": "norrona-m",
@@ -3007,7 +3009,9 @@
   "priority": 2,
   "stored_source": "norrona.com",
   "lastVerified": "2026-03",
-  "status": "todo"
+  "status": "verified",
+  "note": "/gb/en/size-guide: chest from Men Jacket/Tops, waist from Men Pants (cm); Hip/Seat not stored.",
+  "checked": "2026-12-09"
  },
  {
   "id": "norseprojects-m",
@@ -3016,7 +3020,9 @@
   "priority": 2,
   "stored_source": "norseprojects.com",
   "lastVerified": "2026-03",
-  "status": "todo"
+  "status": "flagged",
+  "note": "Size guide page 404s; FAQ and product 'Size & Fit' sections have no chart.",
+  "checked": "2026-12-09"
  },
  {
   "id": "nudiejeans-m",
@@ -3025,7 +3031,9 @@
   "priority": 2,
   "stored_source": "nudiejeans.com",
   "lastVerified": "2026-03",
-  "status": "todo"
+  "status": "flagged",
+  "note": "Size guide 404s; help centre points to per-item Virtusize garment measurements, no body chart.",
+  "checked": "2026-12-09"
  },
  {
   "id": "nudie-jeans-m",
@@ -3034,7 +3042,9 @@
   "priority": 2,
   "stored_source": "nudiejeans.com",
   "lastVerified": "2026-03",
-  "status": "todo"
+  "status": "flagged",
+  "note": "Size guide 404s; help centre points to per-item Virtusize garment measurements, no body chart.",
+  "checked": "2026-12-09"
  },
  {
   "id": "oliverspencer-m",
@@ -3043,7 +3053,9 @@
   "priority": 2,
   "stored_source": "oliverspencer.co.uk",
   "lastVerified": "2026-03",
-  "status": "todo"
+  "status": "flagged",
+  "note": "Size guide 404s; product pages give garment (laid-flat) measurements only.",
+  "checked": "2026-12-09"
  },
  {
   "id": "onrunning-m",
@@ -3052,7 +3064,9 @@
   "priority": 2,
   "stored_source": "on-running.com",
   "lastVerified": "2026-03",
-  "status": "todo"
+  "status": "verified",
+  "note": "Now on.com; product-page Size Guide - Mens Apparel (body, cm), same on a shirt and a hoodie.",
+  "checked": "2026-12-09"
  },
  {
   "id": "organicbasics-m",
@@ -3061,7 +3075,9 @@
   "priority": 2,
   "stored_source": "organicbasics.com",
   "lastVerified": "2026-02",
-  "status": "todo"
+  "status": "verified",
+  "note": "uk.organicbasics.com product 'Size and Fit Guide' (chest only, cm), same across five tees.",
+  "checked": "2026-12-09"
  },
  {
   "id": "orlebar-m",

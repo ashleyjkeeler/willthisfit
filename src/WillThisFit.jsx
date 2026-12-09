@@ -45,7 +45,7 @@ const CONFIG = {
   DEMO_MODE: false,
 };
 const GOOGLE_READY = /\.apps\.googleusercontent\.com$/.test(CONFIG.GOOGLE_CLIENT_ID);
-export const APP_VERSION = "v1.5.35";
+export const APP_VERSION = "v1.5.36";
 
 // ─── URL AUDIT REPORT (2026-03) ─────────────────────────────────────────────
 // Systematic review of all size chart source URLs. Network fetch not possible
@@ -3783,16 +3783,19 @@ const MEN_BRANDS = [
     ],
   },
   {
-    id:"newbalance-m", name:"New Balance", origin:"US", tier:"sports", lastVerified:"2026-01",
-    sources:[{label:"Official size guide (More Sports NB stockist)",url:"https://www.moresports.com/pages/new-balance-mens-clothing-size-guide",checked:"2026-03"}],
-    notes:"US athletics brand with a long UK manufacturing heritage. US sizing — starts at S (no XS). Relaxed, comfortable athletic cut — roomier than Nike or Adidas. Good for wider builds. XL/XXL run very large vs UK equivalents.", fit:"Relaxed US athletic — roomier than other sports brands",
+    id:"newbalance-m", name:"New Balance", origin:"US", tier:"sports", lastVerified:"2026-12",
+    sources:[{label:"Official New Balance UK Apparel Size Guide — Men's apparel size guide (Centimeters tab; 'How to measure' gives body instructions)",url:"https://www.newbalance.co.uk/customercare-storefront-sizeguide-apparel.html",checked:"2026-12"}],
+    notes:"US athletics brand with a long UK manufacturing heritage. US sizing — men's chart runs XS–3XL. Relaxed, comfortable athletic cut — roomier than Nike or Adidas. Good for wider builds. XL/XXL run very large vs UK equivalents.", fit:"Relaxed US athletic — roomier than other sports brands",
     inconsistencyWarning:false, genericData:false, confidence:84,
+    verifiedBy:"official-page",
     sizes:[
-      {label:"S",uk:"36",us:"S",eu:"46",chest:97,waist:79},
-      {label:"M",uk:"38",us:"M",eu:"48",chest:102,waist:84},
-      {label:"L",uk:"40",us:"L",eu:"50",chest:107,waist:89},
-      {label:"XL",uk:"42",us:"XL",eu:"52",chest:117,waist:99},
-      {label:"XXL",uk:"44",us:"XXL",eu:"54",chest:127,waist:109},
+      {label:"XS",chest:86.5,waist:71.5,hips:83.5,rng:{chest:[84,89],waist:[69,74],hips:[81,86]}},
+      {label:"S",chest:93,waist:76.5,hips:90,rng:{chest:[89,97],waist:[74,79],hips:[86,94]}},
+      {label:"M",chest:100.5,waist:82.5,hips:98,rng:{chest:[97,104],waist:[79,86],hips:[94,102]}},
+      {label:"L",chest:108,waist:90,hips:105.5,rng:{chest:[104,112],waist:[86,94],hips:[102,109]}},
+      {label:"XL",chest:117,waist:99,hips:113,rng:{chest:[112,122],waist:[94,104],hips:[109,117]}},
+      {label:"2XL",chest:128.5,waist:110.5,hips:122,rng:{chest:[122,135],waist:[104,117],hips:[117,127]}},
+      {label:"3XL",chest:140,waist:122,hips:132,rng:{chest:[135,145],waist:[117,127],hips:[127,137]}},
     ],
   },
   {
@@ -4132,18 +4135,18 @@ const MEN_BRANDS = [
     ],
   },
   {
-    id:"organicbasics-m", name:"Organic Basics", origin:"DK", tier:"sustainable", lastVerified:"2026-02",
-    sources:[{label:"Official size guide",url:"https://organicbasics.com/pages/size-guide",checked:"2026-02"}],
+    id:"organicbasics-m", name:"Organic Basics", origin:"DK", tier:"sustainable", lastVerified:"2026-12",
+    sources:[{label:"Official Organic Basics UK store product-page 'Size and Fit Guide' (Centimeters table) on the True Heavy Regular Fit Tee",url:"https://uk.organicbasics.com/products/mens-true-heavy-regular-fit-tee-6-pack-black",checked:"2026-12"},{label:"Same chart on the True Heavy Boxy Fit Tee (also True Regular, True Boxy and True Extra Heavy Boxy tees)",url:"https://uk.organicbasics.com/products/mens-true-heavy-boxy-fit-tee-3-pack-steamy-stripe",checked:"2026-12"}],
     notes:"Danish sustainable basics brand. EU sizing. Fitted base layers and relaxed tops in GOTS-certified organic cotton and Tencel. Slim, Scandinavian silhouette. Excellent ethical credentials.",
     fit:"EU sizing — base layers slim, tops relaxed", inconsistencyWarning:false, confidence:74,
+    verifiedBy:"official-page",
     sizes:[
-      {label:"XS",uk:"34",us:"XS",eu:"44",chest:86,waist:71},
-      {label:"S",uk:"36",us:"S",eu:"46",chest:91,waist:76},
-      {label:"M",uk:"38",us:"M",eu:"48",chest:96,waist:81},
-      {label:"L",uk:"40",us:"L",eu:"50",chest:102,waist:87},
-      {label:"XL",uk:"42",us:"XL",eu:"52",chest:108,waist:93},
-      {label:"XXL",uk:"44",us:"XXL",eu:"54",chest:114,waist:99},
-],
+      {label:"S",chest:96.5,rng:{chest:[95,98]}},
+      {label:"M",chest:100.5,rng:{chest:[99,102]}},
+      {label:"L",chest:104.5,rng:{chest:[103,106]}},
+      {label:"XL",chest:110.5,rng:{chest:[109,112]}},
+      {label:"XXL",chest:116.5,rng:{chest:[115,118]}},
+    ],
   },
 
   // ══════════════════════════════════════════
@@ -4305,6 +4308,7 @@ const MEN_BRANDS = [
     sources:[{label:"Official size guide",url:"https://norseprojects.com/pages/size-guide",checked:"2026-03"}],
     notes:"Copenhagen minimalist brand known for immaculate construction and Pantone-precise colours. EU sizing is precise and consistent — runs true to a slim-regular fit. Most pieces have a clean tailored silhouette without being skin-tight. A highly sought-after Vinted and Depop brand.",
     fit:"True to EU — slim-regular, clean tailored silhouette", inconsistencyWarning:false, confidence:76,
+    auditFlag:"No official body chart: Norse Projects' size-guide page no longer exists (Dec 2026), its FAQ has no sizing article, and the 'Size & Fit' section on product pages is empty (checked on a shirt and a jacket). These figures are unverified.", verifiedBy:"unverified",
     sizes:[
       {label:"XS",uk:"34",us:"XS",eu:"44",chest:88,waist:73},
       {label:"S",uk:"36",us:"S",eu:"46",chest:93,waist:78},
@@ -4319,6 +4323,7 @@ const MEN_BRANDS = [
     sources:[{label:"Official size guide",url:"https://www.nudiejeans.com/size-guide",checked:"2026-03"}],
     notes:"Swedish sustainable denim brand using 100% organic cotton. Waist/inseam sizing in inches — runs true to measurement. Key point: raw denim shrinks 1–1.5 inches in waist and 2–3 inches in length after first wash. Size up one waist for raw styles if you plan to wash. Washed styles are true. Exceptional secondhand value — the brand offers free repairs for life.",
     fit:"True to inch measurement — size up one waist in raw denim", inconsistencyWarning:true, confidence:87,
+    auditFlag:"No official body chart: Nudie Jeans' size-guide page no longer exists (Dec 2026). Its help centre says to use the per-item 'Virtual Size Guide' (Virtusize), which gives garment measurements, not body waist sizes. These waist figures are unverified, so check each listing's garment measurements.", verifiedBy:"unverified",
     sizes:[
       {label:"W28",uk:"28",us:"28",eu:"38",chest:null,waist:71},
       {label:"W29",uk:"29",us:"29",eu:"39",chest:null,waist:74},
@@ -5125,17 +5130,18 @@ const MEN_BRANDS = [
     ],
   },
   {
-    id:"onrunning-m", name:"On Running", origin:"CH", tier:"premium", lastVerified:"2026-03", chartYear:"2026",
-    sources:[{label:"Official size guide",url:"https://www.on-running.com/en-gb/pages/size-guide",checked:"2026-03"}],
+    id:"onrunning-m", name:"On Running", origin:"CH", tier:"premium", lastVerified:"2026-12", chartYear:"2026",
+    sources:[{label:"Official On UK product-page 'Size chart' — Size Guide - Mens Apparel ('Your body measurements in centimeters'), on the Men's Climate Shirt",url:"https://www.on.com/en-gb/products/climate-shirt-m-1mg3068/mens/black-apparel-1MG30680553",checked:"2026-12"},{label:"Same chart on the Men's Climate Zip Hoodie",url:"https://www.on.com/en-gb/products/climate-zip-hoodie-m-1mg3069/mens/black-apparel-1MG30690553",checked:"2026-12"}],
     notes:"Swiss running performance brand with a cult following for their Cloud running shoes. Apparel EU sizing — slim performance fit throughout. Base layers run small; mid layers regular. Running shorts and tights sized by waist in EU. Footwear runs true to UK size.",
     fit:"Slim performance fit — size up one for casual wear", inconsistencyWarning:true, confidence:83,
+    verifiedBy:"official-page",
     sizes:[
-      {label:"XS",uk:"34",us:"XS",eu:"44",chest:82,waist:68},
-      {label:"S",uk:"36",us:"S",eu:"46",chest:88,waist:74},
-      {label:"M",uk:"38",us:"M",eu:"48",chest:94,waist:80},
-      {label:"L",uk:"40",us:"L",eu:"50",chest:100,waist:86},
-      {label:"XL",uk:"42",us:"XL",eu:"52",chest:106,waist:92},
-      {label:"XXL",uk:"44",us:"XXL",eu:"54",chest:112,waist:98},
+      {label:"XS",chest:90,waist:75,hips:89},
+      {label:"S",chest:93.5,waist:79,hips:92.5,rng:{chest:[91,96],waist:[76,82],hips:[90,95]}},
+      {label:"M",chest:99.5,waist:86,hips:98.5,rng:{chest:[97,102],waist:[83,89],hips:[96,101]}},
+      {label:"L",chest:105.5,waist:93,hips:104.5,rng:{chest:[103,108],waist:[90,96],hips:[102,107]}},
+      {label:"XL",chest:113,waist:101,hips:110.5,rng:{chest:[109,117],waist:[97,105],hips:[108,113]}},
+      {label:"XXL",chest:122,waist:110,hips:116.5,rng:{chest:[118,126],waist:[106,114],hips:[114,119]}},
     ],
   },
   {
@@ -5217,17 +5223,18 @@ const MEN_BRANDS = [
     ],
   },
   {
-    id:"norrona-m", name:"Norrøna", origin:"NO", tier:"premium", lastVerified:"2026-03", chartYear:"2026",
-    sources:[{label:"Official size guide",url:"https://www.norrona.com/en-GB/size-guide/",checked:"2026-03"}],
+    id:"norrona-m", name:"Norrøna", origin:"NO", tier:"premium", lastVerified:"2026-12", chartYear:"2026",
+    sources:[{label:"Official Norrøna UK size guide — Men Jacket/Tops and Men Pants, Metric (cm), UK (GBP) store",url:"https://www.norrona.com/gb/en/size-guide",checked:"2026-12"}],
     notes:"Norwegian outdoor brand making exceptional technical clothing since 1929. EU sizing — technical range runs slim for performance; touring and leisure range regular. The Falketind and Trollveggen lines are their most popular. A prestige outdoor secondhand brand — hardshells hold their value extremely well.",
     fit:"Technical slim — touring range true to EU", inconsistencyWarning:true, confidence:84,
+    verifiedBy:"official-page",
     sizes:[
-      {label:"XS",uk:"34",us:"XS",eu:"44",chest:84,waist:70},
-      {label:"S",uk:"36",us:"S",eu:"46",chest:90,waist:76},
-      {label:"M",uk:"38",us:"M",eu:"48",chest:96,waist:82},
-      {label:"L",uk:"40",us:"L",eu:"50",chest:102,waist:88},
-      {label:"XL",uk:"42",us:"XL",eu:"52",chest:108,waist:94},
-      {label:"XXL",uk:"44",us:"XXL",eu:"54",chest:115,waist:101},
+      {label:"XS",chest:87.5,waist:73.5,rng:{chest:[85,90],waist:[71,76]}},
+      {label:"S",chest:93.5,waist:79.5,rng:{chest:[91,96],waist:[77,82]}},
+      {label:"M",chest:99.5,waist:86,rng:{chest:[97,102],waist:[83,89]}},
+      {label:"L",chest:105.5,waist:92.5,rng:{chest:[103,108],waist:[90,95]}},
+      {label:"XL",chest:111.5,waist:98.5,rng:{chest:[109,114],waist:[96,101]}},
+      {label:"XXL",chest:118,waist:104.5,rng:{chest:[115,121],waist:[102,107]}},
     ],
   },
   {
@@ -5465,6 +5472,7 @@ const MEN_BRANDS = [
     sources:[{label:"Official size guide",url:"https://www.nudiejeans.com/pages/size-guide",checked:"2026-03"}],
     notes:"Swedish premium denim brand with a repair programme and ethical production. Runs slightly small — size up one waist. Raw denim stretches with wear. An excellent secondhand investment; the brand actively supports repair and resale.",
     fit:"Size up one waist — raw denim stretches with wear", inconsistencyWarning:true, confidence:86,
+    auditFlag:"No official body chart: Nudie Jeans' size-guide page no longer exists (Dec 2026). Its help centre says to use the per-item 'Virtual Size Guide' (Virtusize), which gives garment measurements, not body waist sizes. These waist figures are unverified, so check each listing's garment measurements.", verifiedBy:"unverified",
     sizes:[
       {label:"W28",uk:"W28",us:"28",eu:"38",chest:null,waist:69},
       {label:"W29",uk:"W29",us:"29",eu:"39",chest:null,waist:72},
@@ -5623,6 +5631,7 @@ const MEN_BRANDS = [
     sources:[{label:"Official size guide",url:"https://www.oliverspencer.co.uk/pages/size-guide",checked:"2026-03"}],
     notes:"British ethical menswear brand making unstructured suits and relaxed tailoring in UK and Europe. Relaxed unstructured cut — slightly generous in body. Excellent secondhand investment.",
     fit:"Relaxed unstructured cut — slightly generous in body", inconsistencyWarning:false, confidence:83,
+    auditFlag:"No official body chart: Oliver Spencer's size-guide page no longer exists (Dec 2026). Product pages give garment measurements only ('taken from the outside of the garment, lying flat and then doubled'), e.g. a jumper's M is 107 cm around the garment chest. These body figures are unverified.", verifiedBy:"unverified",
     sizes:[
       {label:"XS",uk:"34",us:"XS",eu:"44",chest:87,waist:73},
       {label:"S",uk:"36",us:"S",eu:"46",chest:93,waist:79},
@@ -12839,6 +12848,7 @@ function MeasureGuideModal({ gender, onClose }) {
 
 // ─── ABOUT MODAL ─────────────────────────────────────────────────────────────
 const CHANGELOG = [
+  ["v1.5.36","2026-12-09","Data audit, batch 36: New Balance, Norrøna, On and Organic Basics men's charts re-checked against the brands' own size guides and corrected (e.g. New Balance M is a 97–104 cm chest, not 102, and now runs XS–3XL with hips, from New Balance itself rather than a stockist; On M is a 97–102 cm chest, not 94; Norrøna XL is a 109–114 cm chest, not 108; Organic Basics publishes chest only, so waist was removed and XS dropped). Norse Projects, Nudie Jeans (both entries) and Oliver Spencer flagged: none publishes a body chart (Nudie Jeans and Oliver Spencer give garment measurements only). Conversions not printed by a brand were removed."],
   ["v1.5.35","2026-12-08","Data audit, batch 35: Matalan, Merc London, Millet, Moncler, Montane (both entries), Musto and Napapijri men's charts re-checked against the brands' own size guides and corrected (e.g. Moncler size 3 is a 100 cm chest and UK 40, not 106 cm and UK 40–41, and now runs 00–8 with hips; Musto L is a 106–111 cm chest, not 103, and adds the Medium Broad and Large Broad sizes; Montane XL is a 112 cm chest, not 108; Merc XL is a 109–114 cm chest, not 108, with no waist printed for tops; Napapijri now uses its chest, waist and hip ranges, and its own UK conversion, which prints XL as UK 48). Conversions not printed by a brand were removed."],
   ["v1.5.34","2026-12-07","Data audit, batch 34: Ksubi, Lee (both entries), Lyle & Scott (both entries) and Mammut men's charts re-checked against the brands' own size guides and corrected (e.g. Lyle & Scott M is a 99–104 cm chest, not 97, and now runs XS–XXL; Mammut M is a 92–99 cm chest, not 96, and now runs S–3XL with hips; Lee W32 is an 82.5 cm natural waist, not 81, and now runs W22–W50 with hips; Ksubi W32 is an 86.4 cm (34 in) body waist, not 81, with hips). Lee Cooper (no size guide on its own site) and Maharishi (garment measurements only) are flagged."],
   ["v1.5.33","2026-12-06","Data audit, batch 33: Icebreaker (both entries), John Lewis, Kappa and Kathmandu men's charts re-checked against the brands' own size guides and corrected (e.g. Kappa M is a 97 cm chest, not 92, with EU 46 / UK 36R rather than EU 48 / UK 38, and now runs XS–6XL with hips; Icebreaker XL is a 110–118 cm chest, not 107, and now runs XS–XXXL; John Lewis XL is a 112–117 cm chest, not 109, and now runs XS–XXXXXL; Kathmandu now uses its chest, waist and hip ranges, e.g. M 95–101 / 82–88 / 94–100 cm). John Smedley and Kestin are flagged: they publish garment measurements only, with no body chart."],

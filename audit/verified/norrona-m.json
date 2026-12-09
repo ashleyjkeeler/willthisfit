@@ -1,0 +1,80 @@
+{
+ "id": "norrona-m",
+ "checked": "2026-12",
+ "chartYear": "2026",
+ "sources": [
+  {
+   "label": "Official Norrøna UK size guide — Men Jacket/Tops and Men Pants, Metric (cm), UK (GBP) store",
+   "url": "https://www.norrona.com/gb/en/size-guide"
+  }
+ ],
+ "rows": [
+  {
+   "label": "XS",
+   "chest": [
+    85,
+    90
+   ],
+   "waist": [
+    71,
+    76
+   ]
+  },
+  {
+   "label": "S",
+   "chest": [
+    91,
+    96
+   ],
+   "waist": [
+    77,
+    82
+   ]
+  },
+  {
+   "label": "M",
+   "chest": [
+    97,
+    102
+   ],
+   "waist": [
+    83,
+    89
+   ]
+  },
+  {
+   "label": "L",
+   "chest": [
+    103,
+    108
+   ],
+   "waist": [
+    90,
+    95
+   ]
+  },
+  {
+   "label": "XL",
+   "chest": [
+    109,
+    114
+   ],
+   "waist": [
+    96,
+    101
+   ]
+  },
+  {
+   "label": "XXL",
+   "chest": [
+    115,
+    121
+   ],
+   "waist": [
+    102,
+    107
+   ]
+  }
+ ],
+ "audit": "Stored /en-GB/size-guide/ redirects to a 404; the guide is /gb/en/size-guide (UK, GBP). Men Jacket/Tops (cm) prints body height, 1. Chest, 2. Hip, 3. Seat and arm length on XS-XXL; Men Pants prints Waist, Seat and inside leg on the same letters. Chest from Jacket/Tops; waist from Men Pants (as done for Millet, Montane and Regatta). Tops 'Hip' (drawn at about waist level in the diagram) and 'Seat' were not stored, as neither maps cleanly onto our waist/hips fields. XS 84/70 -> chest 85-90/waist 71-76; M 96/82 -> 97-102/83-89; XL 108/94 -> 109-114/96-101; XXL 115/101 -> 115-121/102-107. UK/US/EU removed (not printed)."
+}

@@ -1,0 +1,119 @@
+{
+ "id": "newbalance-m",
+ "checked": "2026-12",
+ "chartYear": "2026",
+ "sources": [
+  {
+   "label": "Official New Balance UK Apparel Size Guide — Men's apparel size guide (Centimeters tab; 'How to measure' gives body instructions)",
+   "url": "https://www.newbalance.co.uk/customercare-storefront-sizeguide-apparel.html"
+  }
+ ],
+ "rows": [
+  {
+   "label": "XS",
+   "chest": [
+    84,
+    89
+   ],
+   "waist": [
+    69,
+    74
+   ],
+   "hips": [
+    81,
+    86
+   ]
+  },
+  {
+   "label": "S",
+   "chest": [
+    89,
+    97
+   ],
+   "waist": [
+    74,
+    79
+   ],
+   "hips": [
+    86,
+    94
+   ]
+  },
+  {
+   "label": "M",
+   "chest": [
+    97,
+    104
+   ],
+   "waist": [
+    79,
+    86
+   ],
+   "hips": [
+    94,
+    102
+   ]
+  },
+  {
+   "label": "L",
+   "chest": [
+    104,
+    112
+   ],
+   "waist": [
+    86,
+    94
+   ],
+   "hips": [
+    102,
+    109
+   ]
+  },
+  {
+   "label": "XL",
+   "chest": [
+    112,
+    122
+   ],
+   "waist": [
+    94,
+    104
+   ],
+   "hips": [
+    109,
+    117
+   ]
+  },
+  {
+   "label": "2XL",
+   "chest": [
+    122,
+    135
+   ],
+   "waist": [
+    104,
+    117
+   ],
+   "hips": [
+    117,
+    127
+   ]
+  },
+  {
+   "label": "3XL",
+   "chest": [
+    135,
+    145
+   ],
+   "waist": [
+    117,
+    127
+   ],
+   "hips": [
+    127,
+    137
+   ]
+  }
+ ],
+ "audit": "Old source was a retailer (More Sports), not New Balance. newbalance.co.uk/size-guide/ 404s; the Customer Care 'Apparel Sizing' page has the Men's apparel chart (XS-3XL, chest/waist/hips, body measurements). Centimeters tab used. S 97/79 -> chest 89-97/waist 74-79; M 102/84 -> 97-104/79-86; L 107/89 -> 104-112/86-94; XL 117/99 -> 112-122/94-104; XXL 127/109 -> 2XL 122-135/104-117 (label as printed). XS, 3XL and hips added. UK/US/EU removed (the men's chart prints none). The Inches tab has copy errors (2XL waist printed as 48-53 in, the same as its chest; 3XL waist 46-50 in, the same as 2XL hips), so no inch values were kept."
+}

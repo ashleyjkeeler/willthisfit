@@ -1,0 +1,129 @@
+{
+ "id": "onrunning-m",
+ "checked": "2026-12",
+ "chartYear": "2026",
+ "sources": [
+  {
+   "label": "Official On UK product-page 'Size chart' — Size Guide - Mens Apparel ('Your body measurements in centimeters'), on the Men's Climate Shirt",
+   "url": "https://www.on.com/en-gb/products/climate-shirt-m-1mg3068/mens/black-apparel-1MG30680553"
+  },
+  {
+   "label": "Same chart on the Men's Climate Zip Hoodie",
+   "url": "https://www.on.com/en-gb/products/climate-zip-hoodie-m-1mg3069/mens/black-apparel-1MG30690553"
+  }
+ ],
+ "rows": [
+  {
+   "label": "XS",
+   "chest": 90,
+   "waist": 75,
+   "hips": 89,
+   "_in": {
+    "chest": "35.4",
+    "waist": "29.5",
+    "hips": "35"
+   }
+  },
+  {
+   "label": "S",
+   "chest": [
+    91,
+    96
+   ],
+   "waist": [
+    76,
+    82
+   ],
+   "hips": [
+    90,
+    95
+   ],
+   "_in": {
+    "chest": "35.8-37.8",
+    "waist": "29.9-32.3",
+    "hips": "35.4-37.4"
+   }
+  },
+  {
+   "label": "M",
+   "chest": [
+    97,
+    102
+   ],
+   "waist": [
+    83,
+    89
+   ],
+   "hips": [
+    96,
+    101
+   ],
+   "_in": {
+    "chest": "38.2-40.2",
+    "waist": "32.7-35",
+    "hips": "37.8-39.8"
+   }
+  },
+  {
+   "label": "L",
+   "chest": [
+    103,
+    108
+   ],
+   "waist": [
+    90,
+    96
+   ],
+   "hips": [
+    102,
+    107
+   ],
+   "_in": {
+    "chest": "40.6-42.5",
+    "waist": "35.4-37.8",
+    "hips": "40.2-42.1"
+   }
+  },
+  {
+   "label": "XL",
+   "chest": [
+    109,
+    117
+   ],
+   "waist": [
+    97,
+    105
+   ],
+   "hips": [
+    108,
+    113
+   ],
+   "_in": {
+    "chest": "42.9-46.1",
+    "waist": "38.2-41.3",
+    "hips": "42.5-44.5"
+   }
+  },
+  {
+   "label": "XXL",
+   "chest": [
+    118,
+    126
+   ],
+   "waist": [
+    106,
+    114
+   ],
+   "hips": [
+    114,
+    119
+   ],
+   "_in": {
+    "chest": "46.5-49.6",
+    "waist": "41.7-44.9",
+    "hips": "44.9-46.9"
+   }
+  }
+ ],
+ "audit": "on-running.com is now on.com; /en-gb/pages/size-guide and /en-gb/size-guide don't lead to a guide. Product-page 'Size chart' -> 'Size Guide - Mens Apparel', 'Your body measurements', with how-to-measure text for chest, waist and hip; Centimeters tab used, inches in _in. Same on a men's shirt and a zip hoodie. XS prints single values (90/75/89), stored as printed. XS 82/68 -> 90/75; S 88/74 -> 91-96/76-82; M 94/80 -> 97-102/83-89; L 100/86 -> 103-108/90-96; XL 106/92 -> 109-117/97-105; XXL 112/98 -> 118-126/106-114. Hips added. UK/US/EU removed (not printed)."
+}
