@@ -1,0 +1,104 @@
+{
+ "id": "champion-m",
+ "checked": "2026-12",
+ "chartYear": "2026",
+ "sources": [
+  {
+   "label": "Official Champion size guides (Men's Tops, inches)",
+   "url": "https://www.champion.com/pages/size-guides"
+  }
+ ],
+ "rows": [
+  {
+   "label": "XS",
+   "chest": [
+    81.3,
+    91.4
+   ],
+   "waist": [
+    71.1,
+    76.2
+   ],
+   "_in": {
+    "chest": "32-36",
+    "waist": "28-30"
+   }
+  },
+  {
+   "label": "S",
+   "chest": [
+    91.4,
+    96.5
+   ],
+   "waist": [
+    76.2,
+    81.3
+   ],
+   "_in": {
+    "chest": "36-38",
+    "waist": "30-32"
+   }
+  },
+  {
+   "label": "M",
+   "chest": [
+    96.5,
+    104.1
+   ],
+   "waist": [
+    81.3,
+    88.9
+   ],
+   "_in": {
+    "chest": "38-41",
+    "waist": "32-35"
+   }
+  },
+  {
+   "label": "L",
+   "chest": [
+    104.1,
+    114.3
+   ],
+   "waist": [
+    88.9,
+    99.1
+   ],
+   "_in": {
+    "chest": "41-45",
+    "waist": "35-39"
+   }
+  },
+  {
+   "label": "XL",
+   "chest": [
+    114.3,
+    124.5
+   ],
+   "waist": [
+    99.1,
+    111.8
+   ],
+   "_in": {
+    "chest": "45-49",
+    "waist": "39-44"
+   }
+  },
+  {
+   "label": "2XL",
+   "chest": [
+    124.5,
+    134.6
+   ],
+   "waist": [
+    111.8,
+    121.9
+   ],
+   "_in": {
+    "chest": "49-53",
+    "waist": "44-48"
+   }
+  }
+ ],
+ "audit": "Old /pages/size-charts 404s; guide is /pages/size-guides, Men's Tops Size Guide. Inches only: cm = in x 2.54 rounded to 0.1, originals in _in. XS 88/73 -> 81.3-91.4/71.1-76.2; M 99/84 -> 96.5-104.1/81.3-88.9; XL 111/97 -> 114.3-124.5/99.1-111.8; old XXL 118/104 -> 2XL 124.5-134.6/111.8-121.9. UK/EU removed (not printed; old UK 34-36 etc. were conventions)."
+}

@@ -1,0 +1,81 @@
+{
+ "id": "montane-m",
+ "checked": "2026-12",
+ "chartYear": "2026",
+ "sources": [
+  {
+   "label": "Official Montane UK size guide — Men (cm and inches), GB/GBP store",
+   "url": "https://montane.com/pages/size-guides"
+  },
+  {
+   "label": "Same Men chart in the 'Size and Fit Guides' on the Men's Dart Nano T-Shirt (trail running range)",
+   "url": "https://montane.com/products/montane-mens-dart-nano-t-shirt-regular-fit"
+  }
+ ],
+ "rows": [
+  {
+   "label": "XS",
+   "chest": 92,
+   "waist": 71,
+   "_in": {
+    "chest": "36\"",
+    "waist": "28\""
+   }
+  },
+  {
+   "label": "S",
+   "chest": 97,
+   "waist": 76,
+   "_in": {
+    "chest": "38\"",
+    "waist": "30\""
+   }
+  },
+  {
+   "label": "M",
+   "chest": 102,
+   "waist": 81,
+   "_in": {
+    "chest": "40\"",
+    "waist": "32\""
+   }
+  },
+  {
+   "label": "L",
+   "chest": 107,
+   "waist": 86,
+   "_in": {
+    "chest": "42\"",
+    "waist": "34\""
+   }
+  },
+  {
+   "label": "XL",
+   "chest": 112,
+   "waist": 91,
+   "_in": {
+    "chest": "44\"",
+    "waist": "36\""
+   }
+  },
+  {
+   "label": "XXL",
+   "chest": 117,
+   "waist": 96,
+   "_in": {
+    "chest": "46\"",
+    "waist": "38\""
+   }
+  },
+  {
+   "label": "XXXL",
+   "chest": 122,
+   "waist": 102,
+   "_in": {
+    "chest": "48\"",
+    "waist": "40\""
+   }
+  }
+ ],
+ "audit": "/pages/size-guide redirects to /pages/size-guides (Montane - UK, GBP). One Men chart, XS-XXXL; printed cm used, inches in _in. The page prints 'Chest (upper wear only)' and 'Waist (legwear only)' on the same letter sizes; both stored, with chest from the upper-wear row and waist from the legwear row. The page doesn't say 'body' in words; the values are printed as the chest/waist each size is for (e.g. M 102 cm / 40 in chest, 81 cm / 32 in waist) and 'all measurements are approximate'. Same chart on a men's trail-running tee. UK/US/EU removed (not printed). Inside leg and arm length not stored. S 90/75 -> 97/76; M 96/81 -> 102/81; L 102/87 -> 107/86; XL 108/93 -> 112/91; XXL 114/99 -> 117/96; 3XL 120/105 -> XXXL 122/102 (label as printed). XS added."
+}

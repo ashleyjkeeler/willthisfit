@@ -1,0 +1,84 @@
+{
+ "id": "merclon-m",
+ "checked": "2026-12",
+ "chartYear": "2026",
+ "sources": [
+  {
+   "label": "Official Merc size guide — Men's Top (body size; inches by default, cm via 'Toggle Units'), UK store (GBP)",
+   "url": "https://www.merc.com/pages/size-guide"
+  }
+ ],
+ "rows": [
+  {
+   "label": "XS",
+   "chest": [
+    84,
+    86.5
+   ],
+   "_in": {
+    "chest": "33-34"
+   }
+  },
+  {
+   "label": "S",
+   "chest": [
+    89,
+    91.5
+   ],
+   "_in": {
+    "chest": "35-36"
+   }
+  },
+  {
+   "label": "M",
+   "chest": [
+    94,
+    99
+   ],
+   "_in": {
+    "chest": "37-39"
+   }
+  },
+  {
+   "label": "L",
+   "chest": [
+    101,
+    106
+   ],
+   "_in": {
+    "chest": "40-42"
+   }
+  },
+  {
+   "label": "XL",
+   "chest": [
+    109,
+    114
+   ],
+   "_in": {
+    "chest": "43-45"
+   }
+  },
+  {
+   "label": "XXL",
+   "chest": [
+    117,
+    122
+   ],
+   "_in": {
+    "chest": "46-48"
+   }
+  },
+  {
+   "label": "XXXL",
+   "chest": [
+    124,
+    129
+   ],
+   "_in": {
+    "chest": "49-51"
+   }
+  }
+ ],
+ "audit": "merclondon.co.uk now redirects to merc.com (the redirect first landed on /en-eu; /pages/size-guide on the GB/GBP store shows the same guide). 'Men's Top' chart, 'measurements given below refer to body size', chest only; printed cm (toggle) used, inch originals in _in. S 90 -> 89-91.5; M 96 -> 94-99; L 102 -> 101-106; XL 108 -> 109-114; XXL 115 -> 117-122. XS and XXXL added. Waist removed: the tops chart prints chest only (Men's Bottom is keyed on waist sizes 28-38, not letters). UK/US/EU removed (not printed)."
+}

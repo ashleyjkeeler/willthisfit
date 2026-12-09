@@ -1,0 +1,149 @@
+{
+ "id": "ksubi-denim-m",
+ "checked": "2026-12",
+ "chartYear": "2026",
+ "sources": [
+  {
+   "label": "Official Ksubi Size Chart & Guide — Mens (jeans size, body measurements in inches)",
+   "url": "https://ksubi.com/pages/size-guide"
+  }
+ ],
+ "rows": [
+  {
+   "label": "W28",
+   "waist": 76.2,
+   "hips": 90.2,
+   "_in": {
+    "waist": "30",
+    "hips": "35.5"
+   }
+  },
+  {
+   "label": "W29",
+   "waist": 78.7,
+   "hips": 92.7,
+   "_in": {
+    "waist": "31",
+    "hips": "36.5"
+   }
+  },
+  {
+   "label": "W30",
+   "waist": 81.3,
+   "hips": 95.3,
+   "_in": {
+    "waist": "32",
+    "hips": "37.5"
+   }
+  },
+  {
+   "label": "W31",
+   "waist": 83.8,
+   "hips": 97.8,
+   "_in": {
+    "waist": "33",
+    "hips": "38.5"
+   }
+  },
+  {
+   "label": "W32",
+   "waist": 86.4,
+   "hips": 100.3,
+   "_in": {
+    "waist": "34",
+    "hips": "39.5"
+   }
+  },
+  {
+   "label": "W33",
+   "waist": 88.9,
+   "hips": 102.9,
+   "_in": {
+    "waist": "35",
+    "hips": "40.5"
+   }
+  },
+  {
+   "label": "W34",
+   "waist": 91.4,
+   "hips": 105.4,
+   "_in": {
+    "waist": "36",
+    "hips": "41.5"
+   }
+  },
+  {
+   "label": "W35",
+   "waist": 94,
+   "hips": 108,
+   "_in": {
+    "waist": "37",
+    "hips": "42.5"
+   }
+  },
+  {
+   "label": "W36",
+   "waist": 96.5,
+   "hips": 110.5,
+   "_in": {
+    "waist": "38",
+    "hips": "43.5"
+   }
+  },
+  {
+   "label": "W37",
+   "waist": 99.1,
+   "hips": 113,
+   "_in": {
+    "waist": "39",
+    "hips": "44.5"
+   }
+  },
+  {
+   "label": "W38",
+   "waist": 101.6,
+   "hips": 115.6,
+   "_in": {
+    "waist": "40",
+    "hips": "45.5"
+   }
+  },
+  {
+   "label": "W39",
+   "waist": 104.1,
+   "hips": 118.1,
+   "_in": {
+    "waist": "41",
+    "hips": "46.5"
+   }
+  },
+  {
+   "label": "W40",
+   "waist": 106.7,
+   "hips": 120.7,
+   "_in": {
+    "waist": "42",
+    "hips": "47.5"
+   }
+  },
+  {
+   "label": "W41",
+   "waist": 109.2,
+   "hips": 123.2,
+   "_in": {
+    "waist": "43",
+    "hips": "48.5"
+   }
+  },
+  {
+   "label": "W42",
+   "waist": 111.8,
+   "hips": 125.7,
+   "_in": {
+    "waist": "44",
+    "hips": "49.5"
+   }
+  }
+ ],
+ "audit": "Ksubi's size guide (ksubi.com/pages/size-guide; 'we suggest measuring yourself against our size guide') prints the men's chart in inches: SIZE, US, JEANS, CHEST, WAIST, HIP. Jeans-size rows used for this denim entry; waist and hip converted at 2.54, inches kept in _in. Body waist is 2 in above the jeans size: W28 71 -> 76.2 (30 in); W32 81 -> 86.4 (34 in); W36 91 -> 96.5 (38 in). Hips added; W35, W37-W42 added (W28-W42 printed). Stored UK/US/EU removed: the chart's 'US' column is 2-16 (e.g. W28 = US 2) and no UK/EU is printed; the US column was not stored as it doesn't read as a men's size. Chest printed (W28 35 in … W42 49 in) but not stored on a jeans entry. No UK-specific Ksubi site; the global guide was used."
+}

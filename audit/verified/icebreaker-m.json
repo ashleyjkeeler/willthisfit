@@ -1,0 +1,88 @@
+{
+ "id": "icebreaker-m",
+ "checked": "2026-12",
+ "chartYear": "2026",
+ "sources": [
+  {
+   "label": "Official icebreaker UK product-page Size chart, Men's 125 Sphere T-Shirt (chest, cm)",
+   "url": "https://eu.icebreaker.com/en-gb/products/merino-blend-125-cool-lite-sphere-short-sleeve-t-shirt-ib0a56zm01c"
+  },
+  {
+   "label": "Official icebreaker UK product-page Size chart, Men's 260 Oasis Half Zip base layer (same chart)",
+   "url": "https://eu.icebreaker.com/en-gb/products/260-oasis-half-zip-ibb04372580"
+  }
+ ],
+ "rows": [
+  {
+   "label": "XS",
+   "chest": [
+    84,
+    89
+   ],
+   "_in": {
+    "chest": "33-35"
+   }
+  },
+  {
+   "label": "S",
+   "chest": [
+    89,
+    94
+   ],
+   "_in": {
+    "chest": "35-37"
+   }
+  },
+  {
+   "label": "M",
+   "chest": [
+    94,
+    102
+   ],
+   "_in": {
+    "chest": "37-40"
+   }
+  },
+  {
+   "label": "L",
+   "chest": [
+    102,
+    110
+   ],
+   "_in": {
+    "chest": "40-43.5"
+   }
+  },
+  {
+   "label": "XL",
+   "chest": [
+    110,
+    118
+   ],
+   "_in": {
+    "chest": "43.5-46.5"
+   }
+  },
+  {
+   "label": "XXL",
+   "chest": [
+    118,
+    126
+   ],
+   "_in": {
+    "chest": "46.5-49.5"
+   }
+  },
+  {
+   "label": "XXXL",
+   "chest": [
+    126,
+    134
+   ],
+   "_in": {
+    "chest": "49.5-53"
+   }
+  }
+ ],
+ "audit": "Stored icebreaker.com/en-gb/size-guide redirects to a 404 (the UK store is eu.icebreaker.com/en-gb, which has no size-guide page). The product-page 'Size chart' (In/Cm tabs) is a body chart: chest range and arm length; identical on a T-shirt, a relaxed T-shirt and a base-layer half zip. Printed cm stored, inches in _in (cm and inches agree to within 0.5 cm). No waist is published for tops, so waist removed; arm length not stored; UK/US/EU removed (not printed). S 90/75 -> 89-94; M 95/80 -> 94-102; L 101/86 -> 102-110; XL 107/92 -> 110-118; XXL 113/98 -> 118-126. XS and XXXL added."
+}

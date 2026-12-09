@@ -1,0 +1,108 @@
+{
+ "id": "johnlewis-m",
+ "checked": "2026-12",
+ "chartYear": "2026",
+ "sources": [
+  {
+   "label": "Official John Lewis product-page Size chart, John Lewis Supima Cotton Regular Fit Crew Neck T-Shirt (men's chest, body measurements)",
+   "url": "https://www.johnlewis.com/john-lewis-supima-cotton-regular-fit-crew-neck-t-shirt/black/p6030384"
+  },
+  {
+   "label": "Official John Lewis product-page Size chart, John Lewis Cotton Regular Fit Textured Stripe T-Shirt (same chart)",
+   "url": "https://www.johnlewis.com/john-lewis-cotton-regular-fit-textured-stripe-t-shirt-navy-off-white/p115542099"
+  }
+ ],
+ "rows": [
+  {
+   "label": "XS",
+   "chest": [
+    82,
+    87
+   ],
+   "_in": {
+    "chest": "32-34"
+   }
+  },
+  {
+   "label": "S",
+   "chest": [
+    89,
+    95
+   ],
+   "_in": {
+    "chest": "35-37"
+   }
+  },
+  {
+   "label": "M",
+   "chest": [
+    97,
+    102
+   ],
+   "_in": {
+    "chest": "38-40"
+   }
+  },
+  {
+   "label": "L",
+   "chest": [
+    104,
+    109
+   ],
+   "_in": {
+    "chest": "41-43"
+   }
+  },
+  {
+   "label": "XL",
+   "chest": [
+    112,
+    117
+   ],
+   "_in": {
+    "chest": "44-46"
+   }
+  },
+  {
+   "label": "XXL",
+   "chest": [
+    119,
+    125
+   ],
+   "_in": {
+    "chest": "47-49"
+   }
+  },
+  {
+   "label": "XXXL",
+   "chest": [
+    127,
+    132
+   ],
+   "_in": {
+    "chest": "50-52"
+   }
+  },
+  {
+   "label": "XXXXL",
+   "chest": [
+    135,
+    139
+   ],
+   "_in": {
+    "chest": "53-55"
+   }
+  },
+  {
+   "label": "XXXXXL",
+   "chest": [
+    142,
+    147
+   ],
+   "_in": {
+    "chest": "56-58"
+   }
+  }
+ ],
+ "audit": "Stored /our-services/size-guide now renders an empty page. The product-page 'Size chart' on John Lewis own-brand men's tops gives chest only, in inches and cm, stated to be body measurements; identical on two T-shirts. Printed cm stored (inches in _in; cm and inches agree within 0.7 cm). No waist is published for tops, so waist removed; UK/US/EU removed (not printed). XS 86/71 -> 82-87; S 91/76 -> 89-95; M 97/82 -> 97-102; L 103/88 -> 104-109; XL 109/94 -> 112-117; XXL 116/101 -> 119-125. XXXL-XXXXXL added."
+}

@@ -1,0 +1,74 @@
+{
+ "id": "gabicci-m",
+ "checked": "2026-12",
+ "chartYear": "2026",
+ "sources": [
+  {
+   "label": "Official Gabicci Heritage Size Guide (To Fit Chest Size, inches)",
+   "url": "https://gabicci.com/pages/heritage-size-guide"
+  },
+  {
+   "label": "Official Gabicci Vintage Size Guide (To Fit Chest Size, inches)",
+   "url": "https://gabicci.com/pages/vintage-size-guide"
+  }
+ ],
+ "rows": [
+  {
+   "label": "S",
+   "chest": 96.5,
+   "_in": [
+    "38\""
+   ]
+  },
+  {
+   "label": "M",
+   "chest": 101.6,
+   "_in": [
+    "40\""
+   ]
+  },
+  {
+   "label": "L",
+   "chest": 106.7,
+   "_in": [
+    "42\""
+   ]
+  },
+  {
+   "label": "XL",
+   "chest": 111.8,
+   "_in": [
+    "44\""
+   ]
+  },
+  {
+   "label": "2XL",
+   "chest": 116.8,
+   "_in": [
+    "46\""
+   ]
+  },
+  {
+   "label": "3XL",
+   "chest": 121.9,
+   "_in": [
+    "48\""
+   ]
+  },
+  {
+   "label": "4XL",
+   "chest": 127.0,
+   "_in": [
+    "50\""
+   ]
+  },
+  {
+   "label": "5XL",
+   "chest": 132.1,
+   "_in": [
+    "52\""
+   ]
+  }
+ ],
+ "audit": "Old /pages/size-guide 404s; the site has a Heritage and a Vintage size guide. Both print 'To Fit Chest Size' in inches for every top chart (knitwear, jersey shirts, woven shirts), identical for S-3XL (38\"-48\"); Heritage adds 4XL 50\" and 5XL 52\". cm = in x 2.54. Old S 91 -> 96.5; M 97 -> 101.6; L 103 -> 106.7; XL 109 -> 111.8; XXL 115 -> 2XL 116.8. 3XL-5XL added. 'Chest measurement in cm' rows are garment measurements and differ by line, so not used. Waist removed: shorts/trousers are keyed on waist inches, not letters. UK/US/EU removed (not printed)."
+}

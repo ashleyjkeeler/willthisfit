@@ -1,0 +1,68 @@
+{
+ "id": "organicbasics-m",
+ "checked": "2026-12",
+ "chartYear": "2026",
+ "sources": [
+  {
+   "label": "Official Organic Basics UK store product-page 'Size and Fit Guide' (Centimeters table) on the True Heavy Regular Fit Tee",
+   "url": "https://uk.organicbasics.com/products/mens-true-heavy-regular-fit-tee-6-pack-black"
+  },
+  {
+   "label": "Same chart on the True Heavy Boxy Fit Tee (also True Regular, True Boxy and True Extra Heavy Boxy tees)",
+   "url": "https://uk.organicbasics.com/products/mens-true-heavy-boxy-fit-tee-3-pack-steamy-stripe"
+  }
+ ],
+ "rows": [
+  {
+   "label": "S",
+   "chest": [
+    95,
+    98
+   ],
+   "_in": {
+    "chest": "37 1/2 - 38 1/2"
+   }
+  },
+  {
+   "label": "M",
+   "chest": [
+    99,
+    102
+   ],
+   "_in": {
+    "chest": "39 - 40 1/4"
+   }
+  },
+  {
+   "label": "L",
+   "chest": [
+    103,
+    106
+   ],
+   "_in": {
+    "chest": "40 1/2 - 41 3/4"
+   }
+  },
+  {
+   "label": "XL",
+   "chest": [
+    109,
+    112
+   ],
+   "_in": {
+    "chest": "43 - 44"
+   }
+  },
+  {
+   "label": "XXL",
+   "chest": [
+    115,
+    118
+   ],
+   "_in": {
+    "chest": "45 1/4 - 46 1/2"
+   }
+  }
+ ],
+ "audit": "Old /pages/size-guide redirects to All Products. organicbasics.com localised this browser to Germany (EUR); its hreflang points to uk.organicbasics.com for en-GB (GBP), used here. Product-page 'Size and Fit Guide', men's: chest only, S-XXL, cm (inches in _in), printed lower-case labels stored upper-case. Identical on regular-, boxy- and extra-heavy-fit tees, so it reads as a body chart (garment sizes would differ by cut), though the page doesn't say so in words. S 91/76 -> chest 95-98; M 96/81 -> 99-102; L 102/87 -> 103-106; XL 108/93 -> 109-112; XXL 114/99 -> 115-118. XS removed (no chart row); waist removed (not printed); UK/US/EU removed (not printed). The chart has a gap between L (to 106) and XL (from 109), stored as printed."
+}

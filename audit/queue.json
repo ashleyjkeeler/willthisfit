@@ -1854,7 +1854,9 @@
   "priority": 2,
   "stored_source": "stradivarius.com",
   "lastVerified": "2026-02",
-  "status": "todo"
+  "status": "verified",
+  "note": "Product-page Measurements > Body tab (cm), same on a T-shirt and a shirt; letters only.",
+  "checked": "2026-11-09"
  },
  {
   "id": "studio-w",
@@ -1863,7 +1865,9 @@
   "priority": 2,
   "stored_source": "studio.co.uk",
   "lastVerified": "2026-03",
-  "status": "todo"
+  "status": "flagged",
+  "note": "studio.co.uk sells other brands only; Help 'Size Guide' article empty.",
+  "checked": "2026-11-09"
  },
  {
   "id": "sunraysportswear-w",
@@ -1872,7 +1876,9 @@
   "priority": 2,
   "stored_source": "sunraysportswear.com",
   "lastVerified": "2026-01",
-  "status": "todo"
+  "status": "flagged",
+  "note": "sunraysportswear.com parked; sunraysportswear.co.uk has no shop or size guide.",
+  "checked": "2026-11-09"
  },
  {
   "id": "sweatybetty-w",
@@ -1881,7 +1887,9 @@
   "priority": 2,
   "stored_source": "sweatybetty.com",
   "lastVerified": "2026-03",
-  "status": "todo"
+  "status": "verified",
+  "note": "General Size Guide (cm), UK 6-20 / XXS-XXL; US/EU from International Conversions.",
+  "checked": "2026-11-09"
  },
  {
   "id": "talbots-w",
@@ -1890,7 +1898,9 @@
   "priority": 2,
   "stored_source": "talbots.com",
   "lastVerified": "2026-03",
-  "status": "todo"
+  "status": "skipped",
+  "note": "Old /size-guide gone (410); size-chart page then blocked by a PerimeterX bot check ('verify you are a human'), not bypassed. Retry next run.",
+  "checked": "2026-11-09"
  },
  {
   "id": "levelcollective-w",
@@ -1899,7 +1909,9 @@
   "priority": 2,
   "stored_source": "thelevelcollective.co.uk",
   "lastVerified": "2026-01",
-  "status": "todo"
+  "status": "flagged",
+  "note": "Size guide is garment measurements for unisex tees only; no women's body chart.",
+  "checked": "2026-11-09"
  },
  {
   "id": "thewhitecompany-w",
@@ -1908,7 +1920,9 @@
   "priority": 2,
   "stored_source": "thewhitecompany.com",
   "lastVerified": "2026-03",
-  "status": "todo"
+  "status": "verified",
+  "note": "Women's clothing size chart at /uk/help/size-charts/clothing, UK 4-18 (cm).",
+  "checked": "2026-11-09"
  },
  {
   "id": "theory-w",
@@ -1917,7 +1931,9 @@
   "priority": 2,
   "stored_source": "theory.com",
   "lastVerified": "2026-03",
-  "status": "todo"
+  "status": "verified",
+  "note": "Size & Alterations page, Womens Tops, CM toggle, US 00-18; no UK sizes printed.",
+  "checked": "2026-11-09"
  },
  {
   "id": "thoughtclothing-w",
@@ -1926,7 +1942,9 @@
   "priority": 2,
   "stored_source": "thoughtclothing.com",
   "lastVerified": "2026-03",
-  "status": "todo"
+  "status": "verified",
+  "note": "thoughtclothing.com parked; brand site wearethought.com -> thoughtsocks.com /pages/size-guide-womens, UK 6-20 (cm).",
+  "checked": "2026-11-10"
  },
  {
   "id": "timberland-w",
@@ -1935,7 +1953,9 @@
   "priority": 2,
   "stored_source": "timberland.co.uk",
   "lastVerified": "2026-03",
-  "status": "todo"
+  "status": "skipped",
+  "note": "Old /size-guide 404s; size charts at timberland.com/en-gb/customer-care/size-chart, but opening the Women tab triggered a 'Press & Hold' bot check, not bypassed. Retry next run.",
+  "checked": "2026-11-10"
  },
  {
   "id": "toast-w",
@@ -1944,7 +1964,9 @@
   "priority": 2,
   "stored_source": "toa.st",
   "lastVerified": "2026-03",
-  "status": "todo"
+  "status": "verified",
+  "note": "Old size-guide URLs 404; Help 'Size & Fit' page, Women's Body Measurements UK 4-18 (cm).",
+  "checked": "2026-11-10"
  },
  {
   "id": "toryburch-w",
@@ -1953,7 +1975,9 @@
   "priority": 2,
   "stored_source": "toryburch.co.uk",
   "lastVerified": "2026-03",
-  "status": "todo"
+  "status": "verified",
+  "note": "Old help/size-guide 404s; product-page Size Guide (Clothing, Cm), XXS-XL with US and UK/AU, same on two tops.",
+  "checked": "2026-11-10"
  },
  {
   "id": "trespass-w",
@@ -1962,7 +1986,9 @@
   "priority": 2,
   "stored_source": "trespass.com",
   "lastVerified": "2026-03",
-  "status": "todo"
+  "status": "verified",
+  "note": "Old /pages/size-guide 404s; footer 'Size Guides' -> /size-chart, Women's chart XXS-3XL / UK 6-20 (cm).",
+  "checked": "2026-11-10"
  },
  {
   "id": "underarmour-w",
@@ -1971,7 +1997,9 @@
   "priority": 2,
   "stored_source": "underarmour.co.uk",
   "lastVerified": "2026-03",
-  "status": "todo"
+  "status": "verified",
+  "note": "Women's Tops chart (cm), XS-XXL and 1X-3X, bust/waist/US only; bottoms hip column inconsistent cm vs in, not used.",
+  "checked": "2026-11-10"
  },
  {
   "id": "veromoda-w",
@@ -1980,7 +2008,9 @@
   "priority": 2,
   "stored_source": "veromoda.com",
   "lastVerified": "2026-02",
-  "status": "todo"
+  "status": "flagged",
+  "note": "Old /en-gb/size-guide 404s; product-page size guide is a single Danish image with no readable table.",
+  "checked": "2026-11-10"
  },
  {
   "id": "victoriassecret-w",
@@ -1989,7 +2019,9 @@
   "priority": 2,
   "stored_source": "victoriassecret.co.uk",
   "lastVerified": "2026-02",
-  "status": "todo"
+  "status": "flagged",
+  "note": "Old /size-guide 404s; product-page size guide (VS PINK) inch and cm views disagree; cm dresses table out of order.",
+  "checked": "2026-11-10"
  },
  {
   "id": "vila-w",
@@ -1998,7 +2030,9 @@
   "priority": 2,
   "stored_source": "vila.com",
   "lastVerified": "2026-03",
-  "status": "todo"
+  "status": "flagged",
+  "note": "Old /en-gb/size-guide 404s; guide is /folders/pd_pages/fullpagesizeguide.html. Regular chart 'width' by EU 34-46 with EU 44 and 46 both 118 hip; conversion table is an image only.",
+  "checked": "2026-11-11"
  },
  {
   "id": "vince-w",
@@ -2007,7 +2041,9 @@
   "priority": 2,
   "stored_source": "vince.com",
   "lastVerified": "2026-03",
-  "status": "todo"
+  "status": "flagged",
+  "note": "No standalone guide; product-page 'Women's Updated Size Guide' cm and inch views disagree (cm single values, inch ranges, ~2-4 cm apart).",
+  "checked": "2026-11-11"
  },
  {
   "id": "wallis-w",
@@ -2016,7 +2052,9 @@
   "priority": 2,
   "stored_source": "asos.com",
   "lastVerified": "2026-02",
-  "status": "todo"
+  "status": "verified",
+  "note": "Guide is /pages/informational/size-guide. Main Range (CM) UK 4-24, US/EU from its conversion. ASOS source dropped.",
+  "checked": "2026-11-11"
  },
  {
   "id": "weirdfish-w",
@@ -2025,7 +2063,9 @@
   "priority": 2,
   "stored_source": "weirdfish.co.uk",
   "lastVerified": "2026-03",
-  "status": "todo"
+  "status": "verified",
+  "note": "Guide is /info/sizing-info. Women's Clothing chart UK 8-22 (cm), chest/waist/lower hip.",
+  "checked": "2026-11-11"
  },
  {
   "id": "wrangler-w",
@@ -2034,7 +2074,9 @@
   "priority": 2,
   "stored_source": "wrangler.co.uk",
   "lastVerified": "2026-03",
-  "status": "todo"
+  "status": "verified",
+  "note": "eu.wrangler.com/uk-en/size-charts.html, Women > Bottoms body chart (cm), sizes 22-46, natural waist + hips.",
+  "checked": "2026-11-11"
  },
  {
   "id": "sixtysixnorth-m",
@@ -2043,7 +2085,9 @@
   "priority": 2,
   "stored_source": "66north.com",
   "lastVerified": "2026-03",
-  "status": "todo"
+  "status": "verified",
+  "note": "No standalone guide; same men's chart (cm) on two product pages, XS-3XL chest/waist/hip.",
+  "checked": "2026-11-11"
  },
  {
   "id": "apc-m",
@@ -2052,7 +2096,9 @@
   "priority": 2,
   "stored_source": "apc.fr",
   "lastVerified": "2026-03",
-  "status": "todo"
+  "status": "flagged",
+  "note": "apc.fr/en-gb 404s; UK store apcstore.co.uk product-page Size chart is a conversion table only (no body numbers).",
+  "checked": "2026-11-11"
  },
  {
   "id": "apc-paris-m",
@@ -2061,7 +2107,9 @@
   "priority": 2,
   "stored_source": "apc.fr",
   "lastVerified": "2026-03",
-  "status": "todo"
+  "status": "flagged",
+  "note": "apc.fr/en-gb 404s; UK store apcstore.co.uk product-page Size chart is a conversion table only (no body numbers).",
+  "checked": "2026-11-11"
  },
  {
   "id": "albam-m",
@@ -2070,7 +2118,9 @@
   "priority": 2,
   "stored_source": "albamclothing.com",
   "lastVerified": "2026-03",
-  "status": "todo"
+  "status": "flagged",
+  "note": "/pages/size-guide 404s; no general guide. Product-page 'Size Chart' (Classic T-Shirt) and size-chart pages are images of garment measurements; no body numbers.",
+  "checked": "2026-11-11"
  },
  {
   "id": "ami-paris-m",
@@ -2079,7 +2129,9 @@
   "priority": 2,
   "stored_source": "amiparis.com",
   "lastVerified": "2026-03",
-  "status": "todo"
+  "status": "flagged",
+  "note": "/en-gb/size-guide 404s. Product-page Size Guide (Ami de Coeur tee) is a conversion plus flat garment measurements; Fit Guide has no numbers.",
+  "checked": "2026-11-11"
  },
  {
   "id": "animalclothing-m",
@@ -2088,7 +2140,9 @@
   "priority": 2,
   "stored_source": "animal.co.uk",
   "lastVerified": "2026-02",
-  "status": "todo"
+  "status": "verified",
+  "note": "/size-guide/ 404s; guide is /pages/mens-size-guide. Tops chart, chest/waist ranges in cm, XS-4XL stored (XXS open-ended, not stored).",
+  "checked": "2026-11-11"
  },
  {
   "id": "arc2-m",
@@ -2097,7 +2151,9 @@
   "priority": 2,
   "stored_source": "arcteryx.com",
   "lastVerified": "2026-03",
-  "status": "todo"
+  "status": "verified",
+  "note": "Guide moved to /gb/en/help/sizing/mens. Jacket/shirt body chart in cm, XXS-XXXL, UK/EU from International tab.",
+  "checked": "2026-11-11"
  },
  {
   "id": "armourlux-m",
@@ -2106,7 +2162,9 @@
   "priority": 2,
   "stored_source": "armor-lux.com",
   "lastVerified": "2026-03",
-  "status": "todo"
+  "status": "flagged",
+  "note": "armor-lux.com doesn't load; brand site is armorlux.com. Men's chart on /en/pages/size-guide and in the product-page Size Guide is an image only (inches).",
+  "checked": "2026-11-11"
  },
  {
   "id": "asics-m",
@@ -2115,7 +2173,9 @@
   "priority": 2,
   "stored_source": "asics.com",
   "lastVerified": "2026-01",
-  "status": "todo"
+  "status": "verified",
+  "note": "Guide is /gb/en-gb/customer-service/size-fit-guide/ (Men > Clothing). Men's Tops chest/waist/hips ranges S-3XL; no unit printed (cm by magnitude).",
+  "checked": "2026-11-11"
  },
  {
   "id": "asicsm2-m",
@@ -2124,7 +2184,9 @@
   "priority": 2,
   "stored_source": "asics.com",
   "lastVerified": "2026-03",
-  "status": "todo"
+  "status": "verified",
+  "note": "Duplicate of asics-m; same official Men's Tops chart applied.",
+  "checked": "2026-11-11"
  },
  {
   "id": "asket-m",
@@ -2133,7 +2195,9 @@
   "priority": 2,
   "stored_source": "asket.com",
   "lastVerified": "2026-03",
-  "status": "todo"
+  "status": "flagged",
+  "note": "/gb/size-guide 404s. Men's Size System page has no numbers; product Size & Fit data are garment measurements ('take them on the garment lying out flat').",
+  "checked": "2026-11-11"
  },
  {
   "id": "asket-wardrobe-m",
@@ -2142,7 +2206,9 @@
   "priority": 2,
   "stored_source": "asket.com",
   "lastVerified": "2026-03",
-  "status": "todo"
+  "status": "flagged",
+  "note": "/gb/size-guide 404s. T-Shirt product Size & Fit 'Measurement chart' says 'All measurements are garment measurements'; no body chart (same finding as asket-m).",
+  "checked": "2026-11-12"
  },
  {
   "id": "belstaff-wax-m",
@@ -2151,7 +2217,9 @@
   "priority": 2,
   "stored_source": "belstaff.com",
   "lastVerified": "2026-03",
-  "status": "todo"
+  "status": "verified",
+  "note": "/en-gb/size-guide 404s; Men's Outerwear & Tops chart at /pages/customer-service-size-guide.",
+  "checked": "2026-11-12"
  },
  {
   "id": "bensherman-m",
@@ -2160,7 +2228,9 @@
   "priority": 2,
   "stored_source": "bensherman.com",
   "lastVerified": "2026-03",
-  "status": "todo"
+  "status": "verified",
+  "note": "/pages/size-guide 404s; Casualwear body chart at bensherman.co.uk/help/sizeguide.",
+  "checked": "2026-11-12"
  },
  {
   "id": "berghaus-m",
@@ -2169,7 +2239,9 @@
   "priority": 2,
   "stored_source": "moresports.com",
   "lastVerified": "2026-01",
-  "status": "todo"
+  "status": "verified",
+  "note": "Retailer source replaced by berghaus.com/pages/size-guide-mens-jackets-tops (chest only).",
+  "checked": "2026-11-12"
  },
  {
   "id": "bershka-m",
@@ -2178,7 +2250,9 @@
   "priority": 2,
   "stored_source": "bershka.com",
   "lastVerified": "2026-03",
-  "status": "todo"
+  "status": "verified",
+  "note": "Help-page guide 404s; product-page body measurements, same on two men's tops.",
+  "checked": "2026-11-12"
  },
  {
   "id": "billabong-surf-m",
@@ -2187,7 +2261,9 @@
   "priority": 2,
   "stored_source": "billabong.com",
   "lastVerified": "2026-03",
-  "status": "todo"
+  "status": "verified",
+  "note": "UK store is billabong.co.uk; product-page Mens Apparel chart, same on two products.",
+  "checked": "2026-11-12"
  },
  {
   "id": "brakeburn-m",
@@ -2196,7 +2272,9 @@
   "priority": 2,
   "stored_source": "brakeburn.com",
   "lastVerified": "2026-02",
-  "status": "todo"
+  "status": "verified",
+  "note": "Guide moved to /pages/size-guide-2026.",
+  "checked": "2026-11-12"
  },
  {
   "id": "brotherswestand-m",
@@ -2205,7 +2283,9 @@
   "priority": 2,
   "stored_source": "brotherswestand.com",
   "lastVerified": "2026-01",
-  "status": "todo"
+  "status": "flagged",
+  "note": "Multi-brand retailer; /pages/sizing and product size guides give flat garment measurements only.",
+  "checked": "2026-11-12"
  },
  {
   "id": "brutus-m",
@@ -2214,7 +2294,9 @@
   "priority": 2,
   "stored_source": "brutustrimfit.co.uk",
   "lastVerified": "2026-03",
-  "status": "todo"
+  "status": "flagged",
+  "note": "brutustrimfit.co.uk and .com would not load; no other official shop found.",
+  "checked": "2026-12"
  },
  {
   "id": "burton-m",
@@ -2223,7 +2305,9 @@
   "priority": 2,
   "stored_source": "burton.co.uk",
   "lastVerified": "2026-03",
-  "status": "todo"
+  "status": "verified",
+  "note": "Guide moved to /pages/informational/size-guide; tops chest + casual trousers waist.",
+  "checked": "2026-12"
  },
  {
   "id": "burton-menswear-m",
@@ -2232,7 +2316,9 @@
   "priority": 2,
   "stored_source": "burton.co.uk",
   "lastVerified": "2026-03",
-  "status": "todo"
+  "status": "verified",
+  "note": "Same Burton guide as burton-m (duplicate entry); 3XL removed.",
+  "checked": "2026-12"
  },
  {
   "id": "cpcompany-m",
@@ -2241,7 +2327,9 @@
   "priority": 2,
   "stored_source": "cpcompany.com",
   "lastVerified": "2026-03",
-  "status": "todo"
+  "status": "flagged",
+  "note": "Cloudflare bot check blocks the site.",
+  "checked": "2026-12"
  },
  {
   "id": "calvinklein-m",
@@ -2250,7 +2338,9 @@
   "priority": 2,
   "stored_source": "mckennaman.com",
   "lastVerified": "2026-03",
-  "status": "todo"
+  "status": "flagged",
+  "note": "UK men's guide: tops are a conversion table only, no body measurements.",
+  "checked": "2026-12"
  },
  {
   "id": "carhartt-m",
@@ -2259,7 +2349,9 @@
   "priority": 2,
   "stored_source": "carhartt-wip.com",
   "lastVerified": "2026-02",
-  "status": "todo"
+  "status": "flagged",
+  "note": "Size guide 404s; product pages give garment measurements only.",
+  "checked": "2026-12"
  },
  {
   "id": "castore-m",
@@ -2268,7 +2360,9 @@
   "priority": 2,
   "stored_source": "castore.com",
   "lastVerified": "2026-02",
-  "status": "todo"
+  "status": "verified",
+  "note": "Men's (Body Measurements) chart, XS-5XL, hips added.",
+  "checked": "2026-12"
  },
  {
   "id": "champion-m",
@@ -2277,7 +2371,9 @@
   "priority": 2,
   "stored_source": "champion.com",
   "lastVerified": "2026-02",
-  "status": "todo"
+  "status": "verified",
+  "note": "Guide moved to /pages/size-guides; Men's Tops, inches converted.",
+  "checked": "2026-12"
  },
  {
   "id": "champion-reverse-m",
@@ -2286,7 +2382,9 @@
   "priority": 2,
   "stored_source": "champion.co.uk",
   "lastVerified": "2026-03",
-  "status": "todo"
+  "status": "verified",
+  "note": "champion.co.uk is parked; champion.com /pages/size-guides Men's Tops (inches converted), same chart as champion-m.",
+  "checked": "2026-12"
  },
  {
   "id": "colorfulstd-m",
@@ -2295,7 +2393,9 @@
   "priority": 2,
   "stored_source": "colorfulstandard.com",
   "lastVerified": "2026-03",
-  "status": "todo"
+  "status": "flagged",
+  "note": "Product-page Size Guide gives garment measurements only; no body chart; /pages/size-guide 404s.",
+  "checked": "2026-12"
  },
  {
   "id": "colorfulstandard-m",
@@ -2304,7 +2404,9 @@
   "priority": 2,
   "stored_source": "colorfulstandard.com",
   "lastVerified": "2026-03",
-  "status": "todo"
+  "status": "flagged",
+  "note": "Product-page Size Guide gives garment measurements only; no body chart; /pages/size-guide 404s.",
+  "checked": "2026-12"
  },
  {
   "id": "columbia-m",
@@ -2313,7 +2415,9 @@
   "priority": 2,
   "stored_source": "outsidersstore.com",
   "lastVerified": "2026-01",
-  "status": "todo"
+  "status": "flagged",
+  "note": "Press & Hold bot check on columbiasportswear.co.uk and columbia.com size pages.",
+  "checked": "2026-12"
  },
  {
   "id": "cottontraders-m",
@@ -2322,7 +2426,9 @@
   "priority": 2,
   "stored_source": "cottontraders.com",
   "lastVerified": "2026-02",
-  "status": "todo"
+  "status": "verified",
+  "note": "Guide moved to /size-chart/mens-size-chart.html; XS-5XL chest/waist cm.",
+  "checked": "2026-12"
  },
  {
   "id": "craghoppers-m",
@@ -2331,7 +2437,9 @@
   "priority": 2,
   "stored_source": "craghoppers.com",
   "lastVerified": "2026-02",
-  "status": "todo"
+  "status": "verified",
+  "note": "Guide moved to /sizing-guides/; Men's Tops XS-4XL chest + US/EU; waist not letter-keyed, omitted.",
+  "checked": "2026-12"
  },
  {
   "id": "crewcloths-m",
@@ -2340,7 +2448,9 @@
   "priority": 2,
   "stored_source": "crewclothing.co.uk",
   "lastVerified": "2026-03",
-  "status": "todo"
+  "status": "verified",
+  "note": "Guide moved to /pages/mens-fit-style-guides; XS-XXL chest/waist cm.",
+  "checked": "2026-12"
  },
  {
   "id": "dare2b-m",
@@ -2349,7 +2459,9 @@
   "priority": 2,
   "stored_source": "dare2b.com",
   "lastVerified": "2026-02",
-  "status": "todo"
+  "status": "verified",
+  "note": "/size-guide/ Mens Jackets/Tops chart XXS-5XL chest + EU; waist omitted (trouser charts disagree).",
+  "checked": "2026-12"
  },
  {
   "id": "debenhams-m",
@@ -2358,7 +2470,9 @@
   "priority": 2,
   "stored_source": "debenhams.com",
   "lastVerified": "2026-03",
-  "status": "todo"
+  "status": "flagged",
+  "note": "No size guide on debenhams.com (old URLs 404, FAQ and Maine product page have none).",
+  "checked": "2026-12"
  },
  {
   "id": "dickies-m",
@@ -2367,7 +2481,9 @@
   "priority": 2,
   "stored_source": "dickies.co.uk",
   "lastVerified": "2026-02",
-  "status": "todo"
+  "status": "flagged",
+  "note": "dickies.co.uk is a marine company; UK store dickies.eu/en-gb gives garment (flat chest) measurements only.",
+  "checked": "2026-12"
  },
  {
   "id": "dockers-m",
@@ -2376,7 +2492,9 @@
   "priority": 2,
   "stored_source": "dockers.com",
   "lastVerified": "2026-03",
-  "status": "todo"
+  "status": "verified",
+  "note": "uk.dockers.com product Size Guide, Bottom Waist Sizes body chart W28-W60, waist+seat cm, EU.",
+  "checked": "2026-12"
  },
  {
   "id": "drakes-london-m",
@@ -2385,7 +2503,9 @@
   "priority": 2,
   "stored_source": "drakes.com",
   "lastVerified": "2026-03",
-  "status": "todo"
+  "status": "verified",
+  "note": "/pages/size-guide body measurements, lettered rows XS-3XL, chest/waist/hips cm, UK/US + EU.",
+  "checked": "2026-12"
  },
  {
   "id": "drykorn-m",
@@ -2394,7 +2514,9 @@
   "priority": 2,
   "stored_source": "drykorn.com",
   "lastVerified": "2026-03",
-  "status": "todo"
+  "status": "verified",
+  "note": "/en-gb/service/size-chart/ Men Tops XS-XXXL chest + EU; ambiguous tops 'Waist' row omitted.",
+  "checked": "2026-12"
  },
  {
   "id": "ellesse-m",
@@ -2403,7 +2525,9 @@
   "priority": 2,
   "stored_source": "ellesse.co.uk",
   "lastVerified": "2026-01",
-  "status": "todo"
+  "status": "verified",
+  "note": "ellesse.com (UK, GBP) /pages/size-guides Men's Clothing chart XS-XXL chest range + waist cm.",
+  "checked": "2026-12"
  },
  {
   "id": "farah-m",
@@ -2412,7 +2536,9 @@
   "priority": 2,
   "stored_source": "farah.co.uk",
   "lastVerified": "2026-01",
-  "status": "todo"
+  "status": "verified",
+  "note": "/pages/size-guide Tops chest + EU XS-XXXL; waist from Elasticated Waistband Bottoms XS-XXL.",
+  "checked": "2026-12"
  },
  {
   "id": "fila-heritage-m",
@@ -2421,7 +2547,9 @@
   "priority": 2,
   "stored_source": "fila.co.uk",
   "lastVerified": "2026-03",
-  "status": "todo"
+  "status": "flagged",
+  "note": "fila.co.uk size guide 404s; product-page men's size guide is an image only.",
+  "checked": "2026-12"
  },
  {
   "id": "fila-m",
@@ -2430,7 +2558,9 @@
   "priority": 2,
   "stored_source": "fila.co.uk",
   "lastVerified": "2026-02",
-  "status": "todo"
+  "status": "flagged",
+  "note": "Size guide URLs 404; men's product-page guide is an image only.",
+  "checked": "2026-12-04"
  },
  {
   "id": "filippa-m",
@@ -2439,7 +2569,9 @@
   "priority": 2,
   "stored_source": "filippa-k.com",
   "lastVerified": "2026-03",
-  "status": "todo"
+  "status": "flagged",
+  "note": "Size guide is a conversion only; product pages give garment measurements.",
+  "checked": "2026-12-04"
  },
  {
   "id": "finisterre-m",
@@ -2448,7 +2580,9 @@
   "priority": 2,
   "stored_source": "finisterre.com",
   "lastVerified": "2026-01",
-  "status": "todo"
+  "status": "verified",
+  "note": "Men's Tops & Jackets chart, cm.",
+  "checked": "2026-12-04"
  },
  {
   "id": "folk-m",
@@ -2457,7 +2591,9 @@
   "priority": 2,
   "stored_source": "folkclothing.com",
   "lastVerified": "2026-03",
-  "status": "todo"
+  "status": "flagged",
+  "note": "No size-guide page; product pages give garment measurements only.",
+  "checked": "2026-12-04"
  },
  {
   "id": "foret-outdoor-m",
@@ -2466,7 +2602,9 @@
   "priority": 2,
   "stored_source": "foret.com",
   "lastVerified": "2026-03",
-  "status": "todo"
+  "status": "flagged",
+  "note": "foret.com is unrelated; foretstudio.dk size guide 404s, no product chart.",
+  "checked": "2026-12-04"
  },
  {
   "id": "gstar-m",
@@ -2475,7 +2613,9 @@
   "priority": 2,
   "stored_source": "g-star.com",
   "lastVerified": "2026-02",
-  "status": "todo"
+  "status": "verified",
+  "note": "Men's Tops size table, cm.",
+  "checked": "2026-12-04"
  },
  {
   "id": "gabicci-m",
@@ -2484,7 +2624,9 @@
   "priority": 2,
   "stored_source": "gabicci.com",
   "lastVerified": "2026-03",
-  "status": "todo"
+  "status": "verified",
+  "note": "Heritage + Vintage guides, To Fit Chest Size (inches).",
+  "checked": "2026-12-04"
  },
  {
   "id": "georgeasda-m",
@@ -2493,7 +2635,9 @@
   "priority": 2,
   "stored_source": "direct.asda.com",
   "lastVerified": "2026-02",
-  "status": "todo"
+  "status": "verified",
+  "note": "Product-page Men's Size Chart, cm; old URL 410.",
+  "checked": "2026-12-04"
  },
  {
   "id": "georgenorm-m",
@@ -2502,7 +2646,9 @@
   "priority": 2,
   "stored_source": "direct.asda.com",
   "lastVerified": "2026-03",
-  "status": "todo"
+  "status": "verified",
+  "note": "Men's Size Chart from George product-page size guide (global.direct.asda.com); same chart as georgeasda-m.",
+  "checked": "2026-12-05"
  },
  {
   "id": "gillet-m",
@@ -2511,7 +2657,9 @@
   "priority": 2,
   "stored_source": "peterwerth.co.uk",
   "lastVerified": "2026-03",
-  "status": "todo"
+  "status": "verified",
+  "note": "Peter Werth men's clothing size guide at /pages/men-s-size-guide-shoes-inches (S-XL).",
+  "checked": "2026-12-05"
  },
  {
   "id": "gramicci-m",
@@ -2520,7 +2668,9 @@
   "priority": 2,
   "stored_source": "gramicci.jp",
   "lastVerified": "2026-03",
-  "status": "todo"
+  "status": "flagged",
+  "note": "No size-guide page on gramicci.co.uk; product charts are garment measurements.",
+  "checked": "2026-12-05"
  },
  {
   "id": "hackett-m",
@@ -2529,7 +2679,9 @@
   "priority": 2,
   "stored_source": "hackett.com",
   "lastVerified": "2026-01",
-  "status": "todo"
+  "status": "flagged",
+  "note": "UK size guide (/uk/en_gb/size-guide/) is garment measurements; conversion contradicts stored UK/EU.",
+  "checked": "2026-12-05"
  },
  {
   "id": "hellyh-m",
@@ -2538,7 +2690,9 @@
   "priority": 2,
   "stored_source": "hellyhansen.com",
   "lastVerified": "2026-03",
-  "status": "todo"
+  "status": "verified",
+  "note": "Men's Jackets body chart (CM) at /en_gb/size-chart.",
+  "checked": "2026-12-05"
  },
  {
   "id": "howies-m",
@@ -2547,7 +2701,9 @@
   "priority": 2,
   "stored_source": "howies.co.uk",
   "lastVerified": "2026-03",
-  "status": "todo"
+  "status": "verified",
+  "note": "Men's & Unisex standard sizes at /pages/size-chart.",
+  "checked": "2026-12-05"
  },
  {
   "id": "howies-wales-m",
@@ -2556,7 +2712,9 @@
   "priority": 2,
   "stored_source": "howies.co.uk",
   "lastVerified": "2026-03",
-  "status": "todo"
+  "status": "verified",
+  "note": "Same chart as howies-m (/pages/size-chart).",
+  "checked": "2026-12-05"
  },
  {
   "id": "hugo-diffusion-m",
@@ -2565,7 +2723,9 @@
   "priority": 2,
   "stored_source": "hugoboss.com",
   "lastVerified": "2026-03",
-  "status": "todo"
+  "status": "flagged",
+  "note": "HUGO menswear size chart is conversions only.",
+  "checked": "2026-12-05"
  },
  {
   "id": "icebreaker-m",
@@ -2574,7 +2734,9 @@
   "priority": 2,
   "stored_source": "icebreaker.com",
   "lastVerified": "2026-03",
-  "status": "todo"
+  "status": "verified",
+  "note": "Product-page Size chart (eu.icebreaker.com/en-gb), men's chest ranges cm; old size-guide URL 404s.",
+  "checked": "2026-12-06"
  },
  {
   "id": "icebreaker-merino-m",
@@ -2583,7 +2745,9 @@
   "priority": 2,
   "stored_source": "icebreaker.com",
   "lastVerified": "2026-03",
-  "status": "todo"
+  "status": "verified",
+  "note": "Same official chart as icebreaker-m.",
+  "checked": "2026-12-06"
  },
  {
   "id": "johnlewis-m",
@@ -2592,7 +2756,9 @@
   "priority": 2,
   "stored_source": "johnlewis.com",
   "lastVerified": "2026-03",
-  "status": "todo"
+  "status": "verified",
+  "note": "Product-page Size chart on JL own-brand men's tops (body chest, cm/in); old size-guide page empty.",
+  "checked": "2026-12-06"
  },
  {
   "id": "johnsmedley-m",
@@ -2601,7 +2767,9 @@
   "priority": 2,
   "stored_source": "johnsmedley.com",
   "lastVerified": "2026-03",
-  "status": "todo"
+  "status": "flagged",
+  "note": "Size-guide URL 404s; product Size & Fit Guides are per-fit garment measurements.",
+  "checked": "2026-12-06"
  },
  {
   "id": "kappa-m",
@@ -2610,7 +2778,9 @@
   "priority": 2,
   "stored_source": "kappa.com",
   "lastVerified": "2026-03",
-  "status": "todo"
+  "status": "verified",
+  "note": "kappa.com/pages/mens-size-guide, tops chart (chest/waist/low hip, cm, EU/UK).",
+  "checked": "2026-12-06"
  },
  {
   "id": "kathmandu-m",
@@ -2619,7 +2789,9 @@
   "priority": 2,
   "stored_source": "kathmandu.co.uk",
   "lastVerified": "2026-03",
-  "status": "todo"
+  "status": "verified",
+  "note": "Product-page Size and fit, Men's tops (chest/waist/hip ranges, cm); /size-guide 404s.",
+  "checked": "2026-12-06"
  },
  {
   "id": "kestin-m",
@@ -2628,7 +2800,9 @@
   "priority": 2,
   "stored_source": "kestin.co",
   "lastVerified": "2026-03",
-  "status": "todo"
+  "status": "flagged",
+  "note": "Size-guide URL 404s; product guides are garment laid flat with unit-less 'Chest Size' column.",
+  "checked": "2026-12-06"
  },
  {
   "id": "komodo-m",
@@ -2637,7 +2811,9 @@
   "priority": 2,
   "stored_source": "komodo.co.uk",
   "lastVerified": "2026-03",
-  "status": "todo"
+  "status": "skipped",
+  "note": "komodo.co.uk did not load in the built-in browser (two attempts timed out, 2026-12-06); retry next run.",
+  "checked": "2026-12-06"
  },
  {
   "id": "ksubi-denim-m",
@@ -2646,7 +2822,9 @@
   "priority": 2,
   "stored_source": "ksubi.com",
   "lastVerified": "2026-03",
-  "status": "todo"
+  "status": "verified",
+  "note": "Men's chart on ksubi.com/pages/size-guide (inches; jeans-size rows, waist/hip).",
+  "checked": "2026-12-07"
  },
  {
   "id": "leecooper-m",
@@ -2655,7 +2833,9 @@
   "priority": 2,
   "stored_source": "leecooper.com",
   "lastVerified": "2026-03",
-  "status": "todo"
+  "status": "flagged",
+  "note": "leecooper.com has no shop or size guide; /size-guide 404s.",
+  "checked": "2026-12-07"
  },
  {
   "id": "leejeans-m",
@@ -2664,7 +2844,9 @@
   "priority": 2,
   "stored_source": "lee.com",
   "lastVerified": "2026-03",
-  "status": "todo"
+  "status": "verified",
+  "note": "eu.lee.com/uk-en/size-charts.html Men's Bottoms (cm, natural waist/hips).",
+  "checked": "2026-12-07"
  },
  {
   "id": "lee-denim-m",
@@ -2673,7 +2855,9 @@
   "priority": 2,
   "stored_source": "lee.com",
   "lastVerified": "2026-03",
-  "status": "todo"
+  "status": "verified",
+  "note": "Same Lee Men's Bottoms chart as leejeans-m.",
+  "checked": "2026-12-07"
  },
  {
   "id": "lylescott-m",
@@ -2682,7 +2866,9 @@
   "priority": 2,
   "stored_source": "lyleandscott.com",
   "lastVerified": "2026-01",
-  "status": "todo"
+  "status": "verified",
+  "note": "lyleandscott.com/pages/size-guides Men's Clothing (cm ranges).",
+  "checked": "2026-12-07"
  },
  {
   "id": "lyle2-m",
@@ -2691,7 +2877,9 @@
   "priority": 2,
   "stored_source": "lyleandscott.com",
   "lastVerified": "2026-03",
-  "status": "todo"
+  "status": "verified",
+  "note": "Same Men's Clothing chart; 3XL only in separate Big & Tall chart, not merged.",
+  "checked": "2026-12-07"
  },
  {
   "id": "maharishi-m",
@@ -2700,7 +2888,9 @@
   "priority": 2,
   "stored_source": "maharishi.com",
   "lastVerified": "2026-03",
-  "status": "todo"
+  "status": "flagged",
+  "note": "maharishi.com redirects to unrelated maharishi.org; maharishistore.com gives garment measurements only.",
+  "checked": "2026-12-07"
  },
  {
   "id": "mamut-m",
@@ -2709,7 +2899,9 @@
   "priority": 2,
   "stored_source": "mammut.com",
   "lastVerified": "2026-03",
-  "status": "todo"
+  "status": "verified",
+  "note": "Product-page Men's Top Sizes chart (cm, chest/waist/hip), same on two jackets.",
+  "checked": "2026-12-07"
  },
  {
   "id": "matalan-m",
@@ -2718,7 +2910,9 @@
   "priority": 2,
   "stored_source": "matalan.co.uk",
   "lastVerified": "2026-02",
-  "status": "todo"
+  "status": "verified",
+  "note": "Product-page 'Casual Wear - To Fit Dual Sizes' chart (cm+in, chest/waist), same on a tee and a hoodie.",
+  "checked": "2026-12-08"
  },
  {
   "id": "merclon-m",
@@ -2727,7 +2921,9 @@
   "priority": 2,
   "stored_source": "merclondon.co.uk",
   "lastVerified": "2026-03",
-  "status": "todo"
+  "status": "verified",
+  "note": "Now merc.com; Men's Top chart (body, chest only, cm via toggle), UK/GBP store.",
+  "checked": "2026-12-08"
  },
  {
   "id": "millet-m",
@@ -2736,7 +2932,9 @@
   "priority": 2,
   "stored_source": "millet.fr",
   "lastVerified": "2026-03",
-  "status": "todo"
+  "status": "verified",
+  "note": "No UK store; millet.com/eu_en size guide, Men apparel chest + Alpha waist/hip (cm).",
+  "checked": "2026-12-08"
  },
  {
   "id": "moncler-down-m",
@@ -2745,7 +2943,9 @@
   "priority": 2,
   "stored_source": "moncler.com",
   "lastVerified": "2026-03",
-  "status": "todo"
+  "status": "verified",
+  "note": "Product-page 'Size Chart' tab (00-8, chest/waist/hips cm, UK/US/IT rows), same on two down jackets.",
+  "checked": "2026-12-08"
  },
  {
   "id": "montane-m",
@@ -2754,7 +2954,9 @@
   "priority": 2,
   "stored_source": "montane.com",
   "lastVerified": "2026-03",
-  "status": "todo"
+  "status": "verified",
+  "note": "/pages/size-guides Men chart (cm+in): chest (upper wear) and waist (legwear); same on product page.",
+  "checked": "2026-12-08"
  },
  {
   "id": "montane-trail-m",
@@ -2763,7 +2965,9 @@
   "priority": 2,
   "stored_source": "montane.com",
   "lastVerified": "2026-03",
-  "status": "todo"
+  "status": "verified",
+  "note": "Same Men chart as montane-m (no separate trail chart); confirmed on a trail-running tee.",
+  "checked": "2026-12-08"
  },
  {
   "id": "musto-m",
@@ -2772,7 +2976,9 @@
   "priority": 2,
   "stored_source": "musto.com",
   "lastVerified": "2026-01",
-  "status": "todo"
+  "status": "verified",
+  "note": "Product-linked 'Men's & Unisex Jackets & Tops' page (XS-3XL + MB/LB, cm); main guide page shows an older chest-only version.",
+  "checked": "2026-12-08"
  },
  {
   "id": "napapijri-m",
@@ -2781,7 +2987,9 @@
   "priority": 2,
   "stored_source": "napapijri.co.uk",
   "lastVerified": "2026-01",
-  "status": "todo"
+  "status": "verified",
+  "note": "Now napapijri.com/en-gb; /pages/size-chart Men Jackets & Tops, CM tab, ranges + UK/IT rows.",
+  "checked": "2026-12-08"
  },
  {
   "id": "newbalance-m",
@@ -2790,7 +2998,9 @@
   "priority": 2,
   "stored_source": "moresports.com",
   "lastVerified": "2026-01",
-  "status": "todo"
+  "status": "verified",
+  "note": "Old source was a retailer. NB UK Customer Care Apparel Size Guide, Men's chart (cm, chest/waist/hips).",
+  "checked": "2026-12-09"
  },
  {
   "id": "norrona-m",
@@ -2799,7 +3009,9 @@
   "priority": 2,
   "stored_source": "norrona.com",
   "lastVerified": "2026-03",
-  "status": "todo"
+  "status": "verified",
+  "note": "/gb/en/size-guide: chest from Men Jacket/Tops, waist from Men Pants (cm); Hip/Seat not stored.",
+  "checked": "2026-12-09"
  },
  {
   "id": "norseprojects-m",
@@ -2808,7 +3020,9 @@
   "priority": 2,
   "stored_source": "norseprojects.com",
   "lastVerified": "2026-03",
-  "status": "todo"
+  "status": "flagged",
+  "note": "Size guide page 404s; FAQ and product 'Size & Fit' sections have no chart.",
+  "checked": "2026-12-09"
  },
  {
   "id": "nudiejeans-m",
@@ -2817,7 +3031,9 @@
   "priority": 2,
   "stored_source": "nudiejeans.com",
   "lastVerified": "2026-03",
-  "status": "todo"
+  "status": "flagged",
+  "note": "Size guide 404s; help centre points to per-item Virtusize garment measurements, no body chart.",
+  "checked": "2026-12-09"
  },
  {
   "id": "nudie-jeans-m",
@@ -2826,7 +3042,9 @@
   "priority": 2,
   "stored_source": "nudiejeans.com",
   "lastVerified": "2026-03",
-  "status": "todo"
+  "status": "flagged",
+  "note": "Size guide 404s; help centre points to per-item Virtusize garment measurements, no body chart.",
+  "checked": "2026-12-09"
  },
  {
   "id": "oliverspencer-m",
@@ -2835,7 +3053,9 @@
   "priority": 2,
   "stored_source": "oliverspencer.co.uk",
   "lastVerified": "2026-03",
-  "status": "todo"
+  "status": "flagged",
+  "note": "Size guide 404s; product pages give garment (laid-flat) measurements only.",
+  "checked": "2026-12-09"
  },
  {
   "id": "onrunning-m",
@@ -2844,7 +3064,9 @@
   "priority": 2,
   "stored_source": "on-running.com",
   "lastVerified": "2026-03",
-  "status": "todo"
+  "status": "verified",
+  "note": "Now on.com; product-page Size Guide - Mens Apparel (body, cm), same on a shirt and a hoodie.",
+  "checked": "2026-12-09"
  },
  {
   "id": "organicbasics-m",
@@ -2853,7 +3075,9 @@
   "priority": 2,
   "stored_source": "organicbasics.com",
   "lastVerified": "2026-02",
-  "status": "todo"
+  "status": "verified",
+  "note": "uk.organicbasics.com product 'Size and Fit Guide' (chest only, cm), same across five tees.",
+  "checked": "2026-12-09"
  },
  {
   "id": "orlebar-m",

@@ -1,0 +1,93 @@
+{
+ "id": "kappa-m",
+ "checked": "2026-12",
+ "chartYear": "2026",
+ "sources": [
+  {
+   "label": "Official Kappa Men's Size Guide — Jackets, Fleece, Active Jerseys, T-shirts & Polo Shirts (body measurements, cm)",
+   "url": "https://www.kappa.com/pages/mens-size-guide"
+  }
+ ],
+ "rows": [
+  {
+   "label": "XS",
+   "uk": "32R",
+   "eu": "42",
+   "chest": 85,
+   "waist": 66,
+   "hips": 81
+  },
+  {
+   "label": "S",
+   "uk": "34R",
+   "eu": "44",
+   "chest": 91,
+   "waist": 72,
+   "hips": 87
+  },
+  {
+   "label": "M",
+   "uk": "36R",
+   "eu": "46",
+   "chest": 97,
+   "waist": 78,
+   "hips": 93
+  },
+  {
+   "label": "L",
+   "uk": "38R",
+   "eu": "48",
+   "chest": 103,
+   "waist": 84,
+   "hips": 99
+  },
+  {
+   "label": "XL",
+   "uk": "40/42R",
+   "eu": "50/52",
+   "chest": 109,
+   "waist": 90,
+   "hips": 105
+  },
+  {
+   "label": "2XL",
+   "uk": "44/46R",
+   "eu": "54/56",
+   "chest": 115,
+   "waist": 96,
+   "hips": 111
+  },
+  {
+   "label": "3XL",
+   "eu": "58/60",
+   "chest": 121,
+   "waist": 102,
+   "hips": 117
+  },
+  {
+   "label": "4XL",
+   "uk": "52R",
+   "eu": "62",
+   "chest": 127,
+   "waist": 108,
+   "hips": 123
+  },
+  {
+   "label": "5XL",
+   "uk": "54R",
+   "eu": "64",
+   "chest": 133,
+   "waist": 114,
+   "hips": 129
+  },
+  {
+   "label": "6XL",
+   "uk": "56R",
+   "eu": "66",
+   "chest": 139,
+   "waist": 120,
+   "hips": 135
+  }
+ ],
+ "audit": "Stored kappa.com/en-gb/size-guide redirects to the homepage; the guide is /pages/size-guide -> MEN (/pages/mens-size-guide). First chart (jackets, fleece, active jerseys, T-shirts & polos), body measurements in cm: height, chest, waist, low hip, neck, with EU ('Ue') and UK region columns. Chest, waist and low hip (as hips) stored; height and neck not stored. EU and UK stored as printed, except 3XL's UK, which is printed '48/40R' (apparently a typo, as 2XL is 44/46R and 4XL 52R), so it was left out. US removed (not printed for tops). XS 82/68 (UK 34, EU 44) -> 85/66 (UK 32R, EU 42); S 86/72 -> 91/72; M 92/78 -> 97/78; L 98/84 -> 103/84; XL 104/90 -> 109/90 (EU 50/52); XXL 110/96 -> 2XL 115/96. Hips added; 3XL-6XL added. Every stored chest was 3-5 cm too small and every EU/UK size one step too big."
+}

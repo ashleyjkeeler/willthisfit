@@ -1,0 +1,221 @@
+{
+ "id": "lee-denim-m",
+ "checked": "2026-12",
+ "chartYear": "2026",
+ "sources": [
+  {
+   "label": "Official Lee UK Size Charts — Men > Bottoms (body measurements, cm; inch tab kept in _in)",
+   "url": "https://eu.lee.com/uk-en/size-charts.html"
+  }
+ ],
+ "rows": [
+  {
+   "label": "W22",
+   "waist": 57,
+   "hips": 67.5,
+   "_in": {
+    "waist": "22½",
+    "hips": "26½"
+   }
+  },
+  {
+   "label": "W23",
+   "waist": 59.5,
+   "hips": 70.5,
+   "_in": {
+    "waist": "23½",
+    "hips": "27¾"
+   }
+  },
+  {
+   "label": "W24",
+   "waist": 62,
+   "hips": 73.5,
+   "_in": {
+    "waist": "24½",
+    "hips": "29"
+   }
+  },
+  {
+   "label": "W25",
+   "waist": 65,
+   "hips": 77,
+   "_in": {
+    "waist": "25½",
+    "hips": "30¼"
+   }
+  },
+  {
+   "label": "W26",
+   "waist": 67.5,
+   "hips": 80,
+   "_in": {
+    "waist": "26½",
+    "hips": "31½"
+   }
+  },
+  {
+   "label": "W27",
+   "waist": 70,
+   "hips": 83,
+   "_in": {
+    "waist": "27½",
+    "hips": "32¾"
+   }
+  },
+  {
+   "label": "W28",
+   "waist": 72.5,
+   "hips": 86.5,
+   "_in": {
+    "waist": "28½",
+    "hips": "34"
+   }
+  },
+  {
+   "label": "W29",
+   "waist": 75,
+   "hips": 89,
+   "_in": {
+    "waist": "29½",
+    "hips": "35"
+   }
+  },
+  {
+   "label": "W30",
+   "waist": 77.5,
+   "hips": 91.5,
+   "_in": {
+    "waist": "30½",
+    "hips": "36"
+   }
+  },
+  {
+   "label": "W31",
+   "waist": 80,
+   "hips": 94,
+   "_in": {
+    "waist": "31½",
+    "hips": "37"
+   }
+  },
+  {
+   "label": "W32",
+   "waist": 82.5,
+   "hips": 96.5,
+   "_in": {
+    "waist": "32½",
+    "hips": "38"
+   }
+  },
+  {
+   "label": "W33",
+   "waist": 85,
+   "hips": 99,
+   "_in": {
+    "waist": "33½",
+    "hips": "39"
+   }
+  },
+  {
+   "label": "W34",
+   "waist": 87.5,
+   "hips": 101.5,
+   "_in": {
+    "waist": "34½",
+    "hips": "40"
+   }
+  },
+  {
+   "label": "W35",
+   "waist": 91,
+   "hips": 103.5,
+   "_in": {
+    "waist": "35¾",
+    "hips": "40¾"
+   }
+  },
+  {
+   "label": "W36",
+   "waist": 94,
+   "hips": 105.5,
+   "_in": {
+    "waist": "37",
+    "hips": "41½"
+   }
+  },
+  {
+   "label": "W37",
+   "waist": 97,
+   "hips": 107.5,
+   "_in": {
+    "waist": "38¼",
+    "hips": "42¼"
+   }
+  },
+  {
+   "label": "W38",
+   "waist": 100.5,
+   "hips": 109,
+   "_in": {
+    "waist": "39½",
+    "hips": "43"
+   }
+  },
+  {
+   "label": "W40",
+   "waist": 105.5,
+   "hips": 113,
+   "_in": {
+    "waist": "41⅝",
+    "hips": "44½"
+   }
+  },
+  {
+   "label": "W42",
+   "waist": 111,
+   "hips": 117,
+   "_in": {
+    "waist": "43¾",
+    "hips": "46"
+   }
+  },
+  {
+   "label": "W44",
+   "waist": 116.5,
+   "hips": 120.5,
+   "_in": {
+    "waist": "45⅞",
+    "hips": "47½"
+   }
+  },
+  {
+   "label": "W46",
+   "waist": 122,
+   "hips": 124.5,
+   "_in": {
+    "waist": "48",
+    "hips": "49"
+   }
+  },
+  {
+   "label": "W48",
+   "waist": 127.5,
+   "hips": 128.5,
+   "_in": {
+    "waist": "50⅛",
+    "hips": "50⅝"
+   }
+  },
+  {
+   "label": "W50",
+   "waist": 132.5,
+   "hips": 132.5,
+   "_in": {
+    "waist": "52¼",
+    "hips": "52¼"
+   }
+  }
+ ],
+ "audit": "Stored lee.com/en-gb/size-guide 404s; Lee's UK store is eu.lee.com/uk-en, Size Charts page, Men's Bottoms ('All measurements should be taken directly on the body'). Natural Waist stored as waist, Hips as hips (cm tab, printed ½ read as .5); inch tab kept in _in. W28 71 -> 72.5; W32 81 -> 82.5; W36 91 -> 94; W38 97 -> 100.5. Hips added; W22-W27, W29, W31, W33, W35, W37, W42-W50 added as printed. UK/US/EU removed (chart prints the Lee waist size only). Low waist and thigh printed but not stored. The cm and inch tabs are separate tables that don't always agree at 2.54 (e.g. W36 37 in = 94.0, W40 41⅝ in = 105.7 vs printed 105½); printed cm stored."
+}

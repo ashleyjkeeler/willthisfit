@@ -1,0 +1,62 @@
+{
+ "id": "gillet-m",
+ "checked": "2026-12",
+ "chartYear": "2026",
+ "sources": [
+  {
+   "label": "Official Peter Werth size guide (Men's clothing size guide, centimetres)",
+   "url": "https://www.peterwerth.co.uk/pages/men-s-size-guide-shoes-inches"
+  }
+ ],
+ "rows": [
+  {
+   "label": "S",
+   "chest": [
+    91.5,
+    96.5
+   ],
+   "waist": 76,
+   "_in": {
+    "chest": "36-38",
+    "waist": "30"
+   }
+  },
+  {
+   "label": "M",
+   "chest": [
+    96.5,
+    102
+   ],
+   "waist": 81,
+   "_in": {
+    "chest": "38-40",
+    "waist": "32"
+   }
+  },
+  {
+   "label": "L",
+   "chest": [
+    102,
+    107
+   ],
+   "waist": 86,
+   "_in": {
+    "chest": "40-42",
+    "waist": "34"
+   }
+  },
+  {
+   "label": "XL",
+   "chest": [
+    107,
+    112
+   ],
+   "waist": 91.5,
+   "_in": {
+    "chest": "42-44",
+    "waist": "36"
+   }
+  }
+ ],
+ "audit": "Stored /pages/size-guide 404s; the footer 'Size Guide' link goes to /pages/men-s-size-guide-shoes-inches, whose Men's clothing size guide has inches and centimetres tabs (cm used, inches in _in). S 90/76 -> 91.5-96.5/76; M 96/82 -> 96.5-102/81; L 102/88 -> 102-107/86; XL 108/94 -> 107-112/91.5. XXL removed (chart is S-XL only). Leg length (S 80 ... XL 83 cm) not stored. UK/US/EU removed (not printed)."
+}

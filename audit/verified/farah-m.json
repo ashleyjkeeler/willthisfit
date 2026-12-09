@@ -1,0 +1,121 @@
+{
+ "id": "farah-m",
+ "checked": "2026-12",
+ "chartYear": "2026",
+ "sources": [
+  {
+   "label": "Official Farah Size Guide (Tops: Chest (Body) cm; Elasticated Waistband Bottoms: Waist (Body) cm)",
+   "url": "https://www.farah.co.uk/pages/size-guide"
+  }
+ ],
+ "rows": [
+  {
+   "label": "XS",
+   "eu": "44",
+   "chest": [
+    84,
+    89
+   ],
+   "waist": [
+    70,
+    74
+   ],
+   "_in": {
+    "chest": "33-35",
+    "waist": "28-29"
+   }
+  },
+  {
+   "label": "S",
+   "eu": "46",
+   "chest": [
+    90,
+    96
+   ],
+   "waist": [
+    75,
+    80
+   ],
+   "_in": {
+    "chest": "36-38",
+    "waist": "30-31"
+   }
+  },
+  {
+   "label": "M",
+   "eu": "48",
+   "chest": [
+    97,
+    103
+   ],
+   "waist": [
+    81,
+    86
+   ],
+   "_in": {
+    "chest": "39-40",
+    "waist": "32-33"
+   }
+  },
+  {
+   "label": "L",
+   "eu": "50",
+   "chest": [
+    104,
+    109
+   ],
+   "waist": [
+    87,
+    91
+   ],
+   "_in": {
+    "chest": "41-43",
+    "waist": "34-35"
+   }
+  },
+  {
+   "label": "XL",
+   "eu": "52",
+   "chest": [
+    110,
+    115
+   ],
+   "waist": [
+    92,
+    96
+   ],
+   "_in": {
+    "chest": "44-45",
+    "waist": "36-37"
+   }
+  },
+  {
+   "label": "XXL",
+   "eu": "54",
+   "chest": [
+    116,
+    121
+   ],
+   "waist": [
+    97,
+    101
+   ],
+   "_in": {
+    "chest": "46-48",
+    "waist": "38-40"
+   }
+  },
+  {
+   "label": "XXXL",
+   "eu": "56",
+   "chest": [
+    121,
+    127
+   ],
+   "_in": {
+    "chest": "49-50"
+   }
+  }
+ ],
+ "audit": "/size-guide redirects to /pages/size-guide. Chest and EU from the Tops chart (Chest (Body), cm; XS-XXXL, EU 44-56); waist from the Elasticated Waistband Bottoms chart (Waist (Body), cm, XS-XXL), the only letter-keyed waist chart. S 92/76 -> 90-96/75-80; M 97/81 -> 97-103/81-86; XL 109/92 -> 110-115/92-96; XXL 115/98 -> 116-121/97-101. XS and XXXL added (XXXL chest only; the bottoms chart stops at XXL). UK/US removed (not printed). Inch tables in _in (the inch chest ranges don't exactly match the cm ones, e.g. M 39-40 in; cm used)."
+}

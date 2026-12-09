@@ -1,0 +1,76 @@
+{
+ "id": "drakes-london-m",
+ "checked": "2026-12",
+ "chartYear": "2026",
+ "sources": [
+  {
+   "label": "Official Drake's Size Guide (Body measurements, cm; Size conversion for EU)",
+   "url": "https://www.drakes.com/pages/size-guide"
+  }
+ ],
+ "rows": [
+  {
+   "label": "XS",
+   "uk": "32",
+   "us": "32",
+   "eu": "42",
+   "chest": 81.5,
+   "waist": 67,
+   "hips": 75
+  },
+  {
+   "label": "S",
+   "uk": "34",
+   "us": "34",
+   "eu": "44",
+   "chest": 86.5,
+   "waist": 72,
+   "hips": 80
+  },
+  {
+   "label": "M",
+   "uk": "38",
+   "us": "38",
+   "eu": "48",
+   "chest": 96.5,
+   "waist": 82,
+   "hips": 90
+  },
+  {
+   "label": "L",
+   "uk": "42",
+   "us": "42",
+   "eu": "52",
+   "chest": 106.5,
+   "waist": 92,
+   "hips": 100
+  },
+  {
+   "label": "XL",
+   "uk": "46",
+   "us": "46",
+   "eu": "56",
+   "chest": 116.5,
+   "waist": 102,
+   "hips": 110
+  },
+  {
+   "label": "2XL",
+   "uk": "50",
+   "us": "50",
+   "eu": "60",
+   "chest": 126.5,
+   "waist": 112,
+   "hips": 120
+  },
+  {
+   "label": "3XL",
+   "uk": "54",
+   "us": "54",
+   "chest": 136.5,
+   "waist": 122,
+   "hips": 130
+  }
+ ],
+ "audit": "Same URL. Body measurements chart prints UK/US 32-56 with letter sizes on 32 (XS), 34 (S), 38 (M), 42 (L), 46 (XL), 50 (2XL), 54 (3XL); only lettered rows kept. Stored UK sizes were wrong: S 36 -> 34, M 38 (ok), L 40 -> 42, XL 42 -> 46. S 92/78 -> 86.5/72; L 104/90 -> 106.5/92; XL 110/96 -> 116.5/102. XS, 2XL, 3XL and hips added. EU from the Size conversion table (US letters removed, not printed); 3XL EU left out because the table prints 62 for both 52 and 54, an apparent error."
+}
