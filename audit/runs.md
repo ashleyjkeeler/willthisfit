@@ -626,3 +626,7 @@ Checks: build OK, verify.mjs 0 failures (1876 rows / 215 entries, 89 flags), api
 
 Notes: organicbasics-m had an unindented `],` closing its sizes block; re-indented (whitespace only). Size-advice text left for review (e.g. New Balance "XL/XXL run very large vs UK", On "base layers run small", Organic Basics "EU sizing"). Decisions for Ashley: (1) Norrøna's waist comes from the pants chart (as for Millet/Montane/Regatta); its tops "Hip" and "Seat" rows were left out rather than mapped. (2) Organic Basics' chart doesn't say "body" in words; it was accepted because it is identical across regular, boxy and extra-heavy cuts. (3) The two Nudie Jeans entries duplicate each other and could be merged. (4) On's XS prints single values (no lower bound). Any of these could be changed or flagged instead if she'd rather.
 Checks: build OK, verify.mjs 0 failures (1900 rows / 219 entries, 93 flags), api tests 21 passed. Queue: 316 todo, 12 skipped.
+
+## 2026-12-09 — batch 37 (scheduled run, skipped)
+
+Built-in browser went offline at the start of the run (computer disconnected mid-read on Orlebar Brown, still offline after ~4 minutes), so all 8 entries (Orlebar Brown x2 → Penfield) were marked skipped, with nothing else changed and no version bump. Orlebar Brown's guide was found at https://orlebarbrown.com/pages/size-guide (optional cookies rejected); see its queue note. Queue: 308 todo, 20 skipped.

@@ -3086,7 +3086,9 @@
   "priority": 2,
   "stored_source": "orlebarbrown.com",
   "lastVerified": "2026-03",
-  "status": "todo"
+  "status": "skipped",
+  "checked": "2026-12-09",
+  "note": "Temporary failure: the built-in browser (desktop app) went offline at the start of the run (2026-12-09) and hadn't come back after ~4 minutes. Retry next run. Found so far: the guide is https://orlebarbrown.com/pages/size-guide (optional cookies rejected). It holds 25 hidden tables (inch and cm pairs) for 13 categories, but which table belongs to which category wasn't confirmed before the browser dropped, so nothing was recorded. Check the mapping first. Cross-check the swim-shorts waist cm table against the inch table: one cm table on the page has overlapping rows (30 = 78.5–83.5 cm, '83.5M' typo) that disagree with its inch twin."
  },
  {
   "id": "orlebarbrown-swim-m",
@@ -3095,7 +3097,9 @@
   "priority": 2,
   "stored_source": "orlebarbrown.com",
   "lastVerified": "2026-03",
-  "status": "todo"
+  "status": "skipped",
+  "checked": "2026-12-09",
+  "note": "Temporary failure: the built-in browser (desktop app) went offline at the start of the run (2026-12-09) and hadn't come back after ~4 minutes. Retry next run. Found so far: the guide is https://orlebarbrown.com/pages/size-guide (optional cookies rejected). It holds 25 hidden tables (inch and cm pairs) for 13 categories, but which table belongs to which category wasn't confirmed before the browser dropped, so nothing was recorded. Check the mapping first. Cross-check the swim-shorts waist cm table against the inch table: one cm table on the page has overlapping rows (30 = 78.5–83.5 cm, '83.5M' typo) that disagree with its inch twin."
  },
  {
   "id": "oslowin-m",
@@ -3104,7 +3108,9 @@
   "priority": 2,
   "stored_source": "osooslo.com",
   "lastVerified": "2026-03",
-  "status": "todo"
+  "status": "skipped",
+  "checked": "2026-12-09",
+  "note": "Temporary failure: the built-in browser (desktop app) went offline at the start of the run (2026-12-09) and hadn't come back after ~4 minutes. Retry next run."
  },
  {
   "id": "parajumpers-down-m",
@@ -3113,7 +3119,9 @@
   "priority": 2,
   "stored_source": "parajumpers.com",
   "lastVerified": "2026-03",
-  "status": "todo"
+  "status": "skipped",
+  "checked": "2026-12-09",
+  "note": "Temporary failure: the built-in browser (desktop app) went offline at the start of the run (2026-12-09) and hadn't come back after ~4 minutes. Retry next run."
  },
  {
   "id": "cyclepass-m",
@@ -3122,7 +3130,9 @@
   "priority": 2,
   "stored_source": "pasnormalstudios.com",
   "lastVerified": "2026-03",
-  "status": "todo"
+  "status": "skipped",
+  "checked": "2026-12-09",
+  "note": "Temporary failure: the built-in browser (desktop app) went offline at the start of the run (2026-12-09) and hadn't come back after ~4 minutes. Retry next run."
  },
  {
   "id": "passengercloths-m",
@@ -3131,7 +3141,9 @@
   "priority": 2,
   "stored_source": "passenger-clothing.com",
   "lastVerified": "2026-01",
-  "status": "todo"
+  "status": "skipped",
+  "checked": "2026-12-09",
+  "note": "Temporary failure: the built-in browser (desktop app) went offline at the start of the run (2026-12-09) and hadn't come back after ~4 minutes. Retry next run."
  },
  {
   "id": "paulsmith-m",
@@ -3140,7 +3152,9 @@
   "priority": 2,
   "stored_source": "paulsmith.com",
   "lastVerified": "2026-01",
-  "status": "todo"
+  "status": "skipped",
+  "checked": "2026-12-09",
+  "note": "Temporary failure: the built-in browser (desktop app) went offline at the start of the run (2026-12-09) and hadn't come back after ~4 minutes. Retry next run."
  },
  {
   "id": "penfield-m",
@@ -3149,7 +3163,9 @@
   "priority": 2,
   "stored_source": "penfield.com",
   "lastVerified": "2026-03",
-  "status": "todo"
+  "status": "skipped",
+  "checked": "2026-12-09",
+  "note": "Temporary failure: the built-in browser (desktop app) went offline at the start of the run (2026-12-09) and hadn't come back after ~4 minutes. Retry next run."
  },
  {
   "id": "peopletree-m",
