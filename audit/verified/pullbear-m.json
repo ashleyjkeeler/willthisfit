@@ -1,0 +1,67 @@
+{
+ "id": "pullbear-m",
+ "checked": "2026-12",
+ "chartYear": "2026",
+ "sources": [
+  {
+   "label": "Official Pull&Bear UK product-page 'See measurements' → Body tab ('The measurements shown refer to body measurements'), on the STWD logo boxy T-shirt",
+   "url": "https://www.pullandbear.com/gb/stwd-logo-boxy-tshirt-l03232500?cS=250&pelement=778525262"
+  },
+  {
+   "label": "Same body values on the STWD knit jumper (XS–XL)",
+   "url": "https://www.pullandbear.com/gb/stwd-knit-jumper-l03542504?cS=807&pelement=773992014"
+  }
+ ],
+ "rows": [
+  {
+   "label": "XXS",
+   "chest": 82,
+   "_in": {
+    "chest": "32.0"
+   }
+  },
+  {
+   "label": "XS",
+   "chest": 87,
+   "_in": {
+    "chest": "33.9"
+   }
+  },
+  {
+   "label": "S",
+   "chest": 94,
+   "_in": {
+    "chest": "36.7"
+   }
+  },
+  {
+   "label": "M",
+   "chest": 101,
+   "_in": {
+    "chest": "39.4"
+   }
+  },
+  {
+   "label": "L",
+   "chest": 108,
+   "_in": {
+    "chest": "42.1"
+   }
+  },
+  {
+   "label": "XL",
+   "chest": 115,
+   "_in": {
+    "chest": "44.9"
+   }
+  },
+  {
+   "label": "XXL",
+   "chest": 122,
+   "_in": {
+    "chest": "47.6"
+   }
+  }
+ ],
+ "audit": "Stored /uk/help/size-guide not used; Pull&Bear has no standalone guide, the product page's 'See measurements' panel has Item and Body tabs. Body tab (cm, with inches) gives neck and chest per size, read size by size; identical on a boxy tee (XXS–XXL) and a knit jumper (XS–XL). XXXL is offered on the tee but its body values print as '-', so it is left out. S 90/76 → chest 94; M 95/81 → 101; L 100/87 → 108; XL 107/93 → 115; XXL 113/99 → 122. XXS and XS added. Waist removed (not printed); neck not stored; UK/US/EU removed (not printed)."
+}

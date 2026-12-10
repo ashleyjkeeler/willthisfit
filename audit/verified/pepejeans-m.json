@@ -1,0 +1,54 @@
+{
+ "id": "pepejeans-m",
+ "checked": "2026-12",
+ "chartYear": "2026",
+ "sources": [
+  {
+   "label": "Official Pepe Jeans UK product-page 'View Size Chart' — TOPS, Size Guide Table (CM), on the Regular Fit T-Shirt With Embroidered Logo",
+   "url": "https://www.pepejeans.com/uk/en_gb/pd/regular-fit-t-shirt-with-embroidered-logo-PM5010493.html?color=502"
+  },
+  {
+   "label": "Same chart on the Boxy Fit Back Print T-Shirt",
+   "url": "https://www.pepejeans.com/uk/en_gb/pd/boxy-fit-back-print-t-shirt-PM5010642.html?color=978"
+  }
+ ],
+ "rows": [
+  {
+   "label": "XS",
+   "chest": 86,
+   "waist": 72,
+   "hips": 84.75
+  },
+  {
+   "label": "S",
+   "chest": 93,
+   "waist": 79,
+   "hips": 91.75
+  },
+  {
+   "label": "M",
+   "chest": 99,
+   "waist": 85,
+   "hips": 97.75
+  },
+  {
+   "label": "L",
+   "chest": 105,
+   "waist": 91,
+   "hips": 103.75
+  },
+  {
+   "label": "XL",
+   "chest": 112,
+   "waist": 98,
+   "hips": 110.75
+  },
+  {
+   "label": "XXL",
+   "chest": 119,
+   "waist": 105,
+   "hips": 117.75
+  }
+ ],
+ "audit": "Stored /en-gb/size-guide and /uk/en_gb/size-guide 404. Product-page 'View Size Chart' → TOPS 'Size Guide Table' (CM tab; also prints shoulder, sleeve and biceps, not stored). Identical on a regular-fit and a boxy-fit tee, so it reads as a body chart, though the page doesn't say so in words. Single values as printed. XS 84/70 → chest 86/waist 72; M 94/80 → 99/85; XL 106/92 → 112/98; XXL 112/98 → 119/105. Hips added (printed .75 values kept). UK/US/EU removed: the modal's 'Conversion Table' maps waist sizes 28–40 to letters many-to-one (e.g. S = 29 and 30, EU '-' for 29), so it gives no single EU/UK value per top size."
+}

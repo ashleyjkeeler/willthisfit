@@ -1,0 +1,114 @@
+{
+ "id": "protest-m",
+ "checked": "2026-12",
+ "chartYear": "2026",
+ "sources": [
+  {
+   "label": "Official Protest UK store product-page 'Size chart' — Size guide for Men jackets (chest, waist, hips cm), on the PRTMOUNT ski jacket",
+   "url": "https://www.protest.eu/en/gb/prtmount-ski-jacket-true-black-2022-02"
+  },
+  {
+   "label": "Size guide for Men T-shirts (same chest and waist), on the PRTOXFORD and PRTNIAGRA tees",
+   "url": "https://www.protest.eu/en/gb/prtoxford-t-shirt-true-black-2025-01"
+  }
+ ],
+ "rows": [
+  {
+   "label": "XS",
+   "eu": "46",
+   "chest": [
+    90,
+    94
+   ],
+   "waist": [
+    78,
+    82
+   ],
+   "hips": [
+    92,
+    96
+   ]
+  },
+  {
+   "label": "S",
+   "eu": "48",
+   "chest": [
+    94,
+    98
+   ],
+   "waist": [
+    82,
+    86
+   ],
+   "hips": [
+    96,
+    100
+   ]
+  },
+  {
+   "label": "M",
+   "eu": "50",
+   "chest": [
+    98,
+    102
+   ],
+   "waist": [
+    86,
+    90
+   ],
+   "hips": [
+    100,
+    104
+   ]
+  },
+  {
+   "label": "L",
+   "eu": "52",
+   "chest": [
+    102,
+    107
+   ],
+   "waist": [
+    90,
+    95
+   ],
+   "hips": [
+    104,
+    108
+   ]
+  },
+  {
+   "label": "XL",
+   "eu": "54",
+   "chest": [
+    107,
+    113
+   ],
+   "waist": [
+    95,
+    101
+   ],
+   "hips": [
+    108,
+    115
+   ]
+  },
+  {
+   "label": "XXL",
+   "eu": "56",
+   "chest": [
+    113,
+    119
+   ],
+   "waist": [
+    101,
+    107
+   ],
+   "hips": [
+    115,
+    121
+   ]
+  }
+ ],
+ "audit": "Stored /en/size-guide not used; the UK store is /en/gb and Customer Service has no size page. Product-page 'Size chart' panels: 'Men T-shirts' (chest, waist) and 'Men jackets' (chest, waist, hips) print identical chest and waist ranges; body measurements ('Measured around narrowest part of waist'). Sizes printed as XS/46 … XXL/56, stored as EU. XS 84/69 (EU 44) → chest 90–94/waist 78–82 (EU 46); M 93/78 (EU 48) → 98–102/86–90 (EU 50); XL 106/91 → 107–113/95–101; XXL 112/97 → 113–119/101–107. Hips added from the jackets chart. UK/US removed (not printed)."
+}

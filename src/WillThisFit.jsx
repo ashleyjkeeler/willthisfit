@@ -47,7 +47,7 @@ const CONFIG = {
   DEMO_MODE: false,
 };
 const GOOGLE_READY = /\.apps\.googleusercontent\.com$/.test(CONFIG.GOOGLE_CLIENT_ID);
-export const APP_VERSION = "v1.6.1";
+export const APP_VERSION = "v1.6.2";
 
 // ─── URL AUDIT REPORT (2026-03) ─────────────────────────────────────────────
 // Systematic review of all size chart source URLs. Network fetch not possible
@@ -3663,6 +3663,7 @@ const MEN_BRANDS = [
     sources:[{label:"Official size guide",url:"https://www.peopletree.co.uk/size-guide",checked:"2026-01"}],
     notes:"UK fair trade and organic pioneer. Men's range includes shirts, knitwear and basics. UK chest sizing, runs true. Particularly strong in organic cotton shirts.", fit:"True to UK standard — fair trade certified",
     inconsistencyWarning:false, confidence:74,
+    auditFlag:"Couldn't verify: People Tree's own UK site (peopletree.co.uk) would not load in the browser on three attempts over about 40 minutes (Dec 2026), and no other official People Tree site was found. These figures are unverified until the site can be read.", verifiedBy:"unverified",
     sizes:[
       {label:"XS",uk:"34",us:"XS",eu:"44",chest:85,waist:71},
       {label:"S",uk:"36",us:"S",eu:"46",chest:90,waist:76},
@@ -3889,6 +3890,7 @@ const MEN_BRANDS = [
     sources:[{label:"Official size guide",url:"https://www.prettygreen.com/size-guide",checked:"2026-02"}],
     notes:"UK brand founded by Liam Gallagher with a rock/Mod aesthetic. UK sizing. Slim, fitted Mod cut — especially shirts and classic anoraks. Very fashion-specific — size up if broad-shouldered.",
     fit:"Slim Mod-inspired UK cut — size up if broad", inconsistencyWarning:false, confidence:74,
+    auditFlag:"No official body chart: Pretty Green's size-guide page no longer exists (Dec 2026). Product pages show a 'Garment Size Guide' only (pit to pit, length, hem, sleeve), varying by style, e.g. a merino polo's M is 52.5 cm pit to pit and a track top's M is 63 cm. These body figures are unverified.", verifiedBy:"unverified",
     sizes:[
       {label:"S",uk:"36",us:"S",eu:"46",chest:91,waist:77},
       {label:"M",uk:"38",us:"M",eu:"48",chest:97,waist:83},
@@ -4156,16 +4158,19 @@ const MEN_BRANDS = [
   // ══════════════════════════════════════════
 
   {
-    id:"pullbear-m", name:"Pull & Bear", origin:"ES", tier:"fast-fashion", lastVerified:"2026-02",
-    sources:[{label:"Official size guide",url:"https://www.pullandbear.com/uk/help/size-guide",checked:"2026-02"}],
+    id:"pullbear-m", name:"Pull & Bear", origin:"ES", tier:"fast-fashion", lastVerified:"2026-12",
+    sources:[{label:"Official Pull&Bear UK product-page 'See measurements' → Body tab ('The measurements shown refer to body measurements'), on the STWD logo boxy T-shirt",url:"https://www.pullandbear.com/gb/stwd-logo-boxy-tshirt-l03232500?cS=250&pelement=778525262",checked:"2026-12"},{label:"Same body values on the STWD knit jumper (XS–XL)",url:"https://www.pullandbear.com/gb/stwd-knit-jumper-l03542504?cS=807&pelement=773992014",checked:"2026-12"}],
     notes:"Inditex group streetwear brand. EU sizing. Relaxed fit for most styles — good for streetwear look. Slim-cut chinos and denim run narrow. Very popular on Vinted. If in doubt on jeans, size up in waist.",
     fit:"Relaxed streetwear EU sizing — jeans run narrow", inconsistencyWarning:false, confidence:79,
+    verifiedBy:"official-page",
     sizes:[
-      {label:"S",uk:"36",us:"S",eu:"46",chest:90,waist:76},
-      {label:"M",uk:"38",us:"M",eu:"48",chest:95,waist:81},
-      {label:"L",uk:"40",us:"L",eu:"50",chest:100,waist:87},
-      {label:"XL",uk:"42",us:"XL",eu:"52",chest:107,waist:93},
-      {label:"XXL",uk:"44",us:"XXL",eu:"54",chest:113,waist:99},
+      {label:"XXS",chest:82},
+      {label:"XS",chest:87},
+      {label:"S",chest:94},
+      {label:"M",chest:101},
+      {label:"L",chest:108},
+      {label:"XL",chest:115},
+      {label:"XXL",chest:122},
     ],
   },
   {
@@ -4215,17 +4220,18 @@ const MEN_BRANDS = [
     ],
   },
   {
-    id:"pepejeans-m", name:"Pepe Jeans", origin:"ES", tier:"mid", lastVerified:"2026-02",
-    sources:[{label:"Official size guide",url:"https://www.pepejeans.com/en-gb/size-guide",checked:"2026-02"}],
+    id:"pepejeans-m", name:"Pepe Jeans", origin:"ES", tier:"mid", lastVerified:"2026-12",
+    sources:[{label:"Official Pepe Jeans UK product-page 'View Size Chart' — TOPS, Size Guide Table (CM), on the Regular Fit T-Shirt With Embroidered Logo",url:"https://www.pepejeans.com/uk/en_gb/pd/regular-fit-t-shirt-with-embroidered-logo-PM5010493.html?color=502",checked:"2026-12"},{label:"Same chart on the Boxy Fit Back Print T-Shirt",url:"https://www.pepejeans.com/uk/en_gb/pd/boxy-fit-back-print-t-shirt-PM5010642.html?color=978",checked:"2026-12"}],
     notes:"Spanish/London denim brand. EU sizing for tops; waist-inch sizing for jeans. Slim cuts — especially Cash and Stanley styles. Hip measurement is key for pre-loved denim purchases. Jackets and overshirts are more relaxed.",
     fit:"Slim EU — jeans use waist inch sizing, check hip", inconsistencyWarning:false, confidence:80,
+    verifiedBy:"official-page",
     sizes:[
-      {label:"XS",uk:"34",us:"XS",eu:"44",chest:84,waist:70},
-      {label:"S",uk:"36",us:"S",eu:"46",chest:89,waist:75},
-      {label:"M",uk:"38",us:"M",eu:"48",chest:94,waist:80},
-      {label:"L",uk:"40",us:"L",eu:"50",chest:100,waist:86},
-      {label:"XL",uk:"42",us:"XL",eu:"52",chest:106,waist:92},
-      {label:"XXL",uk:"44",us:"XXL",eu:"54",chest:112,waist:98},
+      {label:"XS",chest:86,waist:72,hips:84.75},
+      {label:"S",chest:93,waist:79,hips:91.75},
+      {label:"M",chest:99,waist:85,hips:97.75},
+      {label:"L",chest:105,waist:91,hips:103.75},
+      {label:"XL",chest:112,waist:98,hips:110.75},
+      {label:"XXL",chest:119,waist:105,hips:117.75},
     ],
   },
   {
@@ -4724,6 +4730,7 @@ const MEN_BRANDS = [
     sources:[{label:"Official size guide",url:"https://www.percivalclo.com/pages/size-guide",checked:"2026-03"}],
     notes:"London premium menswear brand with a smart-casual identity. UK sizing — slim contemporary British fit. Shirts are particularly good: slim through the body with a longer length. A popular Depop and Vinted brand among fashion-conscious men in their 20s–30s.",
     fit:"Slim contemporary British fit", inconsistencyWarning:false, confidence:74,
+    auditFlag:"No official body chart: Percival's size-guide page no longer exists (Dec 2026). Its FAQ says to use each product page's measurements, which are garment measurements (pit to pit, length, sleeve) that vary by style, e.g. a regular tee's M is 53 cm pit to pit. These body figures are unverified.", verifiedBy:"unverified",
     sizes:[
       {label:"XS",uk:"34",us:"XS",eu:"44",chest:85,waist:71},
       {label:"S",uk:"36",us:"S",eu:"46",chest:90,waist:76},
@@ -5240,18 +5247,19 @@ const MEN_BRANDS = [
     ],
   },
   {
-    id:"protest-m", name:"Protest (Men)", origin:"NL", tier:"sports", lastVerified:"2026-03", chartYear:"2026",
-    sources:[{label:"Official size guide",url:"https://www.protest.eu/en/size-guide",checked:"2026-03"}],
+    id:"protest-m", name:"Protest (Men)", origin:"NL", tier:"sports", lastVerified:"2026-12", chartYear:"2026",
+    sources:[{label:"Official Protest UK store product-page 'Size chart' — Size guide for Men jackets (chest, waist, hips cm), on the PRTMOUNT ski jacket",url:"https://www.protest.eu/en/gb/prtmount-ski-jacket-true-black-2022-02",checked:"2026-12"},{label:"Size guide for Men T-shirts (same chest and waist), on the PRTOXFORD and PRTNIAGRA tees",url:"https://www.protest.eu/en/gb/prtoxford-t-shirt-true-black-2025-01",checked:"2026-12"}],
     notes:"Dutch outdoor and ski brand with an accessible price point. EU sizing — ski and snowboard jackets run true with a generous layering allowance. Wetsuits run slim. Boardshorts and shorts true to EU waist. A good value outdoor and ski secondhand buy.",
     fit:"Outerwear generous — wetsuits slim — shorts true to EU", inconsistencyWarning:true, confidence:73,
+    verifiedBy:"official-page",
     sizes:[
-      {label:"XS",uk:"34",us:"XS",eu:"44",chest:84,waist:69},
-      {label:"S",uk:"36",us:"S",eu:"46",chest:88,waist:73},
-      {label:"M",uk:"38",us:"M",eu:"48",chest:93,waist:78},
-      {label:"L",uk:"40",us:"L",eu:"50",chest:99,waist:84},
-      {label:"XL",uk:"42",us:"XL",eu:"52",chest:106,waist:91},
-      {label:"XXL",uk:"44",us:"XXL",eu:"54",chest:112,waist:97},
-],
+      {label:"XS",eu:"46",chest:92,waist:80,hips:94,rng:{chest:[90,94],waist:[78,82],hips:[92,96]}},
+      {label:"S",eu:"48",chest:96,waist:84,hips:98,rng:{chest:[94,98],waist:[82,86],hips:[96,100]}},
+      {label:"M",eu:"50",chest:100,waist:88,hips:102,rng:{chest:[98,102],waist:[86,90],hips:[100,104]}},
+      {label:"L",eu:"52",chest:104.5,waist:92.5,hips:106,rng:{chest:[102,107],waist:[90,95],hips:[104,108]}},
+      {label:"XL",eu:"54",chest:110,waist:98,hips:111.5,rng:{chest:[107,113],waist:[95,101],hips:[108,115]}},
+      {label:"XXL",eu:"56",chest:116,waist:104,hips:118,rng:{chest:[113,119],waist:[101,107],hips:[115,121]}},
+    ],
   },
   {
     id:"rapha-m", name:"Rapha", origin:"UK", tier:"premium", lastVerified:"2026-03", chartYear:"2026",
@@ -5343,17 +5351,18 @@ const MEN_BRANDS = [
     ],
   },
   {
-    id:"peterborough-m", name:"Peter Millar", origin:"US", tier:"premium", lastVerified:"2026-03", chartYear:"2026",
-    sources:[{label:"Official size guide",url:"https://www.petermillar.com/pages/size-guide",checked:"2026-03"}],
+    id:"peterborough-m", name:"Peter Millar", origin:"US", tier:"premium", lastVerified:"2026-12", chartYear:"2026",
+    sources:[{label:"Official Peter Millar product-page Size Chart (Alpha/Numeric size, chest, neck, sleeve in inches) on the Empire Performance Jersey Polo (Tailored Fit)",url:"https://www.petermillar.com/p/empire-performance-jersey-polo/ms27xk13e.html?dwvar_ms27xk13e_color=WHT",checked:"2026-12"},{label:"Same chart on the Herringbone Performance Jersey Polo (Classic Fit) and the Autumn Crest Suede Trim Quarter-Zip",url:"https://www.petermillar.com/p/herringbone-performance-jersey-polo/ms27ek15s_CBLU.html?dwvar_ms27ek15s_color=CBLU",checked:"2026-12"}],
     notes:"American luxury golf and resort wear brand. US sizing — regular generous American fit. Performance polo shirts and summer Sherpa pullovers are their signature pieces. An aspirational secondhand buy for golfers — quality is exceptional.",
     fit:"True to US — regular generous American fit", inconsistencyWarning:false, confidence:79,
+    verifiedBy:"official-page",
     sizes:[
-      {label:"XS",uk:"34",us:"XS",eu:"44",chest:86,waist:72},
-      {label:"S",uk:"36",us:"S",eu:"46",chest:92,waist:78},
-      {label:"M",uk:"38",us:"M",eu:"48",chest:98,waist:84},
-      {label:"L",uk:"40",us:"L",eu:"50",chest:104,waist:90},
-      {label:"XL",uk:"42",us:"XL",eu:"52",chest:110,waist:96},
-      {label:"XXL",uk:"44",us:"XXL",eu:"54",chest:117,waist:103},
+      {label:"S",chest:96.55,rng:{chest:[94,99.1]}},
+      {label:"M",chest:104.15,rng:{chest:[101.6,106.7]}},
+      {label:"L",chest:111.75,rng:{chest:[109.2,114.3]}},
+      {label:"XL",chest:119.35,rng:{chest:[116.8,121.9]}},
+      {label:"XXL",chest:127,rng:{chest:[124.5,129.5]}},
+      {label:"3XL",chest:134.65,rng:{chest:[132.1,137.2]}},
     ],
   },
   // ── 50 additional men's brands added 2026-03 ─────────────────────────────
@@ -5719,6 +5728,7 @@ const MEN_BRANDS = [
     sources:[{label:"Official size guide",url:"https://www.percivalclo.com/pages/size-guide",checked:"2026-03"}],
     notes:"London brand known for quality knitwear, shirts and polos. UK sizing — contemporary regular fit. Cuban collar shirts and bold knitwear are their signature. Great secondhand find for statement knits.",
     fit:"Contemporary regular fit — true to UK size", inconsistencyWarning:false, confidence:82,
+    auditFlag:"No official body chart: Percival's size-guide page no longer exists (Dec 2026). Knitwear product pages give garment measurements only (pit to pit, length, sleeve), varying by style, e.g. a merino jumper's M is 57.5 cm pit to pit and a knitted rugby polo's M is 58 cm. These body figures are unverified.", verifiedBy:"unverified",
     sizes:[
       {label:"XS",uk:"34",us:"XS",eu:"44",chest:87,waist:73},
       {label:"S",uk:"36",us:"S",eu:"46",chest:92,waist:78},
@@ -12860,6 +12870,7 @@ function MeasureGuideModal({ gender, onClose }) {
 
 // ─── ABOUT MODAL ─────────────────────────────────────────────────────────────
 const CHANGELOG = [
+  ["v1.6.2","2026-12-10","Data audit, batch 38: Pepe Jeans, Peter Millar, Protest and Pull & Bear men's charts re-checked against the brands' own size guides and corrected (e.g. Pull & Bear M is a 101 cm chest, not 95, and now runs XXS–XXL; Peter Millar M is a 40–42 in (101.6–106.7 cm) chest, not 98 cm, and now runs S–3XL; Protest M is EU 50 with a 98–102 cm chest, not EU 48 and 93, with hips added; Pepe Jeans M is a 99 cm chest, not 94, with hips added). People Tree (site would not load), Percival (both entries) and Pretty Green (garment measurements only) are marked unverified."],
   ["v1.6.1","2026-12-09","Publishing fix: since 9 November a build setting had been cancelling every update before it reached the live site, so v1.5.23 to v1.6.0 (audit batches 23–36 and the new size guides) are published with this release."],
   ["v1.6.0","2026-12-09","Brand size guides: every brand now has its own page at willthisfit.me/size-guide/ (480 pages, plus Marks & Spencer vintage sizes by decade), readable without the app, with a cm/inch switch, sortable columns you can show or hide, the audit status and the brand's own source. Pages are built from the same data as the app, and only charts re-checked against the brand's own guide are offered to search engines. Anonymous visit counts: no cookies, no IP addresses stored, Do Not Track respected (details in Privacy). The Wardrobe leaderboard now opens once 10 people have joined it; until then it invites founding contributors. Footer audit figure now counts itself instead of saying 34."],
   ["v1.5.36","2026-12-09","Data audit, batch 36: New Balance, Norrøna, On and Organic Basics men's charts re-checked against the brands' own size guides and corrected (e.g. New Balance M is a 97–104 cm chest, not 102, and now runs XS–3XL with hips, from New Balance itself rather than a stockist; On M is a 97–102 cm chest, not 94; Norrøna XL is a 109–114 cm chest, not 108; Organic Basics publishes chest only, so waist was removed and XS dropped). Norse Projects, Nudie Jeans (both entries) and Oliver Spencer flagged: none publishes a body chart (Nudie Jeans and Oliver Spencer give garment measurements only). Conversions not printed by a brand were removed."],

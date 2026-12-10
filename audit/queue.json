@@ -3174,7 +3174,9 @@
   "priority": 2,
   "stored_source": "peopletree.co.uk",
   "lastVerified": "2026-01",
-  "status": "todo"
+  "status": "flagged",
+  "note": "peopletree.co.uk failed to load in the built-in browser (3 tries); no other official site found.",
+  "checked": "2026-12-10"
  },
  {
   "id": "pepejeans-m",
@@ -3183,7 +3185,9 @@
   "priority": 2,
   "stored_source": "pepejeans.com",
   "lastVerified": "2026-02",
-  "status": "todo"
+  "status": "verified",
+  "note": "Product 'View Size Chart' TOPS table (cm), same on regular and boxy tees.",
+  "checked": "2026-12-10"
  },
  {
   "id": "percival-m",
@@ -3192,7 +3196,9 @@
   "priority": 2,
   "stored_source": "percivalclo.com",
   "lastVerified": "2026-03",
-  "status": "todo"
+  "status": "flagged",
+  "note": "Size guide 404s; FAQ points to product pages, which give garment (pit-to-pit) measurements only.",
+  "checked": "2026-12-10"
  },
  {
   "id": "percival-knit-m",
@@ -3201,7 +3207,9 @@
   "priority": 2,
   "stored_source": "percivalclo.com",
   "lastVerified": "2026-03",
-  "status": "todo"
+  "status": "flagged",
+  "note": "Size guide 404s; knitwear product pages give garment (pit-to-pit) measurements only.",
+  "checked": "2026-12-10"
  },
  {
   "id": "peterborough-m",
@@ -3210,7 +3218,9 @@
   "priority": 2,
   "stored_source": "petermillar.com",
   "lastVerified": "2026-03",
-  "status": "todo"
+  "status": "verified",
+  "note": "Product-page Size Chart (inches, chest ranges), same on Tailored and Classic fits; size guide pages 410.",
+  "checked": "2026-12-10"
  },
  {
   "id": "prettygreen-m",
@@ -3219,7 +3229,9 @@
   "priority": 2,
   "stored_source": "prettygreen.com",
   "lastVerified": "2026-02",
-  "status": "todo"
+  "status": "flagged",
+  "note": "Size guide 404s; product pages show a 'Garment Size Guide' only.",
+  "checked": "2026-12-10"
  },
  {
   "id": "protest-m",
@@ -3228,7 +3240,9 @@
   "priority": 2,
   "stored_source": "protest.eu",
   "lastVerified": "2026-03",
-  "status": "todo"
+  "status": "verified",
+  "note": "protest.eu/en/gb product 'Size chart' (Men jackets / Men T-shirts, cm body ranges).",
+  "checked": "2026-12-10"
  },
  {
   "id": "pullbear-m",
@@ -3237,7 +3251,9 @@
   "priority": 2,
   "stored_source": "pullandbear.com",
   "lastVerified": "2026-02",
-  "status": "todo"
+  "status": "verified",
+  "note": "Product 'See measurements' → Body tab (chest cm), same on a boxy tee and a knit jumper.",
+  "checked": "2026-12-10"
  },
  {
   "id": "puma-m",
