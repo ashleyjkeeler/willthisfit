@@ -1,0 +1,119 @@
+{
+ "id": "quiksilver-surf-m",
+ "checked": "2026-12",
+ "chartYear": "2026",
+ "sources": [
+  {
+   "label": "Official Quiksilver UK Size Guide \u2014 Men \u203a Clothing \u203a Tops ('MENS TOPS' size chart, CM tab; IN tab kept in _in)",
+   "url": "https://www.quiksilver.co.uk/customer-service-size-charts.html"
+  }
+ ],
+ "rows": [
+  {
+   "label": "XS",
+   "chest": [
+    89,
+    93
+   ],
+   "waist": [
+    69,
+    73
+   ],
+   "_in": {
+    "chest": "35-36.5",
+    "waist": "27-28.5"
+   }
+  },
+  {
+   "label": "S",
+   "chest": [
+    94,
+    98
+   ],
+   "waist": [
+    74,
+    78
+   ],
+   "_in": {
+    "chest": "37-38.5",
+    "waist": "29-30.5"
+   }
+  },
+  {
+   "label": "M",
+   "chest": [
+    99,
+    103
+   ],
+   "waist": [
+    79,
+    83
+   ],
+   "_in": {
+    "chest": "39-40.5",
+    "waist": "31-32.5"
+   }
+  },
+  {
+   "label": "L",
+   "chest": [
+    104,
+    108
+   ],
+   "waist": [
+    84,
+    88
+   ],
+   "_in": {
+    "chest": "41-42.5",
+    "waist": "33-34.5"
+   }
+  },
+  {
+   "label": "XL",
+   "chest": [
+    109,
+    113
+   ],
+   "waist": [
+    89,
+    93
+   ],
+   "_in": {
+    "chest": "43-44.5",
+    "waist": "35-36.5"
+   }
+  },
+  {
+   "label": "XXL",
+   "chest": [
+    114,
+    118
+   ],
+   "waist": [
+    94,
+    98
+   ],
+   "_in": {
+    "chest": "45-46.5",
+    "waist": "37-38.5"
+   }
+  },
+  {
+   "label": "XXXL",
+   "chest": [
+    119,
+    123
+   ],
+   "waist": [
+    99,
+    103
+   ],
+   "_in": {
+    "chest": "47-48.5",
+    "waist": "39-40.5"
+   }
+  }
+ ],
+ "audit": "Stored /size-guide now redirects to the home page; the size guide is /customer-service-size-charts.html (Men \u203a Clothing \u203a Tops opens a 'MENS TOPS' chart with IN/CM tabs; CM used, inches in _in). Chart is laid out with sizes as columns; read by position (height, chest, waist, neck rows). Old single values -> ranges: XS 88/74 -> chest 89-93/waist 69-73; S 94/80 -> 94-98/74-78; M 100/86 -> 99-103/79-83; L 106/92 -> 104-108/84-88; XL 112/98 -> 109-113/89-93; XXL 118/104 -> 114-118/94-98. XXXL added (119-123/99-103; waist printed '99 -1 03', inches 39-40.5 confirm 99-103). Height and neck not stored. No UK/US/EU conversion printed, so uk/us/eu removed."
+}

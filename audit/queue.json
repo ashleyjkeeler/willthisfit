@@ -3262,7 +3262,9 @@
   "priority": 2,
   "stored_source": "eu.puma.com",
   "lastVerified": "2026-01",
-  "status": "todo"
+  "status": "verified",
+  "note": "verified: uk.puma.com product 'Size guide' Mens' Clothing Body Measurements (CM), same on two tees",
+  "checked": "2026-12-11"
  },
  {
   "id": "quiksilver-surf-m",
@@ -3271,7 +3273,9 @@
   "priority": 2,
   "stored_source": "quiksilver.co.uk",
   "lastVerified": "2026-03",
-  "status": "todo"
+  "status": "verified",
+  "note": "verified: quiksilver.co.uk/customer-service-size-charts.html Men > Tops (CM)",
+  "checked": "2026-12-11"
  },
  {
   "id": "rab-m",
@@ -3280,7 +3284,9 @@
   "priority": 2,
   "stored_source": "rab.equipment",
   "lastVerified": "2026-03",
-  "status": "todo"
+  "status": "verified",
+  "note": "verified: rab.equipment/uk/help/sizing-guide-mens, Jackets and tops (body)",
+  "checked": "2026-12-11"
  },
  {
   "id": "rains-rain-m",
@@ -3289,7 +3295,9 @@
   "priority": 2,
   "stored_source": "rains.com",
   "lastVerified": "2026-03",
-  "status": "todo"
+  "status": "verified",
+  "note": "verified: uk.rains.com/pages/size-guide Unisex body chart (inches), chest+hip only",
+  "checked": "2026-12-11"
  },
  {
   "id": "rapanui-m",
@@ -3298,7 +3306,9 @@
   "priority": 2,
   "stored_source": "rapanuiclothing.com",
   "lastVerified": "2026-01",
-  "status": "todo"
+  "status": "verified",
+  "note": "verified: product-page Size guide (inches used; cm tab has rounding/5XL errors)",
+  "checked": "2026-12-11"
  },
  {
   "id": "rapha-m",
@@ -3307,7 +3317,9 @@
   "priority": 2,
   "stored_source": "rapha.cc",
   "lastVerified": "2026-03",
-  "status": "todo"
+  "status": "verified",
+  "note": "verified: rapha.cc/gb/en/help/sizing-fit Men's size guide (CM) + XXXL from Core Jersey II",
+  "checked": "2026-12-11"
  },
  {
   "id": "regatta-m",
@@ -3316,7 +3328,9 @@
   "priority": 2,
   "stored_source": "gsequestrian.co.uk",
   "lastVerified": "2026-01",
-  "status": "todo"
+  "status": "verified",
+  "note": "verified: regatta.com/size-guide Mens Jackets chest + Salopettes & Trousers waist",
+  "checked": "2026-12-11"
  },
  {
   "id": "reigningchamp-fleece-m",
@@ -3325,7 +3339,9 @@
   "priority": 2,
   "stored_source": "reigningchamp.com",
   "lastVerified": "2026-03",
-  "status": "todo"
+  "status": "verified",
+  "note": "verified: product-page Size Guide body chest (inches), US store only",
+  "checked": "2026-12-11"
  },
  {
   "id": "represent-mcr-m",

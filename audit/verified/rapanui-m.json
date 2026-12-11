@@ -1,0 +1,99 @@
+{
+ "id": "rapanui-m",
+ "checked": "2026-12",
+ "chartYear": "2026",
+ "sources": [
+  {
+   "label": "Official Rapanui product-page 'Size guide' (Inches tab; cm at 2.54, inches kept in _in), Men's Organic Cotton T-shirt",
+   "url": "https://rapanuiclothing.com/product/organic-cotton-t-shirt/"
+  },
+  {
+   "label": "Same values (XS-XXL) on the Men's Organic Cotton Long Sleeve T-Shirt",
+   "url": "https://rapanuiclothing.com/product/mens-organic-cotton-long-sleeve-t-shirt/"
+  }
+ ],
+ "rows": [
+  {
+   "label": "XS",
+   "chest": 86.4,
+   "waist": 71.1,
+   "_in": {
+    "chest": "34",
+    "waist": "28"
+   }
+  },
+  {
+   "label": "S",
+   "chest": 94.0,
+   "waist": 76.2,
+   "_in": {
+    "chest": "37",
+    "waist": "30"
+   }
+  },
+  {
+   "label": "M",
+   "chest": 99.1,
+   "waist": 81.3,
+   "_in": {
+    "chest": "39",
+    "waist": "32"
+   }
+  },
+  {
+   "label": "L",
+   "chest": 104.1,
+   "waist": 88.9,
+   "_in": {
+    "chest": "41",
+    "waist": "35"
+   }
+  },
+  {
+   "label": "XL",
+   "chest": 116.8,
+   "waist": 99.1,
+   "_in": {
+    "chest": "46",
+    "waist": "39"
+   }
+  },
+  {
+   "label": "XXL",
+   "chest": 129.5,
+   "waist": 111.8,
+   "_in": {
+    "chest": "51",
+    "waist": "44"
+   }
+  },
+  {
+   "label": "3XL",
+   "chest": 134.6,
+   "waist": 119.4,
+   "_in": {
+    "chest": "53",
+    "waist": "47"
+   }
+  },
+  {
+   "label": "4XL",
+   "chest": 142.2,
+   "waist": 129.5,
+   "_in": {
+    "chest": "56",
+    "waist": "51"
+   }
+  },
+  {
+   "label": "5XL",
+   "chest": 152.4,
+   "waist": 137.2,
+   "_in": {
+    "chest": "60",
+    "waist": "54"
+   }
+  }
+ ],
+ "audit": "Stored /size-guide/ 404s; the Help FAQ 'What size should I order?' says to use the sizing chart on each product page. Product 'Size guide' (Inches / Centimeters tabs) gives body height, chest ('all round your chest just below your armpits') and waist ('where your trousers would button up'), single values. Inches used and converted at 2.54: the Centimeters tab is a rounded copy of the inches with inconsistent rounding (S 37 in printed 93 cm, XL 46 in printed 116) and one clear error (5XL chest 60 in printed 162 cm; 60 in = 152.4). Old -> new: XS 86/71 -> chest 86.4/waist 71.1; S 91/76 -> 94/76.2; M 96/81 -> 99.1/81.3; L 102/87 -> 104.1/88.9; XL 108/93 -> 116.8/99.1; XXL 114/99 -> 129.5/111.8. 3XL, 4XL, 5XL added (tee only; printed '2XL' on the tee, 'XXL' on the long-sleeve, stored as XXL). Height not stored; uk/us/eu removed (not printed)."
+}

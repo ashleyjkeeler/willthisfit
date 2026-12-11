@@ -1,0 +1,78 @@
+{
+ "id": "reigningchamp-fleece-m",
+ "checked": "2026-12",
+ "chartYear": "2026",
+ "sources": [
+  {
+   "label": "Official Reigning Champ product-page 'Size Guide' \u2014 Body Measurements (chest, inches; cm at 2.54, inches kept in _in), Brushed Fleece Standard Hoodie (US store; no UK store exists)",
+   "url": "https://reigningchamp.com/products/brushed-fleece-standard-hoodie-3236-black"
+  },
+  {
+   "label": "Same body chest values on the Midweight Terry Standard Hoodie",
+   "url": "https://reigningchamp.com/products/midweight-terry-standard-hoodie-heather-grey"
+  }
+ ],
+ "rows": [
+  {
+   "label": "XS",
+   "chest": [
+    88.9,
+    91.4
+   ],
+   "_in": {
+    "chest": "35-36"
+   }
+  },
+  {
+   "label": "S",
+   "chest": [
+    94.0,
+    96.5
+   ],
+   "_in": {
+    "chest": "37-38"
+   }
+  },
+  {
+   "label": "M",
+   "chest": [
+    99.1,
+    104.1
+   ],
+   "_in": {
+    "chest": "39-41"
+   }
+  },
+  {
+   "label": "L",
+   "chest": [
+    106.7,
+    111.8
+   ],
+   "_in": {
+    "chest": "42-44"
+   }
+  },
+  {
+   "label": "XL",
+   "chest": [
+    114.3,
+    119.4
+   ],
+   "_in": {
+    "chest": "45-47"
+   }
+  },
+  {
+   "label": "XXL",
+   "chest": [
+    121.9,
+    127.0
+   ],
+   "_in": {
+    "chest": "48-50"
+   }
+  }
+ ],
+ "audit": "Stored /pages/size-guide 404s; the site has only US and Canada stores, and /pages/fit-guide describes fits in words only. Product 'Size Guide' drawer gives 'Body Measurements' (chest, shoulder; opens in inches, 'designed to fit the body measurements below') plus separate garment 'Item Measurements'. Inches used and converted at 2.54: the cm tab is computed in the page script and truncated (e.g. 37 in shown as 93 cm, 42 in as 106). Old -> new: XS 87/73 -> chest 88.9-91.4; S 92/78 -> 94-96.5; M 97/83 -> 99.1-104.1; L 102/88 -> 106.7-111.8; XL 108/94 -> 114.3-119.4; XXL 114/100 -> 121.9-127. Waist removed (not printed); shoulder not stored; uk/us/eu removed (not printed). Identical on a brushed-fleece and a midweight-terry Standard hoodie."
+}

@@ -1,0 +1,184 @@
+{
+ "id": "regatta-m",
+ "checked": "2026-12",
+ "chartYear": "2026",
+ "sources": [
+  {
+   "label": "Official Regatta Size Guide \u2014 Mens \u203a Jackets (same chart under T-Shirts): chest, cm's row (inches kept in _in), USA row",
+   "url": "https://www.regatta.com/size-guide/"
+  },
+  {
+   "label": "Same page \u2014 Mens \u203a Salopettes & Trousers (same under Active Tights): letter-size waist chart, cm's row",
+   "url": "https://www.regatta.com/size-guide/"
+  }
+ ],
+ "rows": [
+  {
+   "label": "XXS",
+   "us": "34",
+   "chest": [
+    81,
+    86
+   ],
+   "_in": {
+    "chest": "32-34",
+    "waist": "26-28"
+   },
+   "waist": [
+    66,
+    71
+   ]
+  },
+  {
+   "label": "XS",
+   "us": "36",
+   "chest": [
+    89,
+    91.5
+   ],
+   "_in": {
+    "chest": "35-36",
+    "waist": "28-30"
+   },
+   "waist": [
+    71,
+    76
+   ]
+  },
+  {
+   "label": "S",
+   "us": "38",
+   "chest": [
+    94,
+    96.5
+   ],
+   "_in": {
+    "chest": "37-38",
+    "waist": "30-32"
+   },
+   "waist": [
+    76,
+    81
+   ]
+  },
+  {
+   "label": "M",
+   "us": "40",
+   "chest": [
+    99,
+    101.5
+   ],
+   "_in": {
+    "chest": "39-40",
+    "waist": "33-34"
+   },
+   "waist": [
+    84,
+    86
+   ]
+  },
+  {
+   "label": "L",
+   "us": "42",
+   "chest": [
+    104,
+    106.5
+   ],
+   "_in": {
+    "chest": "41-42",
+    "waist": "36-37"
+   },
+   "waist": [
+    92,
+    94
+   ]
+  },
+  {
+   "label": "XL",
+   "us": "44",
+   "chest": [
+    109,
+    112
+   ],
+   "_in": {
+    "chest": "43-44",
+    "waist": "38-40"
+   },
+   "waist": [
+    97,
+    102
+   ]
+  },
+  {
+   "label": "XXL",
+   "us": "46",
+   "chest": [
+    117,
+    122
+   ],
+   "_in": {
+    "chest": "46-48",
+    "waist": "42-44"
+   },
+   "waist": [
+    107,
+    112
+   ]
+  },
+  {
+   "label": "3XL",
+   "us": "48",
+   "chest": [
+    124.5,
+    129.5
+   ],
+   "_in": {
+    "chest": "49-51",
+    "waist": "46-48"
+   },
+   "waist": [
+    117,
+    122
+   ]
+  },
+  {
+   "label": "4XL",
+   "us": "50",
+   "chest": [
+    132,
+    137
+   ],
+   "_in": {
+    "chest": "52-54",
+    "waist": "50-52"
+   },
+   "waist": [
+    127,
+    132
+   ]
+  },
+  {
+   "label": "5XL",
+   "us": "52",
+   "chest": [
+    140,
+    145
+   ],
+   "_in": {
+    "chest": "55-57"
+   }
+  },
+  {
+   "label": "6XL",
+   "us": "54",
+   "chest": [
+    147,
+    152.5
+   ],
+   "_in": {
+    "chest": "58-60"
+   }
+  }
+ ],
+ "audit": "Old source was a stockist (gsequestrian.co.uk), not Regatta. Official guide is regatta.com/size-guide/ (Mens tab). Jackets and T-Shirts show the same chest chart XXS-6XL (inches and cm's rows printed; cm used). Waist from the Mens Salopettes & Trousers letter chart (XXS-4XL, printed '2XL' = jackets 'XXL'), as for other brands where tops and bottoms share letter sizes; there is no waist on the tops chart. Old -> new: XS 90/76 -> chest 89-91.5/waist 71-76; S 95/80 -> 94-96.5/76-81; M 100/85 -> 99-101.5/84-86; L 105/90 -> 104-106.5/92-94; XL 111/96 -> 109-112/97-102; XXL 120/104 -> 117-122/107-112; 3XL 127/112 -> 124.5-129.5/117-122. XXS, 4XL added; 5XL, 6XL added with chest only (trouser chart stops at 4XL). USA row (chest size 34-54) stored as us; uk and eu removed (the trousers' 'Germany' row isn't a tops size). Mid Layers and Legwear tabs showed no table."
+}

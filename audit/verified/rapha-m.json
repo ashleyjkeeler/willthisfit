@@ -1,0 +1,90 @@
+{
+ "id": "rapha-m",
+ "checked": "2026-12",
+ "chartYear": "2026",
+ "sources": [
+  {
+   "label": "Official Rapha UK Help Centre 'Sizing & fit' \u2014 Men's size guide (CM chart; IN chart kept in _in)",
+   "url": "https://www.rapha.cc/gb/en/help/sizing-fit"
+  },
+  {
+   "label": "Product-page 'Size guide' on Men's Core Jersey II (same values XS-XXL, plus XXXL)",
+   "url": "https://www.rapha.cc/gb/en/product/mens-core-jersey-ii/COR05XXDTW"
+  }
+ ],
+ "rows": [
+  {
+   "label": "XS",
+   "chest": 88,
+   "waist": 72,
+   "hips": 88,
+   "_in": {
+    "chest": "34.5",
+    "waist": "28",
+    "hips": "34.5"
+   }
+  },
+  {
+   "label": "S",
+   "chest": 94,
+   "waist": 78,
+   "hips": 94,
+   "_in": {
+    "chest": "37",
+    "waist": "30.5",
+    "hips": "37"
+   }
+  },
+  {
+   "label": "M",
+   "chest": 100,
+   "waist": 84,
+   "hips": 100,
+   "_in": {
+    "chest": "39",
+    "waist": "33",
+    "hips": "39"
+   }
+  },
+  {
+   "label": "L",
+   "chest": 106,
+   "waist": 90,
+   "hips": 106,
+   "_in": {
+    "chest": "41.5",
+    "waist": "35.5",
+    "hips": "41.5"
+   }
+  },
+  {
+   "label": "XL",
+   "chest": 112,
+   "waist": 96,
+   "hips": 112,
+   "_in": {
+    "chest": "44",
+    "waist": "38",
+    "hips": "44"
+   }
+  },
+  {
+   "label": "XXL",
+   "chest": 118,
+   "waist": 102,
+   "hips": 118,
+   "_in": {
+    "chest": "46.5",
+    "waist": "40",
+    "hips": "46.5"
+   }
+  },
+  {
+   "label": "XXXL",
+   "chest": 124,
+   "waist": 108,
+   "hips": 124
+  }
+ ],
+ "audit": "Stored /gb/en/pages/size-guide 404s; its 'Size Guide' link goes to /gb/en/help/sizing-fit ('MEN'S SIZE GUIDE', body measurements: chest, waist, hips; CM and IN charts). Old -> new: XS 80/66 -> chest 88/waist 72; S 86/72 -> 94/78; M 92/78 -> 100/84; L 98/84 -> 106/90; XL 104/90 -> 112/96; XXL 110/96 -> 118/102. Hips added (printed equal to chest). XXXL (124/108/124) taken from the Core Jersey II product-page Size guide, whose table has no unit label but repeats the CM chart exactly for XS-XXL; no inch values for XXXL. The help page says to check each product's chart, so other ranges could differ. uk/us/eu removed (not printed)."
+}
