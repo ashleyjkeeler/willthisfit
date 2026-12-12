@@ -47,7 +47,7 @@ const CONFIG = {
   DEMO_MODE: false,
 };
 const GOOGLE_READY = /\.apps\.googleusercontent\.com$/.test(CONFIG.GOOGLE_CLIENT_ID);
-export const APP_VERSION = "v1.6.3";
+export const APP_VERSION = "v1.6.4";
 
 // ─── URL AUDIT REPORT (2026-03) ─────────────────────────────────────────────
 // Systematic review of all size chart source URLs. Network fetch not possible
@@ -3846,18 +3846,20 @@ const MEN_BRANDS = [
     ],
   },
   {
-    id:"selectedhomme-m", name:"Selected Homme", origin:"DK", tier:"mid", lastVerified:"2026-01",
-    sources:[{label:"Official size guide",url:"https://www.selected.com/en-gb/size-guide",checked:"2026-01"}],
+    id:"selectedhomme-m", name:"Selected Homme", origin:"DK", tier:"mid", lastVerified:"2026-12",
+    sources:[{label:"Official SELECTED (UK store, GBP) product-page 'Size guide' — Size, Chest cm, Waist cm, with 'How to measure' (body); Regular Fit T-shirt",url:"https://www.selected.com/p/regular-fit-t-shirt/16102310_VintageIndigo",checked:"2026-12"},{label:"Same chart on the Half-Zip Jumper product page",url:"https://www.selected.com/p/half-zip-jumper/16092601_Demitasse",checked:"2026-12"}],
     notes:"Danish brand (part of Bestseller Group alongside Jack & Jones). EU/Scandinavian sizing. Clean, minimal Scandinavian aesthetic — slim through body and arms. Suits and shirts especially tailored.", fit:"Scandinavian slim — slim through body and arms",
     inconsistencyWarning:false, confidence:76,
+    verifiedBy:"official-page",
     sizes:[
-      {label:"XS",uk:"34",us:"XS",eu:"44",chest:86,waist:71},
-      {label:"S",uk:"36",us:"S",eu:"46",chest:91,waist:76},
-      {label:"M",uk:"38",us:"M",eu:"48",chest:96,waist:81},
-      {label:"L",uk:"40",us:"L",eu:"50",chest:102,waist:87},
-      {label:"XL",uk:"42",us:"XL",eu:"52",chest:108,waist:93},
-      {label:"XXL",uk:"44",us:"XXL",eu:"54",chest:114,waist:99},
-],
+      {label:"XS",eu:"44",chest:90,waist:76},
+      {label:"S",eu:"46",chest:94,waist:80},
+      {label:"M",eu:"48",chest:98,waist:84},
+      {label:"L",eu:"50",chest:102,waist:88},
+      {label:"XL",eu:"52",chest:106,waist:92},
+      {label:"XXL",eu:"54",chest:110,waist:96},
+      {label:"XXXL",eu:"56",chest:114,waist:100},
+    ],
   },
   {
     id:"musto-m", name:"Musto", origin:"UK", tier:"premium", lastVerified:"2026-12",
@@ -4420,17 +4422,17 @@ const MEN_BRANDS = [
     ],
   },
   {
-    id:"scotchsoda-m", name:"Scotch & Soda", origin:"NL", tier:"mid", lastVerified:"2026-03", chartYear:"2026",
-    sources:[{label:"Official size guide",url:"https://www.scotch-soda.com/gb/en/size-guide",checked:"2026-03"}],
+    id:"scotchsoda-m", name:"Scotch & Soda", origin:"NL", tier:"mid", lastVerified:"2026-12", chartYear:"2026",
+    sources:[{label:"Official Scotch & Soda Size Guide (en-GB store, GBP) — Mens tab, Tops: Size, EU, UK, US, 1. Chest, 2. Waist, 3. Hips; 'How to measure?' describes body measurements",url:"https://www.scotchandsoda.com/en-gb/pages/size-guide",checked:"2026-12"}],
     notes:"Dutch brand with an eclectic, detail-rich aesthetic. EU sizing — regular fit, slightly slim in the body. Jeans and chinos run true to waist inch. Shirts can be a touch short in the body for taller men; size up to L if you're over 6ft. Very popular secondhand for their signature prints and washed denim.",
     fit:"True to EU — slightly slim body, shirts short for 6ft+", inconsistencyWarning:true, confidence:83,
+    verifiedBy:"official-page",
     sizes:[
-      {label:"XS",uk:"34",us:"XS",eu:"44",chest:86,waist:72},
-      {label:"S",uk:"36",us:"S",eu:"46",chest:90,waist:76},
-      {label:"M",uk:"38",us:"M",eu:"48",chest:96,waist:82},
-      {label:"L",uk:"40",us:"L",eu:"50",chest:102,waist:88},
-      {label:"XL",uk:"42",us:"XL",eu:"52",chest:108,waist:94},
-      {label:"XXL",uk:"44",us:"XXL",eu:"54",chest:115,waist:101},
+      {label:"S",eu:"46",chest:92,waist:78,hips:92},
+      {label:"M",eu:"48",chest:98,waist:84,hips:98},
+      {label:"L",eu:"50",chest:104,waist:90,hips:104},
+      {label:"XL",eu:"52",chest:110,waist:96,hips:110},
+      {label:"XXL",eu:"54",chest:116,waist:102,hips:116},
     ],
   },
   {
@@ -4918,6 +4920,7 @@ const MEN_BRANDS = [
     sources:[{label:"Official size guide",url:"https://representclo.com/pages/size-guide",checked:"2026-03"}],
     notes:"Manchester luxury streetwear brand beloved for premium hoodies and sweatshirts. UK sizing — regular fit with a boxy relaxed silhouette. Sweats run true to UK chest. Jeans and trousers are slim. One of the most sought-after secondhand brands on Depop — pieces sell quickly at strong prices.",
     fit:"True to UK — boxy relaxed top silhouette, slim bottoms", inconsistencyWarning:true, confidence:84,
+    auditFlag:"No official body chart: Represent's size-guide page no longer exists (Dec 2026), its help centre says to use each product page's size guide, and those give garment measurements only (shoulder, sleeve, body length, chest width) that vary by style. These body figures are unverified.", verifiedBy:"unverified",
     sizes:[
       {label:"XS",uk:"34",us:"XS",eu:"44",chest:86,waist:72},
       {label:"S",uk:"36",us:"S",eu:"46",chest:92,waist:78},
@@ -4990,6 +4993,7 @@ const MEN_BRANDS = [
     sources:[{label:"Official size guide",url:"https://www.sportsdirect.com/size-guides",checked:"2026-03"}],
     notes:"Sports Direct's own mid-tier sports and casual brand. UK sizing — regular to generous fit. Tracksuits, active shorts and casual hoodies are the most popular pieces. Good value secondhand pick for activewear; barely-worn pieces appear frequently.",
     fit:"True to UK — regular to generous fit", inconsistencyWarning:false, confidence:71,
+    auditFlag:"No official SoulCal chart: SoulCal's help-centre size guide is empty (Dec 2026) and its product pages only show Frasers Group's generic multi-brand guide (General, Nike, adidas etc., no units), not a SoulCal chart. These figures are unverified.", verifiedBy:"unverified",
     sizes:[
       {label:"S",uk:"36",us:"S",eu:"46",chest:91,waist:77},
       {label:"M",uk:"38",us:"M",eu:"48",chest:97,waist:83},
@@ -5174,6 +5178,7 @@ const MEN_BRANDS = [
     sources:[{label:"Official size guide",url:"https://www.salomon.com/en-gb/size-guide",checked:"2026-03"}],
     notes:"French trail running and mountain sports brand. EU sizing — technical apparel runs true to EU size for a regular athletic fit. Hardshell and insulated jackets have a generous layering allowance. Trail running shorts and tights run slim. Footwear runs true to UK size.",
     fit:"True to EU — jackets generous, trail shorts slim", inconsistencyWarning:true, confidence:76,
+    auditFlag:"Not yet verified: Salomon's UK site showed a 'Press & Hold' bot check on both the size guide and the home page (Dec 2026), so the chart couldn't be read. Figures are from an older, unconfirmed source.", verifiedBy:"unverified",
     sizes:[
       {label:"XS",uk:"34",us:"XS",eu:"44",chest:84,waist:69},
       {label:"S",uk:"36",us:"S",eu:"46",chest:89,waist:74},
@@ -5518,6 +5523,7 @@ const MEN_BRANDS = [
     sources:[{label:"Official size guide",url:"https://uk.sandro-paris.com/pages/size-guide",checked:"2026-03"}],
     notes:"French luxury contemporary brand. EU sizing with a slim Parisian cut — runs smaller than UK equivalent. A UK M is typically EU 50. Excellent quality; highly sought secondhand.",
     fit:"Slim Parisian cut — UK M = EU 50, size up from UK", inconsistencyWarning:true, confidence:82,
+    auditFlag:"Couldn't verify: Sandro's UK size guide (Dec 2026) prints men's chest, waist and hip ranges without any size header, so it isn't clear which sizes they belong to (letter sizes XS–XXL or suit sizes 44–54). These figures are unverified until the column sizes can be confirmed.", verifiedBy:"unverified",
     sizes:[
       {label:"36",uk:"34",us:"XS",eu:"36",chest:84,waist:70},
       {label:"38",uk:"35",us:"S",eu:"38",chest:88,waist:74},
@@ -5872,17 +5878,17 @@ const MEN_BRANDS = [
     ],
   },
   {
-    id:"rohan-travel-m", name:"Rohan", origin:"UK", tier:"mid", lastVerified:"2026-03", chartYear:"2026",
-    sources:[{label:"Official size guide",url:"https://www.rohan.co.uk/pages/mens-size-guide",checked:"2026-03"}],
+    id:"rohan-travel-m", name:"Rohan", origin:"UK", tier:"mid", lastVerified:"2026-12", chartYear:"2026",
+    sources:[{label:"Official Rohan Sizing Guide — Men's Measuring Guide, 'Men's S-XXL Sizes' table (body: 'Measure against your body rather than over your clothes'), cm rows used, inch rows kept in _in",url:"https://www.rohan.co.uk/help/sizing-information/",checked:"2026-12"}],
     notes:"British travel and outdoor brand famous for lightweight technical trousers. UK sizing — trousers use waist in inches, true to waist. Excellent secondhand find for travel clothing that packs flat.",
     fit:"True to UK waist — use measurements for trouser fit", inconsistencyWarning:false, confidence:83,
+    verifiedBy:"official-page",
     sizes:[
-      {label:"XS",uk:"34",us:"XS",eu:"44",chest:88,waist:74},
-      {label:"S",uk:"36",us:"S",eu:"46",chest:94,waist:80},
-      {label:"M",uk:"38",us:"M",eu:"48",chest:100,waist:86},
-      {label:"L",uk:"40",us:"L",eu:"50",chest:106,waist:92},
-      {label:"XL",uk:"42",us:"XL",eu:"52",chest:112,waist:98},
-      {label:"XXL",uk:"44",us:"XXL",eu:"54",chest:118,waist:104},
+      {label:"S",chest:93.5,waist:78.5,rng:{chest:[91,96],waist:[76,81]}},
+      {label:"M",chest:101.5,waist:88.5,rng:{chest:[99,104],waist:[86,91]}},
+      {label:"L",chest:109.5,waist:99.5,rng:{chest:[107,112],waist:[97,102]}},
+      {label:"XL",chest:117.5,waist:109.5,rng:{chest:[115,120],waist:[107,112]}},
+      {label:"XXL",chest:124.5,rng:{chest:[122,127]}},
     ],
   },
   {
@@ -6033,6 +6039,7 @@ const MEN_BRANDS = [
     sources:[{label:"Official size guide",url:"https://representclo.com/pages/size-guide",checked:"2026-03"}],
     notes:"Manchester luxury streetwear brand. UK sizing — relaxed contemporary fit. Hoodies, T-shirts and denim are their core. Extremely popular secondhand; the Owners Club hoodie and varsity jackets hold value particularly well.",
     fit:"Relaxed contemporary fit — true to UK size", inconsistencyWarning:false, confidence:83,
+    auditFlag:"No official body chart: Represent's size-guide page no longer exists (Dec 2026), its help centre says to use each product page's size guide, and those give garment measurements only (shoulder, sleeve, body length, chest width) that vary by style, e.g. an oversized tee's M chest width is 62 and a hoodie's 64.5. These body figures are unverified.", verifiedBy:"unverified",
     sizes:[
       {label:"XS",uk:"34",us:"XS",eu:"44",chest:88,waist:74},
       {label:"S",uk:"36",us:"S",eu:"46",chest:94,waist:80},
@@ -12892,6 +12899,7 @@ function MeasureGuideModal({ gender, onClose }) {
 
 // ─── ABOUT MODAL ─────────────────────────────────────────────────────────────
 const CHANGELOG = [
+  ["v1.6.4","2026-12-12","Data audit, batch 40: Rohan, Scotch & Soda and Selected Homme men's charts re-checked against the brands' own size guides and corrected (e.g. Rohan M is a 99–104 cm chest and 86–91 cm waist, not 100/86, and runs S–XXL; Scotch & Soda M is a 98 cm chest, not 96, with hips added, and its men's chart starts at S; Selected Homme XL is a 106 cm chest, not 108, with XXXL added). Represent (both entries) and SoulCal are marked unverified (garment measurements or a generic multi-brand guide only), as are Salomon (site blocked by a bot check) and Sandro (its men's measurements print no size headings). Conversions not printed by a brand were removed."],
   ["v1.6.3","2026-12-11","Data audit, batch 39: Puma, Quiksilver, Rab, Rains, Rapanui, Rapha, Regatta and Reigning Champ men's charts re-checked against the brands' own size guides and corrected (e.g. Rapha M is a 100 cm chest, not 92, with hips added; Rab M is a 102 cm chest, not 96, and now runs XXS–3XL; Regatta now comes from Regatta itself rather than a stockist, M a 99–101.5 cm chest, and runs XXS–6XL; Rains now uses its own XS–XL unisex sizes with chest and hip instead of the old XS/S–XL/XXL rows; Puma M is a 97–104 cm chest, not 96, and now runs XXS–4XL with hips; Rapanui XL is a 46 in (116.8 cm) chest, not 108 cm, and now runs to 5XL; Quiksilver M is 99–103 cm, not 100, with XXXL added; Reigning Champ M is a 39–41 in (99.1–104.1 cm) chest, not 97 cm). Waist was removed where the brand doesn't publish it (Rains, Reigning Champ)."],
   ["v1.6.2","2026-12-10","Data audit, batch 38: Pepe Jeans, Peter Millar, Protest and Pull & Bear men's charts re-checked against the brands' own size guides and corrected (e.g. Pull & Bear M is a 101 cm chest, not 95, and now runs XXS–XXL; Peter Millar M is a 40–42 in (101.6–106.7 cm) chest, not 98 cm, and now runs S–3XL; Protest M is EU 50 with a 98–102 cm chest, not EU 48 and 93, with hips added; Pepe Jeans M is a 99 cm chest, not 94, with hips added). People Tree (site would not load), Percival (both entries) and Pretty Green (garment measurements only) are marked unverified."],
   ["v1.6.1","2026-12-09","Publishing fix: since 9 November a build setting had been cancelling every update before it reached the live site, so v1.5.23 to v1.6.0 (audit batches 23–36 and the new size guides) are published with this release."],

@@ -3350,7 +3350,9 @@
   "priority": 2,
   "stored_source": "representclo.com",
   "lastVerified": "2026-03",
-  "status": "todo"
+  "status": "flagged",
+  "note": "Flagged: /pages/size-guide 404s (redirects to new arrivals on uk.representclo.com); product 'Size Chart' is 'Garment Measurement' only (hoodie and tee checked); help article 'Product Sizing' points to product pages.",
+  "checked": "2026-12-12"
  },
  {
   "id": "represent-m",
@@ -3359,7 +3361,9 @@
   "priority": 2,
   "stored_source": "representclo.com",
   "lastVerified": "2026-03",
-  "status": "todo"
+  "status": "flagged",
+  "note": "Flagged: same as represent-mcr-m (duplicate entry); garment measurements only.",
+  "checked": "2026-12-12"
  },
  {
   "id": "rohan-travel-m",
@@ -3368,7 +3372,9 @@
   "priority": 2,
   "stored_source": "rohan.co.uk",
   "lastVerified": "2026-03",
-  "status": "todo"
+  "status": "verified",
+  "note": "verified: /help/sizing-information/ Men's S-XXL Sizes body chart (chest/waist ranges, cm)",
+  "checked": "2026-12-12"
  },
  {
   "id": "salomon-m",
@@ -3377,7 +3383,9 @@
   "priority": 2,
   "stored_source": "salomon.com",
   "lastVerified": "2026-03",
-  "status": "todo"
+  "status": "flagged",
+  "note": "Flagged: size guide and home page returned a 403 'Press & Hold' bot check. Not bypassed; numbers unchanged. Worth retrying.",
+  "checked": "2026-12-12"
  },
  {
   "id": "sandro-paris-m",
@@ -3386,7 +3394,9 @@
   "priority": 2,
   "stored_source": "uk.sandro-paris.com",
   "lastVerified": "2026-03",
-  "status": "todo"
+  "status": "flagged",
+  "note": "Flagged: /pages/size-guide 404s; guide at /en/size-guide/size-guide.html (product 'Size guide' links there) prints men's chest/neck and waist/hip rows with no size header row, so columns can't be matched to sizes.",
+  "checked": "2026-12-12"
  },
  {
   "id": "scotchsoda-m",
@@ -3395,7 +3405,9 @@
   "priority": 2,
   "stored_source": "scotch-soda.com",
   "lastVerified": "2026-03",
-  "status": "todo"
+  "status": "verified",
+  "note": "verified: scotchandsoda.com/en-gb/pages/size-guide Mens Tops body chart S-XXL (chest/waist/hips)",
+  "checked": "2026-12-12"
  },
  {
   "id": "selectedhomme-m",
@@ -3404,7 +3416,9 @@
   "priority": 2,
   "stored_source": "selected.com",
   "lastVerified": "2026-01",
-  "status": "todo"
+  "status": "verified",
+  "note": "verified: product-page Size guide (chest/waist cm, XS/44-XXXL/56), same on tee and jumper",
+  "checked": "2026-12-12"
  },
  {
   "id": "soulcal-m",
@@ -3413,7 +3427,9 @@
   "priority": 2,
   "stored_source": "sportsdirect.com",
   "lastVerified": "2026-03",
-  "status": "todo"
+  "status": "flagged",
+  "note": "Flagged: soulcal.co.uk help 'Size Guide' article empty; product 'Size guide' is Frasers' generic multi-brand guide (no units, no SoulCal chart).",
+  "checked": "2026-12-12"
  },
  {
   "id": "speedo-m",

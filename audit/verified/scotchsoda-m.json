@@ -1,0 +1,74 @@
+{
+ "id": "scotchsoda-m",
+ "checked": "2026-12",
+ "chartYear": "2026",
+ "sources": [
+  {
+   "label": "Official Scotch & Soda Size Guide (en-GB store, GBP) — Mens tab, Tops: Size, EU, UK, US, 1. Chest, 2. Waist, 3. Hips; 'How to measure?' describes body measurements",
+   "url": "https://www.scotchandsoda.com/en-gb/pages/size-guide"
+  }
+ ],
+ "rows": [
+  {
+   "label": "S",
+   "eu": "46",
+   "chest": 92,
+   "waist": 78,
+   "hips": 92,
+   "_in": {
+    "chest": "36.2",
+    "waist": "30.7",
+    "hips": "36.2"
+   }
+  },
+  {
+   "label": "M",
+   "eu": "48",
+   "chest": 98,
+   "waist": 84,
+   "hips": 98,
+   "_in": {
+    "chest": "38.6",
+    "waist": "33.1",
+    "hips": "38.6"
+   }
+  },
+  {
+   "label": "L",
+   "eu": "50",
+   "chest": 104,
+   "waist": 90,
+   "hips": 104,
+   "_in": {
+    "chest": "40.9",
+    "waist": "35.4",
+    "hips": "40.9"
+   }
+  },
+  {
+   "label": "XL",
+   "eu": "52",
+   "chest": 110,
+   "waist": 96,
+   "hips": 110,
+   "_in": {
+    "chest": "43.3",
+    "waist": "37.8",
+    "hips": "43.3"
+   }
+  },
+  {
+   "label": "XXL",
+   "eu": "54",
+   "chest": 116,
+   "waist": 102,
+   "hips": 116,
+   "_in": {
+    "chest": "45.7",
+    "waist": "40.2",
+    "hips": "45.7"
+   }
+  }
+ ],
+ "audit": "scotch-soda.com/gb/en/size-guide now redirects to scotchandsoda.com (404); the guide is /pages/size-guide (en-GB hreflang /en-gb/pages/size-guide, GB/GBP, same chart as the US page). Mens -> Tops table printed as 'NN cm / NN in' (cm used, inches in _in). S 90/76 -> 92/78/92; M 96/82 -> 98/84/98; L 102/88 -> 104/90/104; XL 108/94 -> 110/96/110; XXL 115/101 -> 116/102/116. XS removed (men's chart starts at S). Hips added. EU 46-54 as printed. The UK and US columns print letters (S, M, L...) rather than numbers, so no UK/US value stored."
+}

@@ -1,0 +1,60 @@
+{
+ "id": "selectedhomme-m",
+ "checked": "2026-12",
+ "chartYear": "2026",
+ "sources": [
+  {
+   "label": "Official SELECTED (UK store, GBP) product-page 'Size guide' — Size, Chest cm, Waist cm, with 'How to measure' (body); Regular Fit T-shirt",
+   "url": "https://www.selected.com/p/regular-fit-t-shirt/16102310_VintageIndigo"
+  },
+  {
+   "label": "Same chart on the Half-Zip Jumper product page",
+   "url": "https://www.selected.com/p/half-zip-jumper/16092601_Demitasse"
+  }
+ ],
+ "rows": [
+  {
+   "label": "XS",
+   "eu": "44",
+   "chest": 90,
+   "waist": 76
+  },
+  {
+   "label": "S",
+   "eu": "46",
+   "chest": 94,
+   "waist": 80
+  },
+  {
+   "label": "M",
+   "eu": "48",
+   "chest": 98,
+   "waist": 84
+  },
+  {
+   "label": "L",
+   "eu": "50",
+   "chest": 102,
+   "waist": 88
+  },
+  {
+   "label": "XL",
+   "eu": "52",
+   "chest": 106,
+   "waist": 92
+  },
+  {
+   "label": "XXL",
+   "eu": "54",
+   "chest": 110,
+   "waist": 96
+  },
+  {
+   "label": "XXXL",
+   "eu": "56",
+   "chest": 114,
+   "waist": 100
+  }
+ ],
+ "audit": "/en-gb/size-guide now 404s (redirects to /size-guide, also 404). Help article 'Size Guide' only links image attachments, so the product-page 'Size guide' table was used; identical on a T-shirt and a knit jumper. Labels printed 'XS / 44' ... 'XXXL / 56' (numeric stored as EU). XS 86/71 -> 90/76; M 96/81 -> 98/84; L 102/87 -> 102/88; XL 108/93 -> 106/92; XXL 114/99 -> 110/96. XXXL added. UK/US removed (not printed)."
+}
