@@ -47,7 +47,7 @@ const CONFIG = {
   DEMO_MODE: false,
 };
 const GOOGLE_READY = /\.apps\.googleusercontent\.com$/.test(CONFIG.GOOGLE_CLIENT_ID);
-export const APP_VERSION = "v1.6.4";
+export const APP_VERSION = "v1.6.5";
 
 // ─── URL AUDIT REPORT (2026-03) ─────────────────────────────────────────────
 // Systematic review of all size chart source URLs. Network fetch not possible
@@ -4093,18 +4093,20 @@ const MEN_BRANDS = [
 ],
   },
   {
-    id:"stoneisland-m", name:"Stone Island", origin:"IT", tier:"premium", lastVerified:"2026-02",
-    sources:[{label:"Official size guide",url:"https://www.stoneisland.com/en-gb/sizing",checked:"2026-02"}],
+    id:"stoneisland-m", name:"Stone Island", origin:"IT", tier:"premium", lastVerified:"2026-12",
+    sources:[{label:"Official Stone Island GB product-page size guide → 'Body Measurements' tab, Jackets & Tops (cm; 'The sizes in this chart are based on body measurements'), Country = United Kingdom for the UK/US column and Italy for IT; identical on a crewneck sweatshirt and a hooded jacket",url:"https://www.stoneisland.com/en-gb/collection/fleecewear/regular-fit-crewneck-sweatshirt-with-sleeve-pocket-6100002-cotton-fleece-with-seasonal-pocket-M1S156100002S0410V008N.html",checked:"2026-12"},{label:"Same chart on a Stone Island jacket page",url:"https://www.stoneisland.com/en-gb/collection/coats-and-jackets/hooded-jacket-with-water-resistant-membrane-4100007-membrana-3l-tc-M1S154100007S0A21V0019.html",checked:"2026-12"}],
     notes:"Italian premium brand known for technical fabrics and the iconic compass badge. EU sizing. Boxy, Italian military-influenced cut — especially on jackets and knitwear. Runs slightly large. Very high-value second-hand market.",
     fit:"Boxy Italian EU cut — may size down for fitted look", inconsistencyWarning:false, confidence:77,
+    verifiedBy:"official-page",
     sizes:[
-      {label:"XS",uk:"34",us:"XS",eu:"44",chest:87,waist:72},
-      {label:"S",uk:"36",us:"S",eu:"46",chest:92,waist:77},
-      {label:"M",uk:"38",us:"M",eu:"48",chest:98,waist:83},
-      {label:"L",uk:"40",us:"L",eu:"50",chest:104,waist:89},
-      {label:"XL",uk:"42",us:"XL",eu:"52",chest:110,waist:95},
-      {label:"XXL",uk:"44",us:"XXL",eu:"54",chest:116,waist:101},
-],
+      {label:"XS",uk:"32",us:"32",eu:"40-42",chest:82.5,waist:70.5,rng:{chest:[80,85],waist:[65,76]}},
+      {label:"S",uk:"34",us:"34",eu:"44",chest:88.5,waist:76.5,rng:{chest:[86,91],waist:[71,82]}},
+      {label:"M",uk:"36-38",us:"36-38",eu:"46-48",chest:94.5,waist:82.5,rng:{chest:[92,97],waist:[77,88]}},
+      {label:"L",uk:"40",us:"40",eu:"50",chest:100.5,waist:87.5,rng:{chest:[98,103],waist:[81,94]}},
+      {label:"XL",uk:"42",us:"42",eu:"52-54",chest:107,waist:94.5,rng:{chest:[104,110],waist:[88,101]}},
+      {label:"XXL",uk:"44",us:"44",eu:"56",chest:114.5,waist:101.5,rng:{chest:[111,118],waist:[94,109]}},
+      {label:"3XL",uk:"46-48",us:"46-48",eu:"58",chest:122,waist:107.5,rng:{chest:[119,125],waist:[98,117]}},
+    ],
   },
   {
     id:"brakeburn-m", name:"Brakeburn", origin:"UK", tier:"mid", lastVerified:"2026-11",
@@ -4391,18 +4393,21 @@ const MEN_BRANDS = [
     ],
   },
   {
-    id:"sunspel-m", name:"Sunspel", origin:"UK", tier:"premium", lastVerified:"2026-03", chartYear:"2026",
-    sources:[{label:"Official size guide",url:"https://www.sunspel.com/uk/size-guide",checked:"2026-03"}],
+    id:"sunspel-m", name:"Sunspel", origin:"UK", tier:"premium", lastVerified:"2026-12", chartYear:"2026",
+    sources:[{label:"Official Sunspel product-page Size & Fit drawer → 'Body Measurements' tab ('recommended sizes based on your body measurements'), CM units (IN kept in _in); identical on the Classic T-shirt and the Sea Island Cotton T-shirt, GBP store",url:"https://www.sunspel.com/products/short-sleeve-crew-neck-t-shirt-navy",checked:"2026-12"},{label:"Same body chart on the Sea Island Cotton T-shirt",url:"https://www.sunspel.com/products/mens-sea-island-cotton-tshirt-navy-mtsh0063",checked:"2026-12"}],
     notes:"British heritage brand making the finest cotton T-shirts and basics since 1860 in Long Eaton. UK sizing, true to size with a classic British regular fit. The Sea Island cotton T-shirt is their most famous piece — exceptional secondhand find if you know to look. Sizing is very consistent across decades of production.",
     fit:"True to UK — classic British regular fit", inconsistencyWarning:false, confidence:78,
+    verifiedBy:"official-page",
     sizes:[
-      {label:"XS",uk:"34",us:"XS",eu:"44",chest:86,waist:72},
-      {label:"S",uk:"36",us:"S",eu:"46",chest:91,waist:77},
-      {label:"M",uk:"38",us:"M",eu:"48",chest:97,waist:83},
-      {label:"L",uk:"40",us:"L",eu:"50",chest:103,waist:89},
-      {label:"XL",uk:"42",us:"XL",eu:"52",chest:109,waist:95},
-      {label:"XXL",uk:"44",us:"XXL",eu:"54",chest:115,waist:101},
-],
+      {label:"XXS",chest:85.1,waist:69.85,hips:87.65,rng:{chest:[83.8,86.4],waist:[68.6,71.1],hips:[86.4,88.9]}},
+      {label:"XS",chest:90.15,waist:74.95,hips:92.7,rng:{chest:[88.9,91.4],waist:[73.7,76.2],hips:[91.4,94]}},
+      {label:"S",chest:95.25,waist:80,hips:97.75,rng:{chest:[94,96.5],waist:[78.7,81.3],hips:[96.5,99]}},
+      {label:"M",chest:100.3,waist:85.1,hips:102.85,rng:{chest:[99,101.6],waist:[83.8,86.4],hips:[101.6,104.1]}},
+      {label:"L",chest:105.4,waist:90.15,hips:107.9,rng:{chest:[104.1,106.7],waist:[88.9,91.4],hips:[106.7,109.1]}},
+      {label:"XL",chest:110.45,waist:95.25,hips:113,rng:{chest:[109.1,111.8],waist:[94,96.5],hips:[111.8,114.2]}},
+      {label:"XXL",chest:115.5,waist:100.3,hips:118.1,rng:{chest:[114.2,116.8],waist:[99,101.6],hips:[116.8,119.4]}},
+      {label:"XXXL",chest:120.65,waist:105.4,hips:123.2,rng:{chest:[119.4,121.9],waist:[104.1,106.7],hips:[121.9,124.5]}},
+    ],
   },
   {
     id:"bensherman-m", name:"Ben Sherman", origin:"UK", tier:"mid", lastVerified:"2026-11", chartYear:"2026",
@@ -5648,17 +5653,20 @@ const MEN_BRANDS = [
     ],
   },
   {
-    id:"sunspel-cotton-m", name:"Sunspel", origin:"UK", tier:"premium", lastVerified:"2026-03", chartYear:"2026",
-    sources:[{label:"Official size guide",url:"https://www.sunspel.com/size-guide",checked:"2026-03"}],
+    id:"sunspel-cotton-m", name:"Sunspel", origin:"UK", tier:"premium", lastVerified:"2026-12", chartYear:"2026",
+    sources:[{label:"Same body chart on the Sea Island Cotton T-shirt",url:"https://www.sunspel.com/products/mens-sea-island-cotton-tshirt-navy-mtsh0063",checked:"2026-12"},{label:"Official Sunspel product-page Size & Fit drawer → 'Body Measurements' tab ('recommended sizes based on your body measurements'), CM units (IN kept in _in); identical on the Classic T-shirt and the Sea Island Cotton T-shirt, GBP store",url:"https://www.sunspel.com/products/short-sleeve-crew-neck-t-shirt-navy",checked:"2026-12"}],
     notes:"British heritage brand making the finest Sea Island cotton T-shirts and underwear. UK sizing — true to size. The Sea Island cotton T-shirt became famous as James Bond's choice. Timeless secondhand buy.",
     fit:"True to UK size — classic regular British fit", inconsistencyWarning:false, confidence:86,
+    verifiedBy:"official-page",
     sizes:[
-      {label:"XS",uk:"34",us:"XS",eu:"44",chest:86,waist:72},
-      {label:"S",uk:"36",us:"S",eu:"46",chest:92,waist:78},
-      {label:"M",uk:"38",us:"M",eu:"48",chest:98,waist:84},
-      {label:"L",uk:"40",us:"L",eu:"50",chest:104,waist:90},
-      {label:"XL",uk:"42",us:"XL",eu:"52",chest:110,waist:96},
-      {label:"XXL",uk:"44",us:"XXL",eu:"54",chest:116,waist:102},
+      {label:"XXS",chest:85.1,waist:69.85,hips:87.65,rng:{chest:[83.8,86.4],waist:[68.6,71.1],hips:[86.4,88.9]}},
+      {label:"XS",chest:90.15,waist:74.95,hips:92.7,rng:{chest:[88.9,91.4],waist:[73.7,76.2],hips:[91.4,94]}},
+      {label:"S",chest:95.25,waist:80,hips:97.75,rng:{chest:[94,96.5],waist:[78.7,81.3],hips:[96.5,99]}},
+      {label:"M",chest:100.3,waist:85.1,hips:102.85,rng:{chest:[99,101.6],waist:[83.8,86.4],hips:[101.6,104.1]}},
+      {label:"L",chest:105.4,waist:90.15,hips:107.9,rng:{chest:[104.1,106.7],waist:[88.9,91.4],hips:[106.7,109.1]}},
+      {label:"XL",chest:110.45,waist:95.25,hips:113,rng:{chest:[109.1,111.8],waist:[94,96.5],hips:[111.8,114.2]}},
+      {label:"XXL",chest:115.5,waist:100.3,hips:118.1,rng:{chest:[114.2,116.8],waist:[99,101.6],hips:[116.8,119.4]}},
+      {label:"XXXL",chest:120.65,waist:105.4,hips:123.2,rng:{chest:[119.4,121.9],waist:[104.1,106.7],hips:[121.9,124.5]}},
     ],
   },
   {
@@ -5724,6 +5732,7 @@ const MEN_BRANDS = [
     sources:[{label:"Official size guide",url:"https://us.suitsupply.com/en_GB/size-guide",checked:"2026-03"}],
     notes:"Dutch premium suit brand with exceptional value. EU numeric sizing (44-60). Lazio=slim, La Spalla=classic, Havana=relaxed. Outstanding secondhand find — suits rarely wear out.",
     fit:"Lazio=slim, La Spalla=classic, Havana=relaxed", inconsistencyWarning:true, confidence:85,
+    auditFlag:"No official body chart: Suitsupply's product-page size chart (Dec 2026) gives only jacket and trouser garment measurements (chest width, waist width, shoulder, sleeve, length) plus a size conversion table (EU 44 = UK/US 34 jacket … EU 60 = UK/US 50), with no body chest or waist. These chest and waist figures are unverified.", verifiedBy:"unverified",
     sizes:[
       {label:"EU 44",uk:"34",us:"34S/R",eu:"44",chest:88,waist:78},
       {label:"EU 46",uk:"36",us:"36S/R",eu:"46",chest:92,waist:82},
@@ -5805,16 +5814,18 @@ const MEN_BRANDS = [
     ],
   },
   {
-    id:"stussy-skate-m", name:"Stüssy", origin:"US", tier:"mid", lastVerified:"2026-03", chartYear:"2026",
-    sources:[{label:"Official size guide",url:"https://www.stussy.com/pages/size-guide",checked:"2026-03"}],
+    id:"stussy-skate-m", name:"Stüssy", origin:"US", tier:"mid", lastVerified:"2026-12", chartYear:"2026",
+    sources:[{label:"Official Stüssy UK Size guide — 'Body Measurements' table (Chest/Waist CM rows used, IN rows kept in _in) and 'International Size Conversions' (UK, IT/FR/EU); identical on stussy.com and the GBP store uk.stussy.com",url:"https://uk.stussy.com/pages/size-guide",checked:"2026-12"}],
     notes:"California surf and streetwear pioneer. US sizing — classic relaxed American fit. T-shirts and hoodies run generous. One of the most traded secondhand streetwear brands; logo tees and jackets hold value.",
     fit:"Relaxed American fit — shirts and hoodies run generous", inconsistencyWarning:false, confidence:84,
+    verifiedBy:"official-page",
     sizes:[
-      {label:"S",uk:"36",us:"S",eu:"46",chest:92,waist:78},
-      {label:"M",uk:"38",us:"M",eu:"48",chest:98,waist:84},
-      {label:"L",uk:"40",us:"L",eu:"50",chest:104,waist:90},
-      {label:"XL",uk:"42",us:"XL",eu:"52",chest:110,waist:96},
-      {label:"XXL",uk:"44",us:"XXL",eu:"54",chest:116,waist:102},
+      {label:"XS",uk:"36",eu:"44",chest:98.5,waist:67,rng:{chest:[96,101],waist:[66,68]}},
+      {label:"S",uk:"38",eu:"46",chest:108.5,waist:72,rng:{chest:[106,111],waist:[71,73]}},
+      {label:"M",uk:"40",eu:"48",chest:114.5,waist:77,rng:{chest:[112,117],waist:[76,78]}},
+      {label:"L",uk:"42",eu:"50",chest:119.5,waist:83.5,rng:{chest:[117,122],waist:[81,86]}},
+      {label:"XL",uk:"44",eu:"52",chest:124.5,waist:89.5,rng:{chest:[122,127],waist:[88,91]}},
+      {label:"XXL",uk:"46",eu:"54",chest:134.5,waist:93,rng:{chest:[132,137],waist:[92,94]}},
     ],
   },
   {
@@ -5981,6 +5992,7 @@ const MEN_BRANDS = [
     sources:[{label:"Official size guide",url:"https://www.stanray.com/pages/size-guide",checked:"2026-03"}],
     notes:"American workwear brand revived for the contemporary market. US waist/leg sizing for trousers — true to waist. Wide-leg trousers and fatigues are their signature. Popular secondhand for understated workwear.",
     fit:"True to US waist — relaxed classic American workwear fit", inconsistencyWarning:false, confidence:81,
+    auditFlag:"No official body chart: Stan Ray's size-guide page is gone (Dec 2026) and each product's 'Size guide' prints that garment's own measurements (waist, inside leg, leg opening), which differ between styles (e.g. size 36 waist 91.4 cm on the OG Painter Pant but 94 cm on the Double Knee Pant). These figures are unverified.", verifiedBy:"unverified",
     sizes:[
       {label:"W28",uk:"W28",us:"28",eu:"38",chest:null,waist:71},
       {label:"W30",uk:"W30",us:"30",eu:"40",chest:null,waist:76},
@@ -6092,18 +6104,19 @@ const MEN_BRANDS = [
     ],
   },
   {
-    id:"stoneisland-badge-m", name:"Stone Island", origin:"IT", tier:"premium", lastVerified:"2026-03", chartYear:"2026",
-    sources:[{label:"Official size guide",url:"https://www.stoneisland.com/en-gb/size-guide",checked:"2026-03"}],
+    id:"stoneisland-badge-m", name:"Stone Island", origin:"IT", tier:"premium", lastVerified:"2026-12", chartYear:"2026",
+    sources:[{label:"Official Stone Island GB product-page size guide → 'Body Measurements' tab, Jackets & Tops (cm; 'The sizes in this chart are based on body measurements'), Country = United Kingdom for the UK/US column and Italy for IT; identical on a crewneck sweatshirt and a hooded jacket",url:"https://www.stoneisland.com/en-gb/collection/fleecewear/regular-fit-crewneck-sweatshirt-with-sleeve-pocket-6100002-cotton-fleece-with-seasonal-pocket-M1S156100002S0410V008N.html",checked:"2026-12"},{label:"Same chart on a Stone Island jacket page",url:"https://www.stoneisland.com/en-gb/collection/coats-and-jackets/hooded-jacket-with-water-resistant-membrane-4100007-membrana-3l-tc-M1S154100007S0A21V0019.html",checked:"2026-12"}],
     notes:"Italian premium streetwear brand famous for the compass badge. EU sizing — runs true to size with a contemporary Italian fit. Among the most traded brands on menswear secondhand; badge pieces hold value exceptionally well.",
     fit:"True to EU size — contemporary Italian fit", inconsistencyWarning:false, confidence:85,
+    verifiedBy:"official-page",
     sizes:[
-      {label:"XS",uk:"34",us:"XS",eu:"44",chest:88,waist:74},
-      {label:"S",uk:"36",us:"S",eu:"46",chest:94,waist:80},
-      {label:"M",uk:"38",us:"M",eu:"48",chest:100,waist:86},
-      {label:"L",uk:"40",us:"L",eu:"50",chest:106,waist:92},
-      {label:"XL",uk:"42",us:"XL",eu:"52",chest:112,waist:98},
-      {label:"XXL",uk:"44",us:"XXL",eu:"54",chest:118,waist:104},
-      {label:"XXXL",uk:"46",us:"3XL",eu:"56",chest:124,waist:110},
+      {label:"XS",uk:"32",us:"32",eu:"40-42",chest:82.5,waist:70.5,rng:{chest:[80,85],waist:[65,76]}},
+      {label:"S",uk:"34",us:"34",eu:"44",chest:88.5,waist:76.5,rng:{chest:[86,91],waist:[71,82]}},
+      {label:"M",uk:"36-38",us:"36-38",eu:"46-48",chest:94.5,waist:82.5,rng:{chest:[92,97],waist:[77,88]}},
+      {label:"L",uk:"40",us:"40",eu:"50",chest:100.5,waist:87.5,rng:{chest:[98,103],waist:[81,94]}},
+      {label:"XL",uk:"42",us:"42",eu:"52-54",chest:107,waist:94.5,rng:{chest:[104,110],waist:[88,101]}},
+      {label:"XXL",uk:"44",us:"44",eu:"56",chest:114.5,waist:101.5,rng:{chest:[111,118],waist:[94,109]}},
+      {label:"3XL",uk:"46-48",us:"46-48",eu:"58",chest:122,waist:107.5,rng:{chest:[119,125],waist:[98,117]}},
     ],
   },
   {
@@ -12899,6 +12912,7 @@ function MeasureGuideModal({ gender, onClose }) {
 
 // ─── ABOUT MODAL ─────────────────────────────────────────────────────────────
 const CHANGELOG = [
+  ["v1.6.5","2026-12-13","Data audit, batch 41: Stone Island (both entries), Stüssy and Sunspel (both entries) men's charts re-checked against the brands' own size guides and corrected (e.g. Stone Island M is a 92–97 cm chest and 77–88 cm waist (UK 36–38), not 98/83, and now runs XS–3XL; Stüssy M is a 112–117 cm chest and 76–78 cm waist (UK 40), not 98/84; Sunspel M is a 99–101.6 cm chest, not 97–98, with hips added and sizes XXS–XXXL). Stan Ray and Suitsupply flagged: they publish only garment measurements, not body charts. Speedo skipped (site didn't load) and will be retried."],
   ["v1.6.4","2026-12-12","Data audit, batch 40: Rohan, Scotch & Soda and Selected Homme men's charts re-checked against the brands' own size guides and corrected (e.g. Rohan M is a 99–104 cm chest and 86–91 cm waist, not 100/86, and runs S–XXL; Scotch & Soda M is a 98 cm chest, not 96, with hips added, and its men's chart starts at S; Selected Homme XL is a 106 cm chest, not 108, with XXXL added). Represent (both entries) and SoulCal are marked unverified (garment measurements or a generic multi-brand guide only), as are Salomon (site blocked by a bot check) and Sandro (its men's measurements print no size headings). Conversions not printed by a brand were removed."],
   ["v1.6.3","2026-12-11","Data audit, batch 39: Puma, Quiksilver, Rab, Rains, Rapanui, Rapha, Regatta and Reigning Champ men's charts re-checked against the brands' own size guides and corrected (e.g. Rapha M is a 100 cm chest, not 92, with hips added; Rab M is a 102 cm chest, not 96, and now runs XXS–3XL; Regatta now comes from Regatta itself rather than a stockist, M a 99–101.5 cm chest, and runs XXS–6XL; Rains now uses its own XS–XL unisex sizes with chest and hip instead of the old XS/S–XL/XXL rows; Puma M is a 97–104 cm chest, not 96, and now runs XXS–4XL with hips; Rapanui XL is a 46 in (116.8 cm) chest, not 108 cm, and now runs to 5XL; Quiksilver M is 99–103 cm, not 100, with XXXL added; Reigning Champ M is a 39–41 in (99.1–104.1 cm) chest, not 97 cm). Waist was removed where the brand doesn't publish it (Rains, Reigning Champ)."],
   ["v1.6.2","2026-12-10","Data audit, batch 38: Pepe Jeans, Peter Millar, Protest and Pull & Bear men's charts re-checked against the brands' own size guides and corrected (e.g. Pull & Bear M is a 101 cm chest, not 95, and now runs XXS–XXL; Peter Millar M is a 40–42 in (101.6–106.7 cm) chest, not 98 cm, and now runs S–3XL; Protest M is EU 50 with a 98–102 cm chest, not EU 48 and 93, with hips added; Pepe Jeans M is a 99 cm chest, not 94, with hips added). People Tree (site would not load), Percival (both entries) and Pretty Green (garment measurements only) are marked unverified."],

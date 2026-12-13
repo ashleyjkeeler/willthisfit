@@ -1,0 +1,116 @@
+{
+ "id": "stoneisland-badge-m",
+ "checked": "2026-12",
+ "chartYear": "2026",
+ "sources": [
+  {
+   "label": "Official Stone Island GB product-page size guide → 'Body Measurements' tab, Jackets & Tops (cm; 'The sizes in this chart are based on body measurements'), Country = United Kingdom for the UK/US column and Italy for IT; identical on a crewneck sweatshirt and a hooded jacket",
+   "url": "https://www.stoneisland.com/en-gb/collection/fleecewear/regular-fit-crewneck-sweatshirt-with-sleeve-pocket-6100002-cotton-fleece-with-seasonal-pocket-M1S156100002S0410V008N.html"
+  },
+  {
+   "label": "Same chart on a Stone Island jacket page",
+   "url": "https://www.stoneisland.com/en-gb/collection/coats-and-jackets/hooded-jacket-with-water-resistant-membrane-4100007-membrana-3l-tc-M1S154100007S0A21V0019.html"
+  }
+ ],
+ "rows": [
+  {
+   "label": "XS",
+   "uk": "32",
+   "us": "32",
+   "eu": "40-42",
+   "chest": [
+    80,
+    85
+   ],
+   "waist": [
+    65,
+    76
+   ]
+  },
+  {
+   "label": "S",
+   "uk": "34",
+   "us": "34",
+   "eu": "44",
+   "chest": [
+    86,
+    91
+   ],
+   "waist": [
+    71,
+    82
+   ]
+  },
+  {
+   "label": "M",
+   "uk": "36-38",
+   "us": "36-38",
+   "eu": "46-48",
+   "chest": [
+    92,
+    97
+   ],
+   "waist": [
+    77,
+    88
+   ]
+  },
+  {
+   "label": "L",
+   "uk": "40",
+   "us": "40",
+   "eu": "50",
+   "chest": [
+    98,
+    103
+   ],
+   "waist": [
+    81,
+    94
+   ]
+  },
+  {
+   "label": "XL",
+   "uk": "42",
+   "us": "42",
+   "eu": "52-54",
+   "chest": [
+    104,
+    110
+   ],
+   "waist": [
+    88,
+    101
+   ]
+  },
+  {
+   "label": "XXL",
+   "uk": "44",
+   "us": "44",
+   "eu": "56",
+   "chest": [
+    111,
+    118
+   ],
+   "waist": [
+    94,
+    109
+   ]
+  },
+  {
+   "label": "3XL",
+   "uk": "46-48",
+   "us": "46-48",
+   "eu": "58",
+   "chest": [
+    119,
+    125
+   ],
+   "waist": [
+    98,
+    117
+   ]
+  }
+ ],
+ "audit": "Stored /en-gb/size-guide returns HTTP 410. Stone Island publishes one men's Jackets & Tops body chart (product 'Find my size' -> 'Body Measurements'), with no separate chart for badge pieces; identical on a sweatshirt and a jacket, so this entry now matches stoneisland-m. Old values: XS 88/74 (UK 34, EU 44) -> chest 80-85/waist 65-76 (UK/US 32, IT 40-42); M 100/86 -> 92-97/77-88; XL 112/98 -> 104-110/88-101; XXXL 124/110 (UK 46, EU 56) -> 3XL 119-125/98-117 (UK/US 46-48, IT 58). Neck not stored; IT stored as EU; waist ranges overlap, as printed."
+}

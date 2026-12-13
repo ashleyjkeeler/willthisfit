@@ -1,0 +1,178 @@
+{
+ "id": "sunspel-cotton-m",
+ "checked": "2026-12",
+ "chartYear": "2026",
+ "sources": [
+  {
+   "label": "Same body chart on the Sea Island Cotton T-shirt",
+   "url": "https://www.sunspel.com/products/mens-sea-island-cotton-tshirt-navy-mtsh0063"
+  },
+  {
+   "label": "Official Sunspel product-page Size & Fit drawer → 'Body Measurements' tab ('recommended sizes based on your body measurements'), CM units (IN kept in _in); identical on the Classic T-shirt and the Sea Island Cotton T-shirt, GBP store",
+   "url": "https://www.sunspel.com/products/short-sleeve-crew-neck-t-shirt-navy"
+  }
+ ],
+ "rows": [
+  {
+   "label": "XXS",
+   "chest": [
+    83.8,
+    86.4
+   ],
+   "waist": [
+    68.6,
+    71.1
+   ],
+   "hips": [
+    86.4,
+    88.9
+   ],
+   "_in": {
+    "chest": "33-34",
+    "waist": "27-28",
+    "hips": "34-35"
+   }
+  },
+  {
+   "label": "XS",
+   "chest": [
+    88.9,
+    91.4
+   ],
+   "waist": [
+    73.7,
+    76.2
+   ],
+   "hips": [
+    91.4,
+    94
+   ],
+   "_in": {
+    "chest": "35-36",
+    "waist": "29-30",
+    "hips": "36-37"
+   }
+  },
+  {
+   "label": "S",
+   "chest": [
+    94,
+    96.5
+   ],
+   "waist": [
+    78.7,
+    81.3
+   ],
+   "hips": [
+    96.5,
+    99
+   ],
+   "_in": {
+    "chest": "37-38",
+    "waist": "31-32",
+    "hips": "38-39"
+   }
+  },
+  {
+   "label": "M",
+   "chest": [
+    99,
+    101.6
+   ],
+   "waist": [
+    83.8,
+    86.4
+   ],
+   "hips": [
+    101.6,
+    104.1
+   ],
+   "_in": {
+    "chest": "39-40",
+    "waist": "33-34",
+    "hips": "40-41"
+   }
+  },
+  {
+   "label": "L",
+   "chest": [
+    104.1,
+    106.7
+   ],
+   "waist": [
+    88.9,
+    91.4
+   ],
+   "hips": [
+    106.7,
+    109.1
+   ],
+   "_in": {
+    "chest": "41-42",
+    "waist": "35-36",
+    "hips": "42-43"
+   }
+  },
+  {
+   "label": "XL",
+   "chest": [
+    109.1,
+    111.8
+   ],
+   "waist": [
+    94,
+    96.5
+   ],
+   "hips": [
+    111.8,
+    114.2
+   ],
+   "_in": {
+    "chest": "43-44",
+    "waist": "37-38",
+    "hips": "44-45"
+   }
+  },
+  {
+   "label": "XXL",
+   "chest": [
+    114.2,
+    116.8
+   ],
+   "waist": [
+    99,
+    101.6
+   ],
+   "hips": [
+    116.8,
+    119.4
+   ],
+   "_in": {
+    "chest": "45-46",
+    "waist": "39-40",
+    "hips": "46-47"
+   }
+  },
+  {
+   "label": "XXXL",
+   "chest": [
+    119.4,
+    121.9
+   ],
+   "waist": [
+    104.1,
+    106.7
+   ],
+   "hips": [
+    121.9,
+    124.5
+   ],
+   "_in": {
+    "chest": "47-48",
+    "waist": "41-42",
+    "hips": "48-49"
+   }
+  }
+ ],
+ "audit": "Stored /size-guide 404s. The Sea Island Cotton T-shirt's Size & Fit drawer shows the same Body Measurements chart as the Classic T-shirt (XXS-XXXL, though this tee is sold XS-XXL), so this entry now matches sunspel-m. Old values: XS 86/72 -> chest 88.9-91.4/waist 73.7-76.2; M 98/84 -> 99-101.6/83.8-86.4; XL 110/96 -> 109.1-111.8/94-96.5; XXL 116/102 -> 114.2-116.8/99-101.6. XXS, XXXL and hips added; UK/US/EU removed (not printed). Product Measurements (garment) not stored."
+}

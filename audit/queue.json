@@ -3438,7 +3438,9 @@
   "priority": 2,
   "stored_source": "speedo.co.uk",
   "lastVerified": "2026-03",
-  "status": "todo"
+  "status": "skipped",
+  "note": "Skipped: speedo.co.uk never finished loading in the built-in browser (3 tries over ~15 min, 13 Dec); retry next run.",
+  "checked": "2026-12-13"
  },
  {
   "id": "stanray-work-m",
@@ -3447,7 +3449,9 @@
   "priority": 2,
   "stored_source": "stanray.com",
   "lastVerified": "2026-03",
-  "status": "todo"
+  "status": "flagged",
+  "note": "Flagged: /pages/size-guide 404s; product 'Size guide' tables are garment specs (waist/inside leg/leg opening) that differ by style (OG Painter vs Double Knee). No body chart.",
+  "checked": "2026-12-13"
  },
  {
   "id": "stoneisland-m",
@@ -3456,7 +3460,9 @@
   "priority": 2,
   "stored_source": "stoneisland.com",
   "lastVerified": "2026-02",
-  "status": "todo"
+  "status": "verified",
+  "note": "verified: product 'Find my size' -> Body Measurements, Jackets & Tops XS-3XL (chest/waist cm), Country UK and Italy; same on sweatshirt and jacket",
+  "checked": "2026-12-13"
  },
  {
   "id": "stoneisland-badge-m",
@@ -3465,7 +3471,9 @@
   "priority": 2,
   "stored_source": "stoneisland.com",
   "lastVerified": "2026-03",
-  "status": "todo"
+  "status": "verified",
+  "note": "verified: same Stone Island Body Measurements chart as stoneisland-m (no separate badge chart)",
+  "checked": "2026-12-13"
  },
  {
   "id": "stussy-skate-m",
@@ -3474,7 +3482,9 @@
   "priority": 2,
   "stored_source": "stussy.com",
   "lastVerified": "2026-03",
-  "status": "todo"
+  "status": "verified",
+  "note": "verified: uk.stussy.com/pages/size-guide Body Measurements XS-XXL (chest/waist cm + in) and UK/EU conversions",
+  "checked": "2026-12-13"
  },
  {
   "id": "suitsupply-suits-m",
@@ -3483,7 +3493,9 @@
   "priority": 2,
   "stored_source": "us.suitsupply.com",
   "lastVerified": "2026-03",
-  "status": "todo"
+  "status": "flagged",
+  "note": "Flagged: product 'View size guide' gives garment measurements only (chest width etc.) plus conversions; no body chart.",
+  "checked": "2026-12-13"
  },
  {
   "id": "sunspel-m",
@@ -3492,7 +3504,9 @@
   "priority": 2,
   "stored_source": "sunspel.com",
   "lastVerified": "2026-03",
-  "status": "todo"
+  "status": "verified",
+  "note": "verified: product Size & Fit -> Body Measurements XXS-XXXL (chest/waist/hip cm), Classic T-shirt",
+  "checked": "2026-12-13"
  },
  {
   "id": "sunspel-cotton-m",
@@ -3501,7 +3515,9 @@
   "priority": 2,
   "stored_source": "sunspel.com",
   "lastVerified": "2026-03",
-  "status": "todo"
+  "status": "verified",
+  "note": "verified: same Body Measurements chart on the Sea Island Cotton T-shirt",
+  "checked": "2026-12-13"
  },
  {
   "id": "supreme-skate-m",
