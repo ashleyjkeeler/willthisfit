@@ -47,7 +47,7 @@ const CONFIG = {
   DEMO_MODE: false,
 };
 const GOOGLE_READY = /\.apps\.googleusercontent\.com$/.test(CONFIG.GOOGLE_CLIENT_ID);
-export const APP_VERSION = "v1.6.5";
+export const APP_VERSION = "v1.6.6";
 
 // ─── URL AUDIT REPORT (2026-03) ─────────────────────────────────────────────
 // Systematic review of all size chart source URLs. Network fetch not possible
@@ -3586,17 +3586,21 @@ const MEN_BRANDS = [
     ],
   },
   {
-    id:"underarmour-m", name:"Under Armour", origin:"US", tier:"sports", lastVerified:"2026-01",
-    sources:[{label:"Official size guide (More Sports/Sofab Sports UK stockists)",url:"https://www.moresports.com/pages/under-armour-mens-clothing-size-guide",checked:"2026-03"}],
+    id:"underarmour-m", name:"Under Armour", origin:"US", tier:"sports", lastVerified:"2026-12",
+    sources:[{label:"Official Under Armour UK Size and Fit Guide → Men's Tops (How to measure: body chest/waist), Centimetres tab (Inches kept in _in)",url:"https://www.underarmour.co.uk/en-gb/t/size-guide/mens-tops/",checked:"2026-12"}],
     notes:"US performance brand. XS/S are much smaller than UK equivalents. Compression fit (HeatGear) runs very small — size up 1–2 from standard. Loose/standard fit (ColdGear, woven) runs closer to true UK. Check fit type carefully.", fit:"Compression: size UP 1–2. Standard fit: close to US sizing.",
     inconsistencyWarning:false, genericData:false, confidence:84,
+    verifiedBy:"official-page",
     sizes:[
-      {label:"XS",uk:"32–34",us:"XS",eu:"42–44",chest:79,waist:69},
-      {label:"S",uk:"34–36",us:"S",eu:"44–46",chest:89,waist:72},
-      {label:"M",uk:"38–40",us:"M",eu:"48–50",chest:99,waist:79},
-      {label:"L",uk:"40–42",us:"L",eu:"50–52",chest:109,waist:89},
-      {label:"XL",uk:"42–44",us:"XL",eu:"52–54",chest:119,waist:99},
-      {label:"XXL",uk:"44–46",us:"XXL",eu:"54–56",chest:130,waist:109},
+      {label:"XS",chest:78.5,waist:68.5,rng:{chest:[76,81],waist:[67,70]}},
+      {label:"S",chest:88.9,waist:72.4,rng:{chest:[86.4,91.4],waist:[71.1,73.7]}},
+      {label:"M",chest:99.05,waist:78.75,rng:{chest:[96.5,101.6],waist:[76.2,81.3]}},
+      {label:"L",chest:109.25,waist:88.9,rng:{chest:[106.7,111.8],waist:[86.4,91.4]}},
+      {label:"XL",chest:119.35,waist:99.05,rng:{chest:[116.8,121.9],waist:[96.5,101.6]}},
+      {label:"XXL",chest:129.55,waist:109.25,rng:{chest:[127,132.1],waist:[106.7,111.8]}},
+      {label:"3XL",chest:134.65,waist:114.3,rng:{chest:[132.1,137.2],waist:[111.8,116.8]}},
+      {label:"4XL",chest:139.7,waist:119.35,rng:{chest:[137.2,142.2],waist:[116.8,121.9]}},
+      {label:"5XL",chest:144.75,waist:124.45,rng:{chest:[142.2,147.3],waist:[121.9,127]}},
     ],
   },
   {
@@ -4080,17 +4084,21 @@ const MEN_BRANDS = [
     ],
   },
   {
-    id:"timberland-m", name:"Timberland", origin:"US", tier:"mid", lastVerified:"2026-02",
-    sources:[{label:"Official size guide",url:"https://www.timberland.co.uk/size-guide",checked:"2026-02"}],
+    id:"timberland-m", name:"Timberland", origin:"US", tier:"mid", lastVerified:"2026-12",
+    sources:[{label:"Official Timberland UK Size Charts → Men → Clothing → \"Men's Tops\" (How to Measure Yourself: body chest/waist), Cm toggle (Inch kept in _in)",url:"https://www.timberland.com/en-gb/customer-care/size-chart",checked:"2026-12"}],
     notes:"US outdoors heritage brand. US sizing. Generous American cut — especially outerwear and flannel shirts. Runs slightly large vs standard UK. More relaxed than performance outdoor brands.",
     fit:"Generous American outdoor heritage — may size down", inconsistencyWarning:false, confidence:76,
+    verifiedBy:"official-page",
     sizes:[
-      {label:"S",uk:"36",us:"S",eu:"46",chest:88,waist:74},
-      {label:"M",uk:"38",us:"M",eu:"48",chest:94,waist:80},
-      {label:"L",uk:"40",us:"L",eu:"50",chest:100,waist:86},
-      {label:"XL",uk:"42",us:"XL",eu:"52",chest:106,waist:92},
-      {label:"XXL",uk:"44",us:"XXL",eu:"54",chest:112,waist:98},
-],
+      {label:"XXS",chest:85.5,waist:67.5,rng:{chest:[84,87],waist:[66,69]}},
+      {label:"XS",chest:90.5,waist:72.5,rng:{chest:[89,92],waist:[71,74]}},
+      {label:"S",chest:95.5,waist:77.5,rng:{chest:[94,97],waist:[76,79]}},
+      {label:"M",chest:101.5,waist:83.5,rng:{chest:[99,104],waist:[81,86]}},
+      {label:"L",chest:109,waist:91,rng:{chest:[106,112],waist:[88,94]}},
+      {label:"XL",chest:117,waist:99,rng:{chest:[114,120],waist:[96,102]}},
+      {label:"XXL",chest:124.5,waist:107,rng:{chest:[122,127],waist:[104,110]}},
+      {label:"3XL",chest:132,waist:114,rng:{chest:[129,135],waist:[111,117]}},
+    ],
   },
   {
     id:"stoneisland-m", name:"Stone Island", origin:"IT", tier:"premium", lastVerified:"2026-12",
@@ -4650,6 +4658,7 @@ const MEN_BRANDS = [
     sources:[{label:"Official size guide",url:"https://www.asos.com/topman/",checked:"2026-03"}],
     notes:"Iconic British fashion menswear brand now sold exclusively through ASOS. UK sizing — slim modern fit, especially in shirts and tailoring. A UK M in Topman is cut trimmer than most British brands; average chest may prefer an L. A popular secondhand buy for sharp fashion basics.",
     fit:"Slim modern fit — size up one vs standard UK", inconsistencyWarning:true, confidence:73,
+    auditFlag:"Unverified: Topman (sold on topshop.com, run by ASOS) has no general size guide (Dec 2026), and its product-page body charts disagree with each other (a knitted jumper gives XS 83–88 / M 97–102 cm chest, a classic-fit tee gives XS 91 / M 102 cm), chest only. These figures can't be confirmed, so check the size guide on the item you're looking at.", verifiedBy:"unverified",
     sizes:[
       {label:"XS",uk:"34",us:"XS",eu:"44",chest:84,waist:69},
       {label:"S",uk:"36",us:"S",eu:"46",chest:89,waist:74},
@@ -4735,17 +4744,20 @@ const MEN_BRANDS = [
     ],
   },
   {
-    id:"tuatains-m", name:"Tu at Sainsbury's (Men)", origin:"UK", tier:"value", lastVerified:"2026-03", chartYear:"2026",
-    sources:[{label:"Official size guide",url:"https://tuclothing.sainsburys.co.uk/size-guide",checked:"2026-03"}],
+    id:"tuatains-m", name:"Tu at Sainsbury's (Men)", origin:"UK", tier:"value", lastVerified:"2026-12", chartYear:"2026",
+    sources:[{label:"Official Tu product-page Size guide → \"Men's Full Body\" (Alpha Size, chest/waist; \"measure your body\"); identical on the Supima Cotton Crew Neck T-Shirt and the Relaxed Fit Crew Neck T-Shirts 5-Pack",url:"https://tuclothing.sainsburys.co.uk/product/tuc148576399",checked:"2026-12"},{label:"Same Men's Full Body chart on a second Tu product",url:"https://tuclothing.sainsburys.co.uk/product/tuc149080264",checked:"2026-12"}],
     notes:"Sainsbury's own-brand menswear — reliable everyday basics at excellent value. UK sizing runs true to size with a classic relaxed British fit. School uniform, smart-casual shirts and knitwear are popular secondhand finds — especially barely-worn formal pieces.",
     fit:"True to UK — relaxed classic fit", inconsistencyWarning:false, confidence:83,
+    verifiedBy:"official-page",
     sizes:[
-      {label:"S",uk:"36",us:"S",eu:"46",chest:90,waist:76},
-      {label:"M",uk:"38",us:"M",eu:"48",chest:96,waist:82},
-      {label:"L",uk:"40",us:"L",eu:"50",chest:102,waist:88},
-      {label:"XL",uk:"42",us:"XL",eu:"52",chest:108,waist:94},
-      {label:"XXL",uk:"44",us:"XXL",eu:"54",chest:115,waist:101},
-      {label:"3XL",uk:"46",us:"3XL",eu:"56",chest:122,waist:108},
+      {label:"XS",chest:79.5,waist:71.5,rng:{chest:[77,82],waist:[69,74]}},
+      {label:"S",chest:89.5,waist:78.5,rng:{chest:[87,92],waist:[76,81]}},
+      {label:"M",chest:99.5,waist:86.5,rng:{chest:[97,102],waist:[84,89]}},
+      {label:"L",chest:109.5,waist:94,rng:{chest:[107,112],waist:[91,97]}},
+      {label:"XL",chest:119.5,waist:101.5,rng:{chest:[117,122],waist:[99,104]}},
+      {label:"XXL",chest:129.5,waist:109.5,rng:{chest:[127,132],waist:[107,112]}},
+      {label:"XXXL",chest:139.5,waist:117.5,rng:{chest:[137,142],waist:[115,120]}},
+      {label:"XXXXL",chest:149.5,rng:{chest:[147,152]}},
     ],
   },
   {
@@ -4883,6 +4895,7 @@ const MEN_BRANDS = [
     sources:[{label:"Official size guide",url:"https://www.truereligion.com/pages/size-guide",checked:"2026-03"}],
     notes:"American premium denim brand known for bold horseshoe stitching. Waist inch sizing — runs true but cut slightly narrow in the thigh (US slim denim proportions). The straight and relaxed fits are more forgiving. A popular secondhand brand — signature pieces are easy to spot and hold their value.",
     fit:"True to waist inch — slim thigh in most cuts", inconsistencyWarning:true, confidence:81,
+    auditFlag:"Not yet verified: True Religion's website shows a 'Press & Hold' bot check on every page, including its size guide (Dec 2026), which our checks don't complete. Figures are from an older, unconfirmed source.", verifiedBy:"unverified",
     sizes:[
       {label:"W28",uk:"28",us:"28",eu:"38",chest:null,waist:71},
       {label:"W30",uk:"30",us:"30",eu:"40",chest:null,waist:76},
@@ -5028,18 +5041,20 @@ const MEN_BRANDS = [
     ],
   },
   {
-    id:"umbro-m", name:"Umbro", origin:"UK", tier:"sports", lastVerified:"2026-03", chartYear:"2026",
-    sources:[{label:"Official size guide",url:"https://www.umbro.com/en-gb/size-guide",checked:"2026-03"}],
+    id:"umbro-m", name:"Umbro", origin:"UK", tier:"sports", lastVerified:"2026-12", chartYear:"2026",
+    sources:[{label:"Official Umbro UK store size guide (umbro.co.uk, \"Official Umbro Store\"): MEN → \"Chest: Tops & Suit\" and \"Waist: Trousers & Shorts\", Cms column (Inches kept in _in)",url:"https://www.umbro.co.uk/customer-care/size-guides",checked:"2026-12"}],
     notes:"British football heritage brand founded in Manchester in 1924. UK sizing — regular to generous sportswear fit. Football kits and training gear are popular secondhand; vintage and retro pieces especially sought after. Double diamond logo pieces from the 90s command premium prices.",
     fit:"True to UK — regular sportswear fit", inconsistencyWarning:false, confidence:73,
+    verifiedBy:"official-page",
     sizes:[
-      {label:"S",uk:"36",us:"S",eu:"46",chest:88,waist:73},
-      {label:"M",uk:"38",us:"M",eu:"48",chest:94,waist:79},
-      {label:"L",uk:"40",us:"L",eu:"50",chest:100,waist:85},
-      {label:"XL",uk:"42",us:"XL",eu:"52",chest:106,waist:91},
-      {label:"XXL",uk:"44",us:"XXL",eu:"54",chest:112,waist:97},
-      {label:"3XL",uk:"46",us:"3XL",eu:"56",chest:118,waist:103},
-],
+      {label:"S",chest:91.5,waist:78.5,rng:{chest:[89,94],waist:[76,81]}},
+      {label:"M",chest:99.5,waist:83.5,rng:{chest:[97,102],waist:[81,86]}},
+      {label:"L",chest:106.5,waist:89,rng:{chest:[104,109],waist:[86,92]}},
+      {label:"XL",chest:114.5,waist:94.5,rng:{chest:[112,117],waist:[92,97]}},
+      {label:"XXL",chest:121.5,waist:99.5,rng:{chest:[119,124],waist:[97,102]}},
+      {label:"3XL",chest:129.5,waist:104.5,rng:{chest:[127,132],waist:[102,107]}},
+      {label:"4XL",chest:137.5,waist:109.5,rng:{chest:[135,140],waist:[107,112]}},
+    ],
   },
   {
     id:"speedo-m", name:"Speedo (Men)", origin:"AU", tier:"sports", lastVerified:"2026-03", chartYear:"2026",
@@ -5434,6 +5449,7 @@ const MEN_BRANDS = [
     sources:[{label:"ASOS size guide — Topman now at ASOS",url:"https://www.asos.com/topman/",checked:"2026-03"}],
     notes:"Iconic British menswear brand now sold exclusively through ASOS. Slim contemporary fit — cut narrow through chest and shoulders. Heavily traded secondhand.",
     fit:"Slim contemporary cut — check chest measurement", inconsistencyWarning:true, confidence:81,
+    auditFlag:"Unverified: Topman (sold on topshop.com, run by ASOS) has no general size guide (Dec 2026), and its product-page body charts disagree with each other (a knitted jumper gives XS 83–88 / M 97–102 cm chest, a classic-fit tee gives XS 91 / M 102 cm), chest only. These figures can't be confirmed, so check the size guide on the item you're looking at.", verifiedBy:"unverified",
     sizes:[
       {label:"XS",uk:"34",us:"XS",eu:"44",chest:84,waist:70},
       {label:"S",uk:"36",us:"S",eu:"46",chest:90,waist:76},
@@ -5833,6 +5849,7 @@ const MEN_BRANDS = [
     sources:[{label:"Official size guide",url:"https://www.supremenewyork.com/size-guide",checked:"2026-03"}],
     notes:"New York skate and streetwear brand. US sizing — boxy oversized fit for tees and hoodies. Size down one for standard fit. Among the most traded streetwear brands secondhand; box logo tees appreciate in value.",
     fit:"Boxy oversized — size down one for standard fit", inconsistencyWarning:true, confidence:82,
+    auditFlag:"No official body chart: Supreme's UK sizing page (uk.supreme.com/pages/sizing, Dec 2026) lists garment measurements for each season's items only (body length, chest width across, sleeve), in inches, with no body chest or waist sizes. These figures are unverified, so check the item's own measurements on the listing.", verifiedBy:"unverified",
     sizes:[
       {label:"S",uk:"35",us:"S",eu:"45",chest:94,waist:80},
       {label:"M",uk:"37",us:"M",eu:"47",chest:100,waist:86},
@@ -12912,6 +12929,7 @@ function MeasureGuideModal({ gender, onClose }) {
 
 // ─── ABOUT MODAL ─────────────────────────────────────────────────────────────
 const CHANGELOG = [
+  ["v1.6.6","2026-12-14","Data audit, batch 42: Timberland, Tu at Sainsbury's, Umbro and Under Armour men's charts re-checked against the brands' own size guides and corrected (e.g. Timberland M is a 99–104 cm chest and 81–86 cm waist, not 94/80, and now runs XXS–3XL; Tu M is a 97–102 cm chest and 84–89 cm waist, not 96/82; Umbro M is a 97–102 cm chest, not 94, and now runs to 4XL; Under Armour now comes from Under Armour UK itself rather than a stockist, M a 96.5–101.6 cm chest, not 99, and runs XS–5XL). Flagged as unverified: Supreme (its sizing page gives garment measurements only), Topman (both entries; its product size guides disagree with each other) and True Religion (its site is behind a bot check)."],
   ["v1.6.5","2026-12-13","Data audit, batch 41: Stone Island (both entries), Stüssy and Sunspel (both entries) men's charts re-checked against the brands' own size guides and corrected (e.g. Stone Island M is a 92–97 cm chest and 77–88 cm waist (UK 36–38), not 98/83, and now runs XS–3XL; Stüssy M is a 112–117 cm chest and 76–78 cm waist (UK 40), not 98/84; Sunspel M is a 99–101.6 cm chest, not 97–98, with hips added and sizes XXS–XXXL). Stan Ray and Suitsupply flagged: they publish only garment measurements, not body charts. Speedo skipped (site didn't load) and will be retried."],
   ["v1.6.4","2026-12-12","Data audit, batch 40: Rohan, Scotch & Soda and Selected Homme men's charts re-checked against the brands' own size guides and corrected (e.g. Rohan M is a 99–104 cm chest and 86–91 cm waist, not 100/86, and runs S–XXL; Scotch & Soda M is a 98 cm chest, not 96, with hips added, and its men's chart starts at S; Selected Homme XL is a 106 cm chest, not 108, with XXXL added). Represent (both entries) and SoulCal are marked unverified (garment measurements or a generic multi-brand guide only), as are Salomon (site blocked by a bot check) and Sandro (its men's measurements print no size headings). Conversions not printed by a brand were removed."],
   ["v1.6.3","2026-12-11","Data audit, batch 39: Puma, Quiksilver, Rab, Rains, Rapanui, Rapha, Regatta and Reigning Champ men's charts re-checked against the brands' own size guides and corrected (e.g. Rapha M is a 100 cm chest, not 92, with hips added; Rab M is a 102 cm chest, not 96, and now runs XXS–3XL; Regatta now comes from Regatta itself rather than a stockist, M a 99–101.5 cm chest, and runs XXS–6XL; Rains now uses its own XS–XL unisex sizes with chest and hip instead of the old XS/S–XL/XXL rows; Puma M is a 97–104 cm chest, not 96, and now runs XXS–4XL with hips; Rapanui XL is a 46 in (116.8 cm) chest, not 108 cm, and now runs to 5XL; Quiksilver M is 99–103 cm, not 100, with XXXL added; Reigning Champ M is a 39–41 in (99.1–104.1 cm) chest, not 97 cm). Waist was removed where the brand doesn't publish it (Rains, Reigning Champ)."],

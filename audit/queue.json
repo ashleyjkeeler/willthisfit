@@ -3526,7 +3526,9 @@
   "priority": 2,
   "stored_source": "supremenewyork.com",
   "lastVerified": "2026-03",
-  "status": "todo"
+  "status": "flagged",
+  "note": "flagged: uk.supreme.com/pages/sizing (stored /size-guide redirects to the shop) lists per-item garment measurements only (chest width across, length, sleeve, inches); no body chart. Numbers unchanged.",
+  "checked": "2026-12-14"
  },
  {
   "id": "timberland-m",
@@ -3535,7 +3537,9 @@
   "priority": 2,
   "stored_source": "timberland.co.uk",
   "lastVerified": "2026-02",
-  "status": "todo"
+  "status": "verified",
+  "note": "verified: timberland.com/en-gb/customer-care/size-chart, Men → Clothing → Men's Tops, body chest/waist XXS-3XL (cm + in)",
+  "checked": "2026-12-14"
  },
  {
   "id": "topman-asos-m",
@@ -3544,7 +3548,9 @@
   "priority": 2,
   "stored_source": "asos.com",
   "lastVerified": "2026-03",
-  "status": "todo"
+  "status": "flagged",
+  "note": "flagged: topman.com redirects to topshop.com/gb/topman (ASOS); no general guide, and product Size Guides disagree (jumper XS 83-88/M 97-102 cm chest vs classic tee XS 91/M 102). Numbers unchanged.",
+  "checked": "2026-12-14"
  },
  {
   "id": "topman-m",
@@ -3553,7 +3559,9 @@
   "priority": 2,
   "stored_source": "asos.com",
   "lastVerified": "2026-03",
-  "status": "todo"
+  "status": "flagged",
+  "note": "flagged: as topman-asos-m (duplicate entry). Numbers unchanged.",
+  "checked": "2026-12-14"
  },
  {
   "id": "truereligi-m",
@@ -3562,7 +3570,9 @@
   "priority": 2,
   "stored_source": "truereligion.com",
   "lastVerified": "2026-03",
-  "status": "todo"
+  "status": "flagged",
+  "note": "flagged: truereligion.com shows a 'Press & Hold' bot check on every page incl. /pages/size-guide (not completed); truereligion.eu is a parked domain for sale. Numbers unchanged.",
+  "checked": "2026-12-14"
  },
  {
   "id": "tuatains-m",
@@ -3571,7 +3581,9 @@
   "priority": 2,
   "stored_source": "tuclothing.sainsburys.co.uk",
   "lastVerified": "2026-03",
-  "status": "todo"
+  "status": "verified",
+  "note": "verified: Tu product-page Size guide 'Men's Full Body' XS-XXXXL chest/waist (unit not printed; cm), same on two products",
+  "checked": "2026-12-14"
  },
  {
   "id": "umbro-m",
@@ -3580,7 +3592,9 @@
   "priority": 2,
   "stored_source": "umbro.com",
   "lastVerified": "2026-03",
-  "status": "todo"
+  "status": "verified",
+  "note": "verified: umbro.co.uk/customer-care/size-guides MEN chest (Tops & Suit) and waist (Trousers & Shorts) S-4XL, cm + in; umbro.com is editorial only",
+  "checked": "2026-12-14"
  },
  {
   "id": "underarmour-m",
@@ -3589,7 +3603,9 @@
   "priority": 2,
   "stored_source": "moresports.com",
   "lastVerified": "2026-01",
-  "status": "todo"
+  "status": "verified",
+  "note": "verified: underarmour.co.uk/en-gb/t/size-guide/mens-tops/ body chest/waist XS-5XL, Centimetres + Inches",
+  "checked": "2026-12-14"
  },
  {
   "id": "universalworks-m",

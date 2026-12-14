@@ -1,0 +1,102 @@
+{
+ "id": "tuatains-m",
+ "checked": "2026-12",
+ "chartYear": "2026",
+ "sources": [
+  {
+   "label": "Official Tu product-page Size guide → \"Men's Full Body\" (Alpha Size, chest/waist; \"measure your body\"); identical on the Supima Cotton Crew Neck T-Shirt and the Relaxed Fit Crew Neck T-Shirts 5-Pack",
+   "url": "https://tuclothing.sainsburys.co.uk/product/tuc148576399"
+  },
+  {
+   "label": "Same Men's Full Body chart on a second Tu product",
+   "url": "https://tuclothing.sainsburys.co.uk/product/tuc149080264"
+  }
+ ],
+ "rows": [
+  {
+   "label": "XS",
+   "chest": [
+    77,
+    82
+   ],
+   "waist": [
+    69,
+    74
+   ]
+  },
+  {
+   "label": "S",
+   "chest": [
+    87,
+    92
+   ],
+   "waist": [
+    76,
+    81
+   ]
+  },
+  {
+   "label": "M",
+   "chest": [
+    97,
+    102
+   ],
+   "waist": [
+    84,
+    89
+   ]
+  },
+  {
+   "label": "L",
+   "chest": [
+    107,
+    112
+   ],
+   "waist": [
+    91,
+    97
+   ]
+  },
+  {
+   "label": "XL",
+   "chest": [
+    117,
+    122
+   ],
+   "waist": [
+    99,
+    104
+   ]
+  },
+  {
+   "label": "XXL",
+   "chest": [
+    127,
+    132
+   ],
+   "waist": [
+    107,
+    112
+   ]
+  },
+  {
+   "label": "XXXL",
+   "chest": [
+    137,
+    142
+   ],
+   "waist": [
+    115,
+    120
+   ]
+  },
+  {
+   "label": "XXXXL",
+   "chest": [
+    147,
+    152
+   ]
+  }
+ ],
+ "audit": "Stored /size-guide 404s; the guide is the product-page 'Size guide' panel ('Men's Full Body', 'measure your body as follows'). The panel prints no unit; values stored as cm because they are only plausible as cm (M chest 97-102, inside leg 74-91). Old single values: S 90/76 -> chest 87-92/waist 76-81; M 96/82 -> 97-102/84-89; L 102/88 -> 107-112/91-97; XL 108/94 -> 117-122/99-104; XXL 115/101 -> 127-132/107-112; 3XL 122/108 -> XXXL 137-142/115-120. XS and XXXXL (chest only; waist cell blank) added. UK/US/EU removed (not printed). Shirt collar chart not stored."
+}
