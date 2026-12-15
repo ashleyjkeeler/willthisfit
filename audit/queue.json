@@ -3614,7 +3614,9 @@
   "priority": 2,
   "stored_source": "universalworks.co.uk",
   "lastVerified": "2026-03",
-  "status": "todo"
+  "status": "flagged",
+  "note": "flagged: universalworks.com FAQ says product Size Guides are garment measurements; shirt checked lists chest width, length, sleeve, shoulders only. No body chart. Numbers unchanged.",
+  "checked": "2026-12-15"
  },
  {
   "id": "vans-m",
@@ -3623,7 +3625,9 @@
   "priority": 2,
   "stored_source": "vans.co.uk",
   "lastVerified": "2026-02",
-  "status": "todo"
+  "status": "verified",
+  "note": "verified: vans.com/en-gb/help/size-charts Men Tops (chest/hip) + Men Bottoms letter sizes (waist), XS-XXL, cm + in",
+  "checked": "2026-12-15"
  },
  {
   "id": "viviennewestwood-luxury-m",
@@ -3632,7 +3636,9 @@
   "priority": 2,
   "stored_source": "viviennewestwood.com",
   "lastVerified": "2026-03",
-  "status": "todo"
+  "status": "flagged",
+  "note": "flagged: no general guide (/size-guide 404s); product size guides give UK/US/EU conversions plus figures that differ by garment type (EU 48/M chest 103 jacket, 106 tee, 115 shirt, 120 sweatshirt). No body chart. Numbers unchanged.",
+  "checked": "2026-12-15"
  },
  {
   "id": "waxlondon-m",
@@ -3641,7 +3647,9 @@
   "priority": 2,
   "stored_source": "waxlondon.com",
   "lastVerified": "2026-03",
-  "status": "todo"
+  "status": "flagged",
+  "note": "flagged: /pages/size-guide 404s; product Size Guide is 'Product Measurements' (garment chest width, shoulder, sleeve, length). No body chart found. Numbers unchanged.",
+  "checked": "2026-12-15"
  },
  {
   "id": "weirdfish-coastal-m",
@@ -3650,7 +3658,9 @@
   "priority": 2,
   "stored_source": "weirdfish.co.uk",
   "lastVerified": "2026-03",
-  "status": "todo"
+  "status": "verified",
+  "note": "verified: weirdfish.co.uk/info/sizing-info Men's Clothing S-5XL chest/waist (in/cm), same chart on two product pages",
+  "checked": "2026-12-15"
  },
  {
   "id": "woolrich-m",
@@ -3659,7 +3669,9 @@
   "priority": 2,
   "stored_source": "woolrich.eu",
   "lastVerified": "2026-03",
-  "status": "todo"
+  "status": "verified",
+  "note": "verified: woolrich.com/gb/en/size-chart-men.html Outerwear & Clothing, body chest/waist/hips XXS-4XL, cm + in",
+  "checked": "2026-12-15"
  },
  {
   "id": "woolrich-arctic-m",
@@ -3668,7 +3680,9 @@
   "priority": 2,
   "stored_source": "eu.woolrich.com",
   "lastVerified": "2026-03",
-  "status": "todo"
+  "status": "verified",
+  "note": "verified: Arctic Parka product Size guide, Body measurements XS-4XL, matches the general men's chart",
+  "checked": "2026-12-15"
  },
  {
   "id": "wrangler-m",
@@ -3677,7 +3691,9 @@
   "priority": 2,
   "stored_source": "wrangler.co.uk",
   "lastVerified": "2026-02",
-  "status": "todo"
+  "status": "verified",
+  "note": "verified: eu.wrangler.com/uk-en/size-charts.html Men > Tops & Jackets body chart XS-6XL, cm",
+  "checked": "2026-12-15"
  },
  {
   "id": "accessorize-k",

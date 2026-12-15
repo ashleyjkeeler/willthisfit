@@ -1,0 +1,86 @@
+{
+ "id": "weirdfish-coastal-m",
+ "checked": "2026-12",
+ "chartYear": "2026",
+ "sources": [
+  {
+   "label": "Official Weird Fish Sizing Guide (Men's Clothing: chest/waist, in/cm)",
+   "url": "https://www.weirdfish.co.uk/info/sizing-info"
+  }
+ ],
+ "rows": [
+  {
+   "label": "S",
+   "chest": 94,
+   "waist": 81,
+   "_in": {
+    "chest": "37",
+    "waist": "32"
+   }
+  },
+  {
+   "label": "M",
+   "chest": 101,
+   "waist": 89,
+   "_in": {
+    "chest": "40",
+    "waist": "35"
+   }
+  },
+  {
+   "label": "L",
+   "chest": 109,
+   "waist": 96,
+   "_in": {
+    "chest": "43",
+    "waist": "38"
+   }
+  },
+  {
+   "label": "XL",
+   "chest": 117,
+   "waist": 104,
+   "_in": {
+    "chest": "46",
+    "waist": "41"
+   }
+  },
+  {
+   "label": "2XL",
+   "chest": 124,
+   "waist": 112,
+   "_in": {
+    "chest": "49",
+    "waist": "44"
+   }
+  },
+  {
+   "label": "3XL",
+   "chest": 132,
+   "waist": 119,
+   "_in": {
+    "chest": "52",
+    "waist": "47"
+   }
+  },
+  {
+   "label": "4XL",
+   "chest": 140,
+   "waist": 127,
+   "_in": {
+    "chest": "55",
+    "waist": "50"
+   }
+  },
+  {
+   "label": "5XL",
+   "chest": 147,
+   "waist": 135,
+   "_in": {
+    "chest": "58",
+    "waist": "53"
+   }
+  }
+ ],
+ "audit": "Old /pages/size-guide 404s; guide is /info/sizing-info. Men's Clothing chart prints inches and cm per cell (printed cm used). Same chest/waist in the product-page Size Guide on a fleece and a shirt. Old: S 94/80 -> 94/81; M 100/86 -> 101/89; L 106/92 -> 109/96; XL 112/98 -> 117/104; XXL 118/104 -> 2XL 124/112. XS removed (not printed); 3XL-5XL added. UK/US/EU removed (not printed). Length column and Men's Trousers chart not stored. The guide doesn't say 'body' in words."
+}
