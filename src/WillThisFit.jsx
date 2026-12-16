@@ -47,7 +47,7 @@ const CONFIG = {
   DEMO_MODE: false,
 };
 const GOOGLE_READY = /\.apps\.googleusercontent\.com$/.test(CONFIG.GOOGLE_CLIENT_ID);
-export const APP_VERSION = "v1.6.7";
+export const APP_VERSION = "v1.6.8";
 
 // ─── URL AUDIT REPORT (2026-03) ─────────────────────────────────────────────
 // Systematic review of all size chart source URLs. Network fetch not possible
@@ -6385,22 +6385,28 @@ const KIDS_BRANDS = [
     ],
   },
   {
-    id:"adidas-k", name:"Adidas (Kids)", origin:"DE", tier:"sports", lastVerified:"2026-03", chartYear:"2025",
-    sources:[{label:"Official size guide (adidas.co.uk)",url:"https://www.adidas.co.uk/help/size_charts/kids-clothing",checked:"2026-03"}],
+    id:"adidas-k", name:"Adidas (Kids)", origin:"DE", tier:"sports", lastVerified:"2026-12", chartYear:"2026",
+    sources:[{label:"Official adidas UK size chart (Kids Clothing: babies & toddlers, children, youth & teens), cm",url:"https://www.adidas.co.uk/help/size_charts/kids-clothing",checked:"2026-12"}],
     notes:"EU label sizes (104=3-4y, 116=5-6y, 128=7-8y, etc.). Athletic cut — slimmer through chest than UK standard. Performance items are especially fitted; jersey and training wear more relaxed. Height measurement recommended over age.",
     fit:"Athletic slim — size UP for older kids vs UK age", inconsistencyWarning:true, confidence:88,
+    verifiedBy:"official-page",
     sizes:[
-      {label:"2–3y",uk:"2–3",eu:"86–98",us:"2–3T",height:"92–98",chest:52,waist:53},
-      {label:"3–4y (104)",uk:"3–4",eu:"98–104",us:"3–4",height:"98–104",chest:56,waist:53},
-      {label:"4–5y (110)",uk:"4–5",eu:"104–110",us:"4–5",height:"104–110",chest:58,waist:55},
-      {label:"5–6y (116)",uk:"5–6",eu:"110–116",us:"5–6",height:"110–116",chest:61,waist:56},
-      {label:"6–7y (122)",uk:"6–7",eu:"116–122",us:"6–7",height:"116–122",chest:62,waist:57},
-      {label:"7–8y (128)",uk:"7–8",eu:"122–128",us:"7–8",height:"122–128",chest:64,waist:58},
-      {label:"9–10y (140)",uk:"9–10",eu:"134–140",us:"9–10",height:"128–140",chest:71,waist:64},
-      {label:"11–12y (152)",uk:"11–12",eu:"146–152",us:"11–12",height:"140–152",chest:78,waist:69},
-      {label:"13–14y (164)",uk:"13–14",eu:"158–164",us:"13–14",height:"152–164",chest:86,waist:72},
-      {label:"15–16y (176)",uk:"15–16",eu:"170–176",us:"15–16",height:"164–176",chest:91,waist:76},
-],
+      {label:"1–2y (92)",chest:52.5,waist:50.5,hips:53,height:89.5,inseam:38,rng:{height:[87,92]}},
+      {label:"2–3y (98)",chest:54.5,waist:52.5,hips:56,height:95.5,inseam:41,rng:{height:[93,98]}},
+      {label:"3–4y (104)",chest:56,waist:54.5,hips:60,height:101.5,inseam:45.5,rng:{height:[99,104]}},
+      {label:"4–5y (110)",chest:58,waist:55,hips:62,height:107.5,inseam:49.5,rng:{height:[105,110]}},
+      {label:"5–6y (116)",chest:60.5,waist:56,hips:64,height:113.5,inseam:52,rng:{height:[111,116]}},
+      {label:"6–7y (122)",chest:63,waist:57,hips:66,height:119.5,inseam:56,rng:{height:[117,122]}},
+      {label:"7–8y (128)",chest:64,waist:59,hips:68,height:125.5,inseam:59.5,rng:{height:[123,128]}},
+      {label:"8–9y (134)",chest:67.5,waist:61.5,hips:71,height:131.5,inseam:62,rng:{height:[129,134]}},
+      {label:"9–10y (140)",chest:71,waist:63.5,hips:74.5,height:137.5,inseam:65,rng:{height:[135,140]}},
+      {label:"10–11y (146)",chest:74.5,waist:66,hips:77.5,height:143.5,inseam:68,rng:{height:[141,146]}},
+      {label:"11–12y (152)",chest:78,waist:68,hips:81,height:149.5,inseam:70.5,rng:{height:[147,152]}},
+      {label:"12–13y (158)",chest:82,waist:70.5,hips:85,height:155.5,inseam:73.5,rng:{height:[153,158]}},
+      {label:"13–14y (164)",chest:86,waist:73,hips:89,height:161.5,inseam:76.5,rng:{height:[159,164]}},
+      {label:"14–15y (170)",chest:89,waist:74.5,hips:91.5,height:167.5,inseam:79,rng:{height:[165,170]}},
+      {label:"15–16y (176)",chest:91.5,waist:76.5,hips:94,height:173.5,inseam:82,rng:{height:[171,176]}},
+    ],
   },
   {
     id:"gap-k", name:"Gap Kids", origin:"US", tier:"mid", lastVerified:"2026-02",
@@ -6727,6 +6733,7 @@ const KIDS_BRANDS = [
     sources:[{label:"Official size guide",url:"https://www.berghaus.com/en-gb/customer-service/size-guide",checked:"2026-03"}],
     notes:"British outdoor brand with a solid kids' range. UK sizing, generous outdoor fit for layering. Waterproof jackets especially popular for UK weather. Sizes run true to UK age — excellent for active children and second-hand buyers.",
     fit:"True to UK age — generous outdoor fit for layering", inconsistencyWarning:false, confidence:82,
+    auditFlag:"No official chart: Berghaus's size guides (Dec 2026) cover men's and women's only, and no kids' clothing was found on its site. These figures are unverified.", verifiedBy:"unverified",
     sizes:[
       {label:"3–4y",uk:"3–4",eu:"98–104",us:"3–4",height:"92–104",chest:56,waist:53},
       {label:"5–6y",uk:"5–6",eu:"110–116",us:"5–6",height:"104–116",chest:61,waist:55},
@@ -7138,6 +7145,7 @@ const KIDS_BRANDS = [
     sources:[{label:"ASOS size guide",url:"https://www.asos.com/bluezoo/",checked:"2026-03"}],
     notes:"Debenhams' own-brand kids' label, now available via ASOS and other retailers. UK age sizing, regular comfortable fit. Fun animal and character prints. Good value and consistent sizing — reliable for second-hand buying.",
     fit:"Regular UK sizing — true to age", inconsistencyWarning:false, confidence:78,
+    auditFlag:"No official chart: Bluezoo was Debenhams' own kids' label, but debenhams.com (Dec 2026) no longer lists it or a Bluezoo size guide. These figures came from a retailer page and are unverified.", verifiedBy:"unverified",
     sizes:[
       {label:"3–6m",uk:"3–6m",eu:"62–68",us:"3–6m",height:"59–68",chest:43,waist:43},
       {label:"6–12m",uk:"6–12m",eu:"68–80",us:"6–12m",height:"65–80",chest:46,waist:46},
@@ -7440,6 +7448,7 @@ const KIDS_BRANDS = [
     sources:[{label:"Official size guide",url:"https://bobochoses.com/pages/size-guide",checked:"2026-03"}],
     notes:"Barcelona-based sustainable kids brand with artsy prints and organic cotton. Sizing is age-based but runs slightly large — relaxed silhouettes with room to grow. Popular on Vinted and Depop. Check measurements carefully as styles vary season to season.",
     fit:"Slightly relaxed — true to age or go down ½ age if slim build", inconsistencyWarning:false, confidence:82,
+    auditFlag:"No official body chart: Bobo Choses' size guides (Dec 2026) give garments measured flat, different for each product (e.g. one 4–5Y T-shirt is 40 cm across the chest, another 39 cm), not body sizes. These figures are unverified, so check the item's own measurements on the listing.", verifiedBy:"unverified",
     sizes:[
       {label:"2–3y",uk:"2–3",eu:"98",us:"3T",height:"92–98",chest:54,waist:51},
       {label:"4–5y",uk:"4–5",eu:"110",us:"5",height:"104–110",chest:58,waist:53},
@@ -7526,18 +7535,25 @@ const KIDS_BRANDS = [
     ],
   },
   {
-    id:"armanikids-k", name:"Armani Junior", origin:"IT", tier:"premium", lastVerified:"2026-03", chartYear:"2026",
-    sources:[{label:"Official size guide",url:"https://www.armani.com/en-gb/emporio-armani/kids/size-guide",checked:"2026-03"}],
+    id:"armanikids-k", name:"Armani Junior", origin:"IT", tier:"premium", lastVerified:"2026-12", chartYear:"2026",
+    sources:[{label:"Official Emporio Armani UK kids' size guide (product page → Size Guide → Measurements, cm; Size conversion), 4–16 years",url:"https://www.armani.com/en-gb/emporio-armani/polo-shirt-in-heavy-cotton-jersey-with-striped-ribbed-trims-cod-EB001381-AF13715-UB118/",checked:"2026-12"}],
     notes:"Italian luxury kids brand with a sophisticated, slim-fit aesthetic. EU age sizing follows Italian proportions — slightly slim in the body. Excellent secondhand investment as quality and brand recognition hold value well on resale platforms.",
     fit:"Slim Italian cut — size up one if average UK build", inconsistencyWarning:true, confidence:78,
+    verifiedBy:"official-page",
     sizes:[
-      {label:"3y",uk:"3",eu:"98",us:"3T",height:"96–100",chest:53,waist:51},
-      {label:"4y",uk:"4",eu:"104",us:"4T",height:"102–106",chest:56,waist:52},
-      {label:"6y",uk:"6",eu:"116",us:"6",height:"114–118",chest:60,waist:54},
-      {label:"8y",uk:"8",eu:"128",us:"8",height:"126–130",chest:65,waist:57},
-      {label:"10y",uk:"10",eu:"140",us:"10",height:"138–142",chest:70,waist:60},
-      {label:"12y",uk:"12",eu:"152",us:"12",height:"150–154",chest:76,waist:63},
-      {label:"14y",uk:"14",eu:"164",us:"14",height:"162–166",chest:82,waist:66},
+      {label:"4A",uk:"4Y",us:"4Y",eu:"4Y",chest:57,waist:55,hips:62,height:106},
+      {label:"5A",uk:"5Y",us:"5Y",eu:"5Y",chest:59,waist:56,hips:64,height:112},
+      {label:"6A",uk:"6Y",us:"6Y",eu:"6Y",chest:61,waist:57,hips:66,height:118},
+      {label:"7A",uk:"7Y",us:"7Y",eu:"7Y",chest:63,waist:58,hips:68,height:124},
+      {label:"8A",uk:"8Y",us:"8Y",eu:"8Y",chest:65,waist:59,hips:70,height:130},
+      {label:"9A",uk:"9Y",us:"9Y",eu:"9Y",chest:68,waist:61.2,hips:73,height:136},
+      {label:"10A",uk:"10Y",us:"10Y",eu:"10Y",chest:71,waist:63.4,hips:73,height:142},
+      {label:"11A",uk:"11Y",us:"11Y",eu:"11Y",chest:74,waist:65.6,hips:79,height:148},
+      {label:"12A",uk:"12Y",us:"12Y",eu:"12Y",chest:77,waist:67.8,hips:82,height:154},
+      {label:"13A",uk:"13Y",us:"13Y",eu:"13Y",chest:80,waist:69.8,hips:85,height:160},
+      {label:"14A",uk:"14Y",us:"14Y",eu:"14Y",chest:83,waist:69.8,hips:88,height:166},
+      {label:"15A",uk:"15Y",us:"15Y",eu:"15Y",chest:86,waist:73.8,hips:91,height:171},
+      {label:"16A",uk:"16Y",us:"16Y",eu:"16Y",chest:89,waist:75.8,hips:94,height:176},
     ],
   },
   {
@@ -7741,6 +7757,7 @@ const KIDS_BRANDS = [
     sources:[{label:"Official size guide",url:"https://www.asics.com/gb/en-gb/mk/size-guide",checked:"2026-03"}],
     notes:"Japanese sports brand with a strong kids range, especially running and PE kits. EU/UK sizing by height. Running tights and performance tops run slim — size up for leisure. Trainers run true to UK shoe size.",
     fit:"Performance wear runs slim — size up for comfort", inconsistencyWarning:true, confidence:81,
+    auditFlag:"No official chest or waist chart: ASICS UK's kids' clothing guide (Dec 2026) gives only an age and one height per size: 3XS = 1–2 yrs, 92 cm; 2XS = 3–4, 104; XS = 5–6, 116; S = 7–8, 128; M = 9–10, 140; L = 11–12, 152; XL = 13–14, 164. The chest, waist and height-range figures shown here are unverified.", verifiedBy:"unverified",
     sizes:[
       {label:"104 (4–5y)",uk:"4–5",eu:"104",us:"5",height:"100–110",chest:57,waist:52},
       {label:"116 (5–6y)",uk:"5–6",eu:"116",us:"6",height:"110–120",chest:61,waist:54},
@@ -8103,6 +8120,7 @@ const KIDS_BRANDS = [
     sources:[{label:"Official size guide",url:"https://www.aldi.co.uk/clothing",checked:"2026-03"}],
     notes:"Aldi's in-store kids brand. UK age sizing runs true to slightly generous. Special buy ranges appear infrequently. School uniform basics and seasonal ranges especially popular. Not often on secondhand as items sell for very little new.",
     fit:"True to UK age, occasional generous sizing", inconsistencyWarning:false, confidence:74,
+    auditFlag:"No official size chart: Aldi UK's website, help centre and product pages (Dec 2026) give only age sizes (e.g. 3/4 to 11/12 years) for children's clothing, with no body measurements. These figures are unverified.", verifiedBy:"unverified",
     sizes:[
       {label:"2–3y",uk:"2–3",eu:"92/98",us:"3T",height:"86–98",chest:53,waist:51},
       {label:"3–4y",uk:"3–4",eu:"98/104",us:"4T",height:"92–104",chest:56,waist:53},
@@ -8186,19 +8204,18 @@ const KIDS_BRANDS = [
 ],
   },
   {
-    id:"accessorize-k", name:"Accessorize (Kids)", origin:"UK", tier:"mid", lastVerified:"2026-03", chartYear:"2026",
-    sources:[{label:"Official size guide",url:"https://uk.monsoon.co.uk/size-guide.html",checked:"2026-03"}],
+    id:"accessorize-k", name:"Accessorize (Kids)", origin:"UK", tier:"mid", lastVerified:"2026-12", chartYear:"2026",
+    sources:[{label:"Official Accessorize UK size guide (Girls), cm",url:"https://www.accessorize.com/uk/size-guide.html?sizeGuideId=girls",checked:"2026-12"}],
     notes:"Monsoon's accessories and clothing sub-brand with a fun girls range. UK age sizing runs true. Party dresses and cardigans are popular secondhand finds — often worn just once for parties.",
     fit:"True to UK age", inconsistencyWarning:false, confidence:72,
+    verifiedBy:"official-page",
     sizes:[
-      {label:"3–4y",uk:"3–4",eu:"98–104",us:"3–4",height:"98–104",chest:55,waist:53},
-      {label:"4–5y",uk:"4–5",eu:"104–110",us:"4–5",height:"104–110",chest:57,waist:55},
-      {label:"5–6y",uk:"5–6",eu:"110–116",us:"5–6",height:"110–116",chest:60,waist:57},
-      {label:"6–7y",uk:"6–7",eu:"116–122",us:"6–7",height:"116–122",chest:63,waist:59},
-      {label:"7–8y",uk:"7–8",eu:"122–128",us:"7–8",height:"122–128",chest:66,waist:61},
-      {label:"8–9y",uk:"8–9",eu:"128–134",us:"8–9",height:"128–134",chest:70,waist:63},
-      {label:"9–10y",uk:"9–10",eu:"134–140",us:"9–10",height:"134–140",chest:74,waist:66},
-],
+      {label:"3–4y",chest:57,waist:54,hips:59.5,height:104},
+      {label:"5–6y",chest:61,waist:56.5,hips:65,height:116},
+      {label:"7–8y",chest:66,waist:59.5,hips:70.5,height:128},
+      {label:"9–10y",chest:72,waist:62,hips:74,height:140},
+      {label:"11–12y",chest:77,waist:63.5,hips:82.5,height:152},
+    ],
   },
   {
     id:"johnlewis2-k", name:"John Lewis (Baby 0–2y)", origin:"UK", tier:"mid", lastVerified:"2026-03", chartYear:"2026",
@@ -12949,6 +12966,7 @@ function MeasureGuideModal({ gender, onClose }) {
 
 // ─── ABOUT MODAL ─────────────────────────────────────────────────────────────
 const CHANGELOG = [
+  ["v1.6.8","2026-12-16","Data audit, batch 44 (kids' brands): Accessorize, adidas and Armani kids' charts re-checked against the brands' own size guides and corrected (e.g. Accessorize 9–10y is a 72 cm chest and 62 cm waist, not 74/66, and now uses its own 3–4y to 11–12y sizes; adidas 11–12y is for heights 147–152 cm, not 140–152, and now runs 1–2y to 15–16y with hips and inside leg; Armani 12A is a 77 cm chest and 67.8 cm waist, not 76/63, and now runs 4A–16A with hips). Flagged as unverified: Aldi, Berghaus and Bluezoo kids (no official kids' chart), ASICS kids (its guide gives age and height only) and Bobo Choses (garment measurements only)."],
   ["v1.6.7","2026-12-15","Data audit, batch 43: Vans, Weird Fish, Woolrich (both entries) and Wrangler men's charts re-checked against the brands' own size guides and corrected (e.g. Wrangler L is a 108 cm chest and 91.5 cm waist, not 103/88, and now runs XS–6XL; Weird Fish XL is a 117 cm chest and 104 cm waist, not 112/98, and now runs S–5XL; Woolrich M is a 91–97 cm chest and 80–86 cm waist, not 98/84, and now runs to 4XL; Vans L is a 104–112 cm chest, not 100). Flagged as unverified: Universal Works, Vivienne Westwood and Wax London (their size guides describe the garment, not the body)."],
   ["v1.6.6","2026-12-14","Data audit, batch 42: Timberland, Tu at Sainsbury's, Umbro and Under Armour men's charts re-checked against the brands' own size guides and corrected (e.g. Timberland M is a 99–104 cm chest and 81–86 cm waist, not 94/80, and now runs XXS–3XL; Tu M is a 97–102 cm chest and 84–89 cm waist, not 96/82; Umbro M is a 97–102 cm chest, not 94, and now runs to 4XL; Under Armour now comes from Under Armour UK itself rather than a stockist, M a 96.5–101.6 cm chest, not 99, and runs XS–5XL). Flagged as unverified: Supreme (its sizing page gives garment measurements only), Topman (both entries; its product size guides disagree with each other) and True Religion (its site is behind a bot check)."],
   ["v1.6.5","2026-12-13","Data audit, batch 41: Stone Island (both entries), Stüssy and Sunspel (both entries) men's charts re-checked against the brands' own size guides and corrected (e.g. Stone Island M is a 92–97 cm chest and 77–88 cm waist (UK 36–38), not 98/83, and now runs XS–3XL; Stüssy M is a 112–117 cm chest and 76–78 cm waist (UK 40), not 98/84; Sunspel M is a 99–101.6 cm chest, not 97–98, with hips added and sizes XXS–XXXL). Stan Ray and Suitsupply flagged: they publish only garment measurements, not body charts. Speedo skipped (site didn't load) and will be retried."],

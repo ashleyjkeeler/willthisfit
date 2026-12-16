@@ -1,0 +1,254 @@
+{
+ "id": "adidas-k",
+ "checked": "2026-12",
+ "chartYear": "2026",
+ "sources": [
+  {
+   "label": "Official adidas UK size chart (Kids Clothing: babies & toddlers, children, youth & teens), cm",
+   "url": "https://www.adidas.co.uk/help/size_charts/kids-clothing"
+  }
+ ],
+ "rows": [
+  {
+   "label": "1–2y (92)",
+   "height": [
+    87,
+    92
+   ],
+   "chest": 52.5,
+   "waist": 50.5,
+   "hips": 53,
+   "inseam": 38,
+   "_in": {
+    "chest": "20.5",
+    "waist": "20",
+    "hips": "21"
+   }
+  },
+  {
+   "label": "2–3y (98)",
+   "height": [
+    93,
+    98
+   ],
+   "chest": 54.5,
+   "waist": 52.5,
+   "hips": 56,
+   "inseam": 41,
+   "_in": {
+    "chest": "21.5",
+    "waist": "20",
+    "hips": "22"
+   }
+  },
+  {
+   "label": "3–4y (104)",
+   "height": [
+    99,
+    104
+   ],
+   "chest": 56,
+   "waist": 54.5,
+   "hips": 60,
+   "inseam": 45.5,
+   "_in": {
+    "chest": "22",
+    "waist": "21",
+    "hips": "23.5"
+   }
+  },
+  {
+   "label": "4–5y (110)",
+   "height": [
+    105,
+    110
+   ],
+   "chest": 58,
+   "waist": 55,
+   "hips": 62,
+   "inseam": 49.5,
+   "_in": {
+    "chest": "23",
+    "waist": "21.5",
+    "hips": "24.5"
+   }
+  },
+  {
+   "label": "5–6y (116)",
+   "height": [
+    111,
+    116
+   ],
+   "chest": 60.5,
+   "waist": 56,
+   "hips": 64,
+   "inseam": 52,
+   "_in": {
+    "chest": "24",
+    "waist": "22",
+    "hips": "25"
+   }
+  },
+  {
+   "label": "6–7y (122)",
+   "height": [
+    117,
+    122
+   ],
+   "chest": 63,
+   "waist": 57,
+   "hips": 66,
+   "inseam": 56,
+   "_in": {
+    "chest": "24.5",
+    "waist": "22.5",
+    "hips": "26"
+   }
+  },
+  {
+   "label": "7–8y (128)",
+   "height": [
+    123,
+    128
+   ],
+   "chest": 64,
+   "waist": 59,
+   "hips": 68,
+   "inseam": 59.5,
+   "_in": {
+    "chest": "25",
+    "waist": "23",
+    "hips": "27"
+   }
+  },
+  {
+   "label": "8–9y (134)",
+   "height": [
+    129,
+    134
+   ],
+   "chest": 67.5,
+   "waist": 61.5,
+   "hips": 71,
+   "inseam": 62,
+   "_in": {
+    "chest": "26.5",
+    "waist": "24",
+    "hips": "28"
+   }
+  },
+  {
+   "label": "9–10y (140)",
+   "height": [
+    135,
+    140
+   ],
+   "chest": 71,
+   "waist": 63.5,
+   "hips": 74.5,
+   "inseam": 65,
+   "_in": {
+    "chest": "28",
+    "waist": "25",
+    "hips": "29.5"
+   }
+  },
+  {
+   "label": "10–11y (146)",
+   "height": [
+    141,
+    146
+   ],
+   "chest": 74.5,
+   "waist": 66,
+   "hips": 77.5,
+   "inseam": 68,
+   "_in": {
+    "chest": "29.5",
+    "waist": "26",
+    "hips": "30.5"
+   }
+  },
+  {
+   "label": "11–12y (152)",
+   "height": [
+    147,
+    152
+   ],
+   "chest": 78,
+   "waist": 68,
+   "hips": 81,
+   "inseam": 70.5,
+   "_in": {
+    "chest": "30.5",
+    "waist": "27",
+    "hips": "32"
+   }
+  },
+  {
+   "label": "12–13y (158)",
+   "height": [
+    153,
+    158
+   ],
+   "chest": 82,
+   "waist": 70.5,
+   "hips": 85,
+   "inseam": 73.5,
+   "_in": {
+    "chest": "32.5",
+    "waist": "28",
+    "hips": "33.5"
+   }
+  },
+  {
+   "label": "13–14y (164)",
+   "height": [
+    159,
+    164
+   ],
+   "chest": 86,
+   "waist": 73,
+   "hips": 89,
+   "inseam": 76.5,
+   "_in": {
+    "chest": "34",
+    "waist": "28.5",
+    "hips": "35"
+   }
+  },
+  {
+   "label": "14–15y (170)",
+   "height": [
+    165,
+    170
+   ],
+   "chest": 89,
+   "waist": 74.5,
+   "hips": 91.5,
+   "inseam": 79,
+   "_in": {
+    "chest": "35",
+    "waist": "29.5",
+    "hips": "36"
+   }
+  },
+  {
+   "label": "15–16y (176)",
+   "height": [
+    171,
+    176
+   ],
+   "chest": 91.5,
+   "waist": 76.5,
+   "hips": 94,
+   "inseam": 82,
+   "_in": {
+    "chest": "36",
+    "waist": "30",
+    "hips": "37"
+   }
+  }
+ ],
+ "audit": "Same URL still works. cm tables read from the DOM (inches in _in). Product labels are printed as 'age | height number' (e.g. 3-4 years | 104). Heights were wrong from 9–10y up (two-size spans): 9–10y 128–140 → 135–140, 11–12y 140–152 → 147–152, 13–14y 152–164 → 159–164. 2–3y 52/53 → 54.5/52.5; 3–4y waist 53 → 54.5; 6–7y chest 62 → 63; 7–8y waist 58 → 59; 11–12y waist 69 → 68; 13–14y waist 72 → 73; 15–16y chest 91 → 91.5. 1–2y, 8–9y, 10–11y, 12–13y, 14–15y, hips and inseam added; UK/EU/US removed (not printed as such). Month sizes (0 months|56 to 12-18 months|86) are printed but left out: the app's age search reads months as years."
+}

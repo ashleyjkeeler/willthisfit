@@ -3702,7 +3702,9 @@
   "priority": 3,
   "stored_source": "uk.monsoon.co.uk",
   "lastVerified": "2026-03",
-  "status": "todo"
+  "status": "verified",
+  "note": "verified: accessorize.com/uk/size-guide.html Girls chart 3-4 to 11-12 yrs, cm",
+  "checked": "2026-12-16"
  },
  {
   "id": "adidas-k",
@@ -3711,7 +3713,9 @@
   "priority": 3,
   "stored_source": "adidas.co.uk",
   "lastVerified": "2026-03",
-  "status": "todo"
+  "status": "verified",
+  "note": "verified: adidas.co.uk kids clothing size chart, 1-2 to 15-16 years, cm (month sizes left out)",
+  "checked": "2026-12-16"
  },
  {
   "id": "aldi-k",
@@ -3720,7 +3724,9 @@
   "priority": 3,
   "stored_source": "aldi.co.uk",
   "lastVerified": "2026-03",
-  "status": "todo"
+  "status": "flagged",
+  "note": "flagged: no size chart on aldi.co.uk, age sizes only",
+  "checked": "2026-12-16"
  },
  {
   "id": "armanikids-k",
@@ -3729,7 +3735,9 @@
   "priority": 3,
   "stored_source": "armani.com",
   "lastVerified": "2026-03",
-  "status": "todo"
+  "status": "verified",
+  "note": "verified: Emporio Armani UK kids product size guide, 4A-16A, cm (first of two printed figures where two are given)",
+  "checked": "2026-12-16"
  },
  {
   "id": "asics-k",
@@ -3738,7 +3746,9 @@
   "priority": 3,
   "stored_source": "asics.com",
   "lastVerified": "2026-03",
-  "status": "todo"
+  "status": "flagged",
+  "note": "flagged: guide gives age and height only, no chest/waist",
+  "checked": "2026-12-16"
  },
  {
   "id": "berghaus-k",
@@ -3747,7 +3757,9 @@
   "priority": 3,
   "stored_source": "berghaus.com",
   "lastVerified": "2026-03",
-  "status": "todo"
+  "status": "flagged",
+  "note": "flagged: no kids guide or kids clothing on berghaus.com",
+  "checked": "2026-12-16"
  },
  {
   "id": "bluezoo-k",
@@ -3756,7 +3768,9 @@
   "priority": 3,
   "stored_source": "asos.com",
   "lastVerified": "2026-03",
-  "status": "todo"
+  "status": "flagged",
+  "note": "flagged: label no longer on debenhams.com",
+  "checked": "2026-12-16"
  },
  {
   "id": "bobochoses-k",
@@ -3765,7 +3779,9 @@
   "priority": 3,
   "stored_source": "bobochoses.com",
   "lastVerified": "2026-03",
-  "status": "todo"
+  "status": "flagged",
+  "note": "flagged: flat garment measurements only",
+  "checked": "2026-12-16"
  },
  {
   "id": "bobux-k",

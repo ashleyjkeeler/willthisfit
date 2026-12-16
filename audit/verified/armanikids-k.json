@@ -1,0 +1,209 @@
+{
+ "id": "armanikids-k",
+ "checked": "2026-12",
+ "chartYear": "2026",
+ "sources": [
+  {
+   "label": "Official Emporio Armani UK kids' size guide (product page → Size Guide → Measurements, cm; Size conversion), 4–16 years",
+   "url": "https://www.armani.com/en-gb/emporio-armani/polo-shirt-in-heavy-cotton-jersey-with-striped-ribbed-trims-cod-EB001381-AF13715-UB118/"
+  }
+ ],
+ "rows": [
+  {
+   "label": "4A",
+   "uk": "4Y",
+   "us": "4Y",
+   "eu": "4Y",
+   "height": 106,
+   "chest": 57,
+   "waist": 55,
+   "hips": 62,
+   "_in": {
+    "chest": "22.44",
+    "waist": "21.65",
+    "hips": "24.41"
+   }
+  },
+  {
+   "label": "5A",
+   "uk": "5Y",
+   "us": "5Y",
+   "eu": "5Y",
+   "height": 112,
+   "chest": 59,
+   "waist": 56,
+   "hips": 64,
+   "_in": {
+    "chest": "23.23",
+    "waist": "22.05",
+    "hips": "25.20"
+   }
+  },
+  {
+   "label": "6A",
+   "uk": "6Y",
+   "us": "6Y",
+   "eu": "6Y",
+   "height": 118,
+   "chest": 61,
+   "waist": 57,
+   "hips": 66,
+   "_in": {
+    "chest": "24.02",
+    "waist": "22.44",
+    "hips": "25.98"
+   }
+  },
+  {
+   "label": "7A",
+   "uk": "7Y",
+   "us": "7Y",
+   "eu": "7Y",
+   "height": 124,
+   "chest": 63,
+   "waist": 58,
+   "hips": 68,
+   "_in": {
+    "chest": "24.80",
+    "waist": "22.83",
+    "hips": "26.77"
+   }
+  },
+  {
+   "label": "8A",
+   "uk": "8Y",
+   "us": "8Y",
+   "eu": "8Y",
+   "height": 130,
+   "chest": 65,
+   "waist": 59,
+   "hips": 70,
+   "_in": {
+    "chest": "25.59",
+    "waist": "23.23",
+    "hips": "27.56"
+   }
+  },
+  {
+   "label": "9A",
+   "uk": "9Y",
+   "us": "9Y",
+   "eu": "9Y",
+   "height": 136,
+   "chest": 68,
+   "waist": 61.2,
+   "hips": 73,
+   "_in": {
+    "chest": "26.77",
+    "waist": "24.02",
+    "hips": "28.74"
+   }
+  },
+  {
+   "label": "10A",
+   "uk": "10Y",
+   "us": "10Y",
+   "eu": "10Y",
+   "height": 142,
+   "chest": 71,
+   "waist": 63.4,
+   "hips": 73,
+   "_in": {
+    "chest": "27.95",
+    "waist": "24.80",
+    "hips": "28.74"
+   }
+  },
+  {
+   "label": "11A",
+   "uk": "11Y",
+   "us": "11Y",
+   "eu": "11Y",
+   "height": 148,
+   "chest": 74,
+   "waist": 65.6,
+   "hips": 79,
+   "_in": {
+    "chest": "29.13",
+    "waist": "25.59",
+    "hips": "31.10"
+   }
+  },
+  {
+   "label": "12A",
+   "uk": "12Y",
+   "us": "12Y",
+   "eu": "12Y",
+   "height": 154,
+   "chest": 77,
+   "waist": 67.8,
+   "hips": 82,
+   "_in": {
+    "chest": "30.31",
+    "waist": "26.38",
+    "hips": "32.28"
+   }
+  },
+  {
+   "label": "13A",
+   "uk": "13Y",
+   "us": "13Y",
+   "eu": "13Y",
+   "height": 160,
+   "chest": 80,
+   "waist": 69.8,
+   "hips": 85,
+   "_in": {
+    "chest": "31.50",
+    "waist": "27.17",
+    "hips": "33.46"
+   }
+  },
+  {
+   "label": "14A",
+   "uk": "14Y",
+   "us": "14Y",
+   "eu": "14Y",
+   "height": 166,
+   "chest": 83,
+   "waist": 69.8,
+   "hips": 88,
+   "_in": {
+    "chest": "32.68",
+    "waist": "27.17",
+    "hips": "34.65"
+   }
+  },
+  {
+   "label": "15A",
+   "uk": "15Y",
+   "us": "15Y",
+   "eu": "15Y",
+   "height": 171,
+   "chest": 86,
+   "waist": 73.8,
+   "hips": 91,
+   "_in": {
+    "chest": "33.86",
+    "waist": "28.74",
+    "hips": "35.83"
+   }
+  },
+  {
+   "label": "16A",
+   "uk": "16Y",
+   "us": "16Y",
+   "eu": "16Y",
+   "height": 176,
+   "chest": 89,
+   "waist": 75.8,
+   "hips": 94,
+   "_in": {
+    "chest": "35.04",
+    "waist": "29.53",
+    "hips": "37.01"
+   }
+  }
+ ],
+ "audit": "Old /kids/size-guide 404s; guide is on product pages, identical on a boys' polo and a girls' dress ('Compare your measurements with this table'). From 9A to 14A the cm tab prints two unlabelled figures for some cells (9A waist 61,2/60,5; 10A chest 71/70,6, waist 63,4/62; 11A 74/73,5, 65,6/63,5; 12A 77/76,2, 67,8/65; 13A 80/79, 69,8/66,5, hips 85/85,6; 14A height 166/164, 83/81, 69,8/66,5, hips 88/89,2). The first is stored because the brand's own inch tab prints one figure per cell and it matches the first one (waists are the first figure with decimals dropped). 10A hips 73 (same as 9A) is as printed on both tabs. Outside leg not stored. Old: 4y 56/52 → 57/55; 8y 65/57 → 65/59; 10y 70/60 → 71/63.4; 12y 76/63 → 77/67.8; 14y 82/66 → 83/69.8. 3y removed; 5A, 7A, 9A, 11A, 13A, 15A, 16A and hips added; EU height labels (98–164) replaced by the printed UK/US/EU ages."
+}
