@@ -1,0 +1,364 @@
+{
+ "id": "bobux-k",
+ "checked": "2026-12",
+ "chartYear": "2026",
+ "sources": [
+  {
+   "label": "Official Bobux UK Sizing & Fitting Guide (Size Conversion Chart: All Stages and Soft Sole)",
+   "url": "https://bobux.co.uk/pages/sizing-fitting-guide"
+  }
+ ],
+ "rows": [
+  {
+   "label": "EU 15 (84–90 mm, 0–3 mth)",
+   "uk": "0",
+   "us": "0.5",
+   "eu": "15",
+   "foot": [
+    8.4,
+    9.0
+   ]
+  },
+  {
+   "label": "EU 16 (91–98 mm, 3–9 mth)",
+   "uk": "0.5",
+   "us": "1",
+   "eu": "16",
+   "foot": [
+    9.1,
+    9.8
+   ]
+  },
+  {
+   "label": "EU 17 (99–104 mm, 3–9 mth)",
+   "uk": "1",
+   "us": "1.5",
+   "eu": "17",
+   "foot": [
+    9.9,
+    10.4
+   ]
+  },
+  {
+   "label": "EU 18 (105–111 mm, 9–15 mth)",
+   "uk": "2",
+   "us": "3",
+   "eu": "18",
+   "foot": [
+    10.5,
+    11.1
+   ]
+  },
+  {
+   "label": "EU 19 (112–118 mm, 9–15 mth)",
+   "uk": "3",
+   "us": "4",
+   "eu": "19",
+   "foot": [
+    11.2,
+    11.8
+   ]
+  },
+  {
+   "label": "EU 20 (119–125 mm, 15–27 mth)",
+   "uk": "3.5",
+   "us": "4.5",
+   "eu": "20",
+   "foot": [
+    11.9,
+    12.5
+   ]
+  },
+  {
+   "label": "EU 21 (126–132 mm, 15–27 mth)",
+   "uk": "4.5",
+   "us": "5.5",
+   "eu": "21",
+   "foot": [
+    12.6,
+    13.2
+   ]
+  },
+  {
+   "label": "EU 22 (133–139 mm, 2 yrs)",
+   "uk": "5",
+   "us": "6",
+   "eu": "22",
+   "foot": [
+    13.3,
+    13.9
+   ]
+  },
+  {
+   "label": "EU 23 (140–145 mm, 2 yrs)",
+   "uk": "6",
+   "us": "7",
+   "eu": "23",
+   "foot": [
+    14.0,
+    14.5
+   ]
+  },
+  {
+   "label": "EU 24 (146–152 mm, 2–3 yrs)",
+   "uk": "7",
+   "us": "8",
+   "eu": "24",
+   "foot": [
+    14.6,
+    15.2
+   ]
+  },
+  {
+   "label": "EU 25 (153–159 mm, 2–3 yrs)",
+   "uk": "7.5",
+   "us": "8.5",
+   "eu": "25",
+   "foot": [
+    15.3,
+    15.9
+   ]
+  },
+  {
+   "label": "EU 26 (160–166 mm, 3–4 yrs)",
+   "uk": "8.5",
+   "us": "9.5",
+   "eu": "26",
+   "foot": [
+    16.0,
+    16.6
+   ]
+  },
+  {
+   "label": "EU 27 (167–172 mm, 3–4 yrs)",
+   "uk": "9.5",
+   "us": "10",
+   "eu": "27",
+   "foot": [
+    16.7,
+    17.2
+   ]
+  },
+  {
+   "label": "EU 28 (173–179 mm, 4–5 yrs)",
+   "uk": "10",
+   "us": "10.5",
+   "eu": "28",
+   "foot": [
+    17.3,
+    17.9
+   ]
+  },
+  {
+   "label": "EU 29 (180–185 mm, 4–5 yrs)",
+   "uk": "11",
+   "us": "11.5",
+   "eu": "29",
+   "foot": [
+    18.0,
+    18.5
+   ]
+  },
+  {
+   "label": "EU 30 (186–192 mm, 5–6 yrs)",
+   "uk": "11.5",
+   "us": "12",
+   "eu": "30",
+   "foot": [
+    18.6,
+    19.2
+   ]
+  },
+  {
+   "label": "EU 31 (193–199 mm, 5–6 yrs)",
+   "uk": "12",
+   "us": "13",
+   "eu": "31",
+   "foot": [
+    19.3,
+    19.9
+   ]
+  },
+  {
+   "label": "EU 32 (200–206 mm, 6–7 yrs)",
+   "uk": "13",
+   "us": "13.5",
+   "eu": "32",
+   "foot": [
+    20.0,
+    20.6
+   ]
+  },
+  {
+   "label": "EU 33 (207–213 mm, 7–8 yrs)",
+   "uk": "1",
+   "us": "1.5",
+   "eu": "33",
+   "foot": [
+    20.7,
+    21.3
+   ]
+  },
+  {
+   "label": "EU 34 (214–220 mm, 8+ yrs)",
+   "uk": "2",
+   "us": "2.5",
+   "eu": "34",
+   "foot": [
+    21.4,
+    22.0
+   ]
+  },
+  {
+   "label": "EU 35 (221–227 mm, 8+ yrs)",
+   "uk": "2.5",
+   "us": "3.5",
+   "eu": "35",
+   "foot": [
+    22.1,
+    22.7
+   ]
+  },
+  {
+   "label": "EU 36 (228–233 mm, 8+ yrs)",
+   "uk": "3.5",
+   "us": "4",
+   "eu": "36",
+   "foot": [
+    22.8,
+    23.3
+   ]
+  },
+  {
+   "label": "EU 37 (234–240 mm, 8+ yrs)",
+   "uk": "4",
+   "us": "5",
+   "eu": "37",
+   "foot": [
+    23.4,
+    24.0
+   ]
+  },
+  {
+   "label": "EU 38 (241–247 mm, 8+ yrs)",
+   "uk": "5",
+   "us": "6",
+   "eu": "38",
+   "foot": [
+    24.1,
+    24.7
+   ]
+  },
+  {
+   "label": "EU 39 (248–254 mm, 8+ yrs)",
+   "uk": "5.5",
+   "us": "6.5",
+   "eu": "39",
+   "foot": [
+    24.8,
+    25.4
+   ]
+  },
+  {
+   "label": "Soft Sole NB (84–90 mm, 0–3 mth)",
+   "uk": "0",
+   "us": "0.5",
+   "eu": "15",
+   "foot": [
+    8.4,
+    9.0
+   ]
+  },
+  {
+   "label": "Soft Sole S (91–104 mm, 3–9 mth)",
+   "uk": "1",
+   "us": "1.5",
+   "eu": "17",
+   "foot": [
+    9.1,
+    10.4
+   ]
+  },
+  {
+   "label": "Soft Sole M (105–118 mm, 9–15 mth)",
+   "uk": "3",
+   "us": "3",
+   "eu": "19",
+   "foot": [
+    10.5,
+    11.8
+   ]
+  },
+  {
+   "label": "Soft Sole L (119–132 mm, 15–27 mth)",
+   "uk": "4.5",
+   "us": "5",
+   "eu": "21",
+   "foot": [
+    11.9,
+    13.2
+   ]
+  },
+  {
+   "label": "Soft Sole XL (133–145 mm, 2 yrs)",
+   "uk": "6",
+   "us": "6.5",
+   "eu": "23",
+   "foot": [
+    13.3,
+    14.5
+   ]
+  },
+  {
+   "label": "Soft Sole 2XL (146–159 mm, 2–3 yrs)",
+   "uk": "7.5",
+   "us": "8",
+   "eu": "25",
+   "foot": [
+    14.6,
+    15.9
+   ]
+  },
+  {
+   "label": "Soft Sole 3XL (160–172 mm, 3–4 yrs)",
+   "uk": "9.5",
+   "us": "10",
+   "eu": "27",
+   "foot": [
+    16.0,
+    17.2
+   ]
+  },
+  {
+   "label": "Soft Sole 4XL (173–185 mm, 4–5 yrs)",
+   "uk": "11",
+   "us": "11.5",
+   "eu": "29",
+   "foot": [
+    17.3,
+    18.5
+   ]
+  },
+  {
+   "label": "Soft Sole 5XL (186–199 mm, 5–6 yrs)",
+   "uk": "12.5",
+   "us": "13",
+   "eu": "31",
+   "foot": [
+    18.6,
+    19.9
+   ]
+  },
+  {
+   "label": "Soft Sole 6XL (200–213 mm, 6–8 yrs)",
+   "uk": "1",
+   "us": "1.5",
+   "eu": "33",
+   "foot": [
+    20.0,
+    21.3
+   ]
+  }
+ ],
+ "audit": "Old /pages/size-guide replaced by /pages/sizing-fitting-guide. Two charts: All Stages (EU 15–39) and Soft Sole (NB–6XL), each with foot length in mm, EU, UK, US and age. Old rows were soft-sole letters with two-size spans and wrong ages/sizes (S 6–12m = EU 18–19/UK 2–3 → S 3–9 mths = EU 17/UK 1; M 12–18m = EU 19–20/UK 3–4 → 9–15 mths = EU 19/UK 3; L 18–24m = EU 20–21 → 15–27 mths = EU 21/UK 4.5; 2y = EU 22–23/UK 5–6 → EU 22 UK 5, EU 23 UK 6). No XS is printed. Placeholder chest/waist 0 removed. Printed mm stored as cm in 'foot' and shown in the label, as the app has no foot-length column. The guide says its sizes include growth room. Soft Sole and All Stages print slightly different US/UK figures for the same EU size (e.g. EU 19 US 3 vs 4; EU 31 UK 12.5 vs 12); stored as printed."
+}

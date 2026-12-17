@@ -1,0 +1,428 @@
+{
+ "id": "cartersk-k",
+ "checked": "2026-12",
+ "chartYear": "2026",
+ "sources": [
+  {
+   "label": "Official Carter's size chart (Outerwear: height and chest; Bottoms: waist; Metric)",
+   "url": "https://www.carters.com/size-chart"
+  }
+ ],
+ "rows": [
+  {
+   "label": "2T (girls)",
+   "height": [
+    86.36,
+    92.7
+   ],
+   "chest": 52.1,
+   "waist": 53.3,
+   "_in": {
+    "chest": "20.5",
+    "waist": "21"
+   }
+  },
+  {
+   "label": "2T (boys)",
+   "height": [
+    86.4,
+    92.7
+   ],
+   "chest": 53.3,
+   "waist": 53.3,
+   "_in": {
+    "chest": "21",
+    "waist": "21"
+   }
+  },
+  {
+   "label": "3T (girls)",
+   "height": [
+    92.7,
+    97.8
+   ],
+   "chest": 53.3,
+   "waist": 54.6,
+   "_in": {
+    "chest": "21",
+    "waist": "21.5"
+   }
+  },
+  {
+   "label": "3T (boys)",
+   "height": [
+    92.7,
+    97.8
+   ],
+   "chest": 54.6,
+   "waist": 54.6,
+   "_in": {
+    "chest": "21.5",
+    "waist": "21.5"
+   }
+  },
+  {
+   "label": "4T (girls)",
+   "height": [
+    97.8,
+    105.4
+   ],
+   "chest": 55.9,
+   "waist": 55.8,
+   "_in": {
+    "chest": "22",
+    "waist": "22"
+   }
+  },
+  {
+   "label": "4T (boys)",
+   "height": [
+    97.8,
+    105.4
+   ],
+   "chest": 57.15,
+   "waist": 55.8,
+   "_in": {
+    "chest": "22.5",
+    "waist": "22"
+   }
+  },
+  {
+   "label": "5T (girls)",
+   "height": [
+    105.4,
+    113
+   ],
+   "chest": 58.4,
+   "waist": 57,
+   "_in": {
+    "chest": "23",
+    "waist": "22.5"
+   }
+  },
+  {
+   "label": "5T (boys)",
+   "height": [
+    105.4,
+    113
+   ],
+   "chest": 59.7,
+   "waist": 57,
+   "_in": {
+    "chest": "23.5",
+    "waist": "22.5"
+   }
+  },
+  {
+   "label": "4 (girls)",
+   "height": [
+    99,
+    106.7
+   ],
+   "chest": 55.9,
+   "waist": 55.8,
+   "_in": {
+    "chest": "22",
+    "waist": "22"
+   }
+  },
+  {
+   "label": "4 (boys)",
+   "height": [
+    99,
+    106.7
+   ],
+   "chest": 57.2,
+   "waist": 55.8,
+   "_in": {
+    "chest": "22.5",
+    "waist": "22"
+   }
+  },
+  {
+   "label": "5 (girls)",
+   "height": [
+    106.68,
+    113.03
+   ],
+   "chest": 58.4,
+   "waist": 57,
+   "_in": {
+    "chest": "23",
+    "waist": "22.5"
+   }
+  },
+  {
+   "label": "5 (boys)",
+   "height": [
+    106.7,
+    113
+   ],
+   "chest": 59.7,
+   "waist": 57,
+   "_in": {
+    "chest": "23.5",
+    "waist": "22.5"
+   }
+  },
+  {
+   "label": "6 (girls)",
+   "height": [
+    113.03,
+    119.38
+   ],
+   "chest": 61,
+   "waist": 58.4,
+   "_in": {
+    "chest": "24",
+    "waist": "23"
+   }
+  },
+  {
+   "label": "6 (boys)",
+   "height": [
+    113,
+    119.4
+   ],
+   "chest": 62.2,
+   "waist": 58.4,
+   "_in": {
+    "chest": "24.5",
+    "waist": "23"
+   }
+  },
+  {
+   "label": "6X (girls)",
+   "height": [
+    119.4,
+    124.5
+   ],
+   "chest": 63.5,
+   "_in": {
+    "chest": "25"
+   }
+  },
+  {
+   "label": "7 (girls)",
+   "height": [
+    124.5,
+    129.5
+   ],
+   "chest": 67.3,
+   "waist": 59.7,
+   "_in": {
+    "chest": "26.5",
+    "waist": "23.5"
+   }
+  },
+  {
+   "label": "7 (boys)",
+   "height": [
+    119.4,
+    127
+   ],
+   "chest": 64.8,
+   "waist": 59.7,
+   "_in": {
+    "chest": "25.5",
+    "waist": "23.5"
+   }
+  },
+  {
+   "label": "8 (girls)",
+   "height": [
+    129.5,
+    134.6
+   ],
+   "chest": 71.1,
+   "waist": 62.2,
+   "_in": {
+    "chest": "28",
+    "waist": "24.5"
+   }
+  },
+  {
+   "label": "8 (boys)",
+   "height": [
+    127,
+    135.9
+   ],
+   "chest": 68.6,
+   "waist": 62.2,
+   "_in": {
+    "chest": "27",
+    "waist": "24.5"
+   }
+  },
+  {
+   "label": "10 (girls)",
+   "height": [
+    134.6,
+    142.2
+   ],
+   "chest": 74.9,
+   "waist": 63.5,
+   "_in": {
+    "chest": "29.5",
+    "waist": "25"
+   }
+  },
+  {
+   "label": "10 (boys)",
+   "height": [
+    135.9,
+    144.8
+   ],
+   "chest": 72.4,
+   "waist": 63.5,
+   "_in": {
+    "chest": "28.5",
+    "waist": "25"
+   }
+  },
+  {
+   "label": "12 (girls)",
+   "height": [
+    142.24,
+    149.86
+   ],
+   "chest": 78.7,
+   "waist": 66,
+   "_in": {
+    "chest": "31",
+    "waist": "26"
+   }
+  },
+  {
+   "label": "12 (boys)",
+   "height": [
+    144.8,
+    152.4
+   ],
+   "chest": 76.2,
+   "waist": 66,
+   "_in": {
+    "chest": "30",
+    "waist": "26"
+   }
+  },
+  {
+   "label": "14 (girls)",
+   "height": [
+    149.9,
+    157.5
+   ],
+   "chest": 82.6,
+   "waist": 71,
+   "_in": {
+    "chest": "32.5",
+    "waist": "28"
+   }
+  },
+  {
+   "label": "14 (boys)",
+   "height": [
+    152.4,
+    160
+   ],
+   "chest": 80,
+   "waist": 71,
+   "_in": {
+    "chest": "31.5",
+    "waist": "28"
+   }
+  },
+  {
+   "label": "Baby NB",
+   "height": [
+    47,
+    53.3
+   ],
+   "chest": 36.8,
+   "waist": 40.6,
+   "_in": {
+    "chest": "14.5",
+    "waist": "16"
+   }
+  },
+  {
+   "label": "Baby 3M",
+   "height": [
+    53.3,
+    59.7
+   ],
+   "chest": 41.9,
+   "waist": 44.5,
+   "_in": {
+    "chest": "16.5",
+    "waist": "17.5"
+   }
+  },
+  {
+   "label": "Baby 6M",
+   "height": [
+    59.7,
+    66
+   ],
+   "chest": 44.45,
+   "waist": 47,
+   "_in": {
+    "chest": "17.5",
+    "waist": "18.5"
+   }
+  },
+  {
+   "label": "Baby 9M",
+   "height": [
+    66,
+    71.1
+   ],
+   "chest": 45.7,
+   "waist": 48,
+   "_in": {
+    "chest": "18",
+    "waist": "19"
+   }
+  },
+  {
+   "label": "Baby 12M",
+   "height": [
+    71.1,
+    76.2
+   ],
+   "chest": 47,
+   "waist": 50,
+   "_in": {
+    "chest": "18.5",
+    "waist": "19.5"
+   }
+  },
+  {
+   "label": "Baby 18M",
+   "height": [
+    76.2,
+    81.3
+   ],
+   "chest": 49.5,
+   "waist": 51.5,
+   "_in": {
+    "chest": "19.5",
+    "waist": "20.25"
+   }
+  },
+  {
+   "label": "Baby 24M",
+   "height": [
+    81.3,
+    86.4
+   ],
+   "chest": 52.1,
+   "waist": 53.3,
+   "_in": {
+    "chest": "20.5",
+    "waist": "21"
+   }
+  }
+ ],
+ "audit": "Old /sizechart moved to /size-chart (Metric toggle used; inches in _in). Carter's Tops chart prints height and weight only; chest by size is printed only in its Outerwear chart (separate girl/boy rows from 2T) and, as ranges, in Underwear – Top; waist is in Bottoms. Stored: height + chest from Outerwear, waist from the regular-fit Bottoms row of the same size (6X has none there, only 6-6X, so left blank). Charts don't say 'body' in words, but the outerwear chest figures sit close to the underwear-top ranges for each size (2-3: 51–53 cm; 4-5: 53–58; 6-7: 58–66), so they can't be coat measurements. Some (boys' 5, girls' 8, 12 and 14) run up to about 3 cm above those ranges. 3-6M and 6-9M left out (the metric tab prints '-' for chest), as were slim/husky/plus waists and letter sizes. Baby sizes are listed last and labelled 'Baby 3M' etc. because the app's age search would otherwise read '3M' as 3 years. Old: 3m 60–63 cm 40/40 → 53.3–59.7 cm 41.9/44.5; 12m 47/45 → 47/50; 2T 81–87 cm 52/50 → 86.4–92.7 cm, girls 52.1, boys 53.3, waist 53.3; 4T waist 53 → 55.8; 6 110–118 cm 63/57 → 113–119.4 cm, girls 61, boys 62.2, waist 58.4. NB, 24M, 5T, 4 and 6X–14 added; UK/EU equivalents removed (not printed)."
+}

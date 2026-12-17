@@ -3790,7 +3790,9 @@
   "priority": 3,
   "stored_source": "bobux.co.uk",
   "lastVerified": "2026-03",
-  "status": "todo"
+  "status": "verified",
+  "note": "Verified: All Stages (EU 15–39) and Soft Sole (NB–6XL) charts with foot length, UK, EU and US.",
+  "checked": "2026-12-17"
  },
  {
   "id": "bonpoint-k",
@@ -3799,7 +3801,9 @@
   "priority": 3,
   "stored_source": "bonpoint.com",
   "lastVerified": "2026-03",
-  "status": "todo"
+  "status": "flagged",
+  "note": "Flagged: official guide gives height per size only, no chest or waist.",
+  "checked": "2026-12-17"
  },
  {
   "id": "burberry-k",
@@ -3808,7 +3812,9 @@
   "priority": 3,
   "stored_source": "uk.burberry.com",
   "lastVerified": "2026-03",
-  "status": "todo"
+  "status": "verified",
+  "note": "Verified: product-page Size Chart, boys'/girls' 3Y–14Y (identical) and baby 6M–2Y.",
+  "checked": "2026-12-17"
  },
  {
   "id": "burberrykids-k",
@@ -3817,7 +3823,9 @@
   "priority": 3,
   "stored_source": "uk.burberry.com",
   "lastVerified": "2026-03",
-  "status": "todo"
+  "status": "verified",
+  "note": "Verified: same charts as burberry-k (duplicate entry).",
+  "checked": "2026-12-17"
  },
  {
   "id": "carlijnq-k",
@@ -3826,7 +3834,9 @@
   "priority": 3,
   "stored_source": "carlijnq.com",
   "lastVerified": "2026-03",
-  "status": "todo"
+  "status": "skipped",
+  "note": "Skipped: carlijnq.com would not load in the built-in browser (every attempt failed, 17 Dec, with and without www); retry next run.",
+  "checked": "2026-12-17"
  },
  {
   "id": "cartersk-k",
@@ -3835,7 +3845,9 @@
   "priority": 3,
   "stored_source": "carters.com",
   "lastVerified": "2026-03",
-  "status": "todo"
+  "status": "verified",
+  "note": "Verified: Outerwear chart (height, chest) and Bottoms chart (waist); Tops chart has height and weight only.",
+  "checked": "2026-12-17"
  },
  {
   "id": "cath-k",
@@ -3844,7 +3856,9 @@
   "priority": 3,
   "stored_source": "cathkidston.com",
   "lastVerified": "2026-03",
-  "status": "todo"
+  "status": "flagged",
+  "note": "Flagged: cathkidston.com redirects to Next; kids' items show only general Next charts that disagree with each other.",
+  "checked": "2026-12-17"
  },
  {
   "id": "catimini-k",
@@ -3853,7 +3867,9 @@
   "priority": 3,
   "stored_source": "catimini.com",
   "lastVerified": "2026-03",
-  "status": "todo"
+  "status": "flagged",
+  "note": "Flagged: catimini.com is a relaunch holding page; size guide 404s; no sizes published until SS27.",
+  "checked": "2026-12-17"
  },
  {
   "id": "columbia-k",
