@@ -1,0 +1,468 @@
+{
+ "id": "decathlon-k",
+ "checked": "2026-12",
+ "chartYear": "2026",
+ "sources": [
+  {
+   "label": "Official Decathlon UK size guide (Children's wear: Girls and Boys, cm)",
+   "url": "https://www.decathlon.co.uk/size-guide"
+  },
+  {
+   "label": "Same guide, opened directly on Decathlon's own size-guide site",
+   "url": "https://smartsize-front.decathlon.net/en-GB#kids"
+  }
+ ],
+ "rows": [
+  {
+   "label": "2–3y",
+   "height": [
+    89,
+    95
+   ],
+   "chest": [
+    50,
+    51
+   ],
+   "waist": [
+    46,
+    48
+   ],
+   "hips": [
+    52,
+    53
+   ],
+   "_in": {
+    "height": "35–37.4",
+    "chest": "19.7–20.1",
+    "waist": "18.1–18.9",
+    "hips": "20.3–20.9"
+   }
+  },
+  {
+   "label": "3–4y",
+   "height": [
+    96,
+    102
+   ],
+   "chest": [
+    52,
+    54
+   ],
+   "waist": [
+    49,
+    51
+   ],
+   "hips": [
+    54,
+    57
+   ],
+   "_in": {
+    "height": "37.8–40.2",
+    "chest": "20.5–21.3",
+    "waist": "19.3–20.1",
+    "hips": "21.3–22.4"
+   }
+  },
+  {
+   "label": "4–5y",
+   "height": [
+    103,
+    112
+   ],
+   "chest": [
+    55,
+    57
+   ],
+   "waist": [
+    51,
+    53
+   ],
+   "hips": [
+    58,
+    61
+   ],
+   "_in": {
+    "height": "40.6–44.1",
+    "chest": "21.7–22.4",
+    "waist": "20.1–20.9",
+    "hips": "22.8–24"
+   }
+  },
+  {
+   "label": "5–6y",
+   "height": [
+    113,
+    122
+   ],
+   "chest": [
+    58,
+    60
+   ],
+   "waist": [
+    53,
+    55
+   ],
+   "hips": [
+    62,
+    65
+   ],
+   "_in": {
+    "height": "44.5–48",
+    "chest": "22.8–23.6",
+    "waist": "20.9–21.7",
+    "hips": "24.4–25.6"
+   }
+  },
+  {
+   "label": "7–8y",
+   "height": [
+    123,
+    130
+   ],
+   "chest": [
+    62,
+    63
+   ],
+   "waist": [
+    55,
+    57
+   ],
+   "hips": [
+    66,
+    69
+   ],
+   "_in": {
+    "height": "48.4–51.2",
+    "chest": "24.4–24.8",
+    "waist": "21.7–22.4",
+    "hips": "26–27.2"
+   }
+  },
+  {
+   "label": "8–9y",
+   "height": [
+    131,
+    140
+   ],
+   "chest": [
+    64,
+    67
+   ],
+   "waist": [
+    58,
+    60
+   ],
+   "hips": [
+    70,
+    73
+   ],
+   "_in": {
+    "height": "51.6–55.1",
+    "chest": "25.2–26.4",
+    "waist": "22.8–23.6",
+    "hips": "27.6–28.7"
+   }
+  },
+  {
+   "label": "10–11y (girls)",
+   "height": [
+    141,
+    148
+   ],
+   "chest": [
+    68,
+    71
+   ],
+   "waist": [
+    61,
+    63
+   ],
+   "hips": [
+    74,
+    81
+   ],
+   "_in": {
+    "height": "455.5–58.3",
+    "chest": "26.8–28",
+    "waist": "24–24.8",
+    "hips": "29.1–31.9"
+   }
+  },
+  {
+   "label": "10–11y (boys)",
+   "height": [
+    141,
+    150
+   ],
+   "chest": [
+    68,
+    73
+   ],
+   "waist": [
+    61,
+    64
+   ],
+   "hips": [
+    74,
+    77
+   ],
+   "_in": {
+    "height": "55.5–59.1",
+    "chest": "26.8–28.7",
+    "waist": "24–25.2",
+    "hips": "29.1–30.3"
+   }
+  },
+  {
+   "label": "12–13y (girls)",
+   "height": [
+    149,
+    159
+   ],
+   "chest": [
+    72,
+    81
+   ],
+   "waist": [
+    64,
+    67
+   ],
+   "hips": [
+    82,
+    89
+   ],
+   "_in": {
+    "height": "58.7–62.6",
+    "chest": "28.3–31.9",
+    "waist": "25.2–26.4",
+    "hips": "32.3–35"
+   }
+  },
+  {
+   "label": "12–13y (boys)",
+   "height": [
+    151,
+    160
+   ],
+   "chest": [
+    74,
+    80
+   ],
+   "waist": [
+    65,
+    69
+   ],
+   "hips": [
+    78,
+    84
+   ],
+   "_in": {
+    "height": "59.4–63",
+    "chest": "29.1–31.5",
+    "waist": "25.6–27.2",
+    "hips": "30.7–33.1"
+   }
+  },
+  {
+   "label": "14–15y (girls)",
+   "height": [
+    160,
+    166
+   ],
+   "chest": [
+    82,
+    86
+   ],
+   "waist": [
+    68,
+    71
+   ],
+   "hips": [
+    90,
+    93
+   ],
+   "_in": {
+    "height": "63–65.4",
+    "chest": "32.3–33.9",
+    "waist": "26.8–28",
+    "hips": "35.4–36.6"
+   }
+  },
+  {
+   "label": "14–15y (boys)",
+   "height": [
+    161,
+    172
+   ],
+   "chest": [
+    81,
+    88
+   ],
+   "waist": [
+    70,
+    74
+   ],
+   "hips": [
+    85,
+    91
+   ],
+   "_in": {
+    "height": "63.4–67.7",
+    "chest": "31.9–34.6",
+    "waist": "27.6–29.1",
+    "hips": "33.5–35.8"
+   }
+  },
+  {
+   "label": "Baby 6M (girls)",
+   "height": [
+    61,
+    69
+   ],
+   "chest": [
+    39,
+    43
+   ],
+   "waist": [
+    34,
+    39
+   ],
+   "hips": [
+    39,
+    44
+   ],
+   "_in": {
+    "height": "24–27.2",
+    "chest": "15.4–16.9",
+    "waist": "13.4–15.2",
+    "hips": "15.4–17.1"
+   }
+  },
+  {
+   "label": "Baby 6M (boys)",
+   "height": [
+    61,
+    69
+   ],
+   "chest": [
+    42,
+    43
+   ],
+   "waist": [
+    37,
+    39
+   ],
+   "hips": [
+    42,
+    44
+   ],
+   "_in": {
+    "height": "24–27.2",
+    "chest": "16.5–16.9",
+    "waist": "14.6–15.2",
+    "hips": "16.5–17.1"
+   }
+  },
+  {
+   "label": "Baby 9M",
+   "height": [
+    70,
+    72
+   ],
+   "chest": [
+    43,
+    44
+   ],
+   "waist": [
+    39,
+    40
+   ],
+   "hips": [
+    44,
+    45
+   ],
+   "_in": {
+    "height": "27.6–28.3",
+    "chest": "16.9–17.3",
+    "waist": "15.2–15.6",
+    "hips": "17.1–17.7"
+   }
+  },
+  {
+   "label": "Baby 12M",
+   "height": [
+    73,
+    75
+   ],
+   "chest": [
+    44,
+    45
+   ],
+   "waist": [
+    40,
+    41
+   ],
+   "hips": [
+    45,
+    47
+   ],
+   "_in": {
+    "height": "28.7–29.5",
+    "chest": "17.3–17.7",
+    "waist": "15.6–16.1",
+    "hips": "17.7–18.5"
+   }
+  },
+  {
+   "label": "Baby 18M",
+   "height": [
+    76,
+    81
+   ],
+   "chest": [
+    46,
+    47
+   ],
+   "waist": [
+    42,
+    43
+   ],
+   "hips": [
+    47,
+    49
+   ],
+   "_in": {
+    "height": "29.9–31.9",
+    "chest": "18.1–18.5",
+    "waist": "16.3–16.9",
+    "hips": "18.5–19.3"
+   }
+  },
+  {
+   "label": "Baby 24M",
+   "height": [
+    82,
+    88
+   ],
+   "chest": [
+    48,
+    49
+   ],
+   "waist": [
+    44,
+    46
+   ],
+   "hips": [
+    49,
+    52
+   ],
+   "_in": {
+    "height": "32.3–34.6",
+    "chest": "18.9–19.3",
+    "waist": "17.3–18.1",
+    "hips": "19.3–20.3"
+   }
+  }
+ ],
+ "audit": "decathlon.co.uk/size-guide embeds Decathlon's own guide (smartsize-front.decathlon.net). Children's wear > Girls and Boys tables, cm as printed (inches in _in). Identical from 9 months to 8-9 years, so single rows there; 6 months and 10-11 years up stored separately. Old labels were EU heights with one year each (86, 98 … 158), which the guide doesn't print: UK/US/EU removed. Old 7y 63/56 → 7–8y 62–63/55–57; old 11y (146) 74/63 → 10–11y 68–71/61–63 girls, 68–73/61–64 boys; old 13y 80/66 → 12–13y 72–81/64–67 girls, 74–80/65–69 boys. Hips (printed 'Low hip') added. The girls' inch row misprints 10-11 years height as 455.5 (cm 141 = 55.5); cm used. Product-page size guides give height only; their height bands match this chart's for 5-6 to 8-9 years on the ten or so checked in general sizes; items sold as 4/6/8/10/12/14 Years use different bands."
+}

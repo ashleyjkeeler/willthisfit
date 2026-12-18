@@ -1,0 +1,300 @@
+{
+ "id": "f-and-f-k",
+ "checked": "2026-12",
+ "chartYear": "2026",
+ "sources": [
+  {
+   "label": "Official F&F Clothing size guide (Kids: Boys' and Girls' clothing, cm)",
+   "url": "https://www.tesco.com/size-guide/index.html"
+  }
+ ],
+ "rows": [
+  {
+   "label": "1–2y",
+   "height": 92,
+   "chest": 52.5,
+   "waist": 50.5,
+   "_in": {
+    "height": "36¼",
+    "chest": "20⅝",
+    "waist": "19⅞"
+   }
+  },
+  {
+   "label": "2–3y",
+   "height": 98,
+   "chest": 54,
+   "waist": 52.5,
+   "_in": {
+    "height": "38⅝",
+    "chest": "21¼",
+    "waist": "20⅝"
+   }
+  },
+  {
+   "label": "3–4y",
+   "height": 104,
+   "chest": 56,
+   "waist": 54.5,
+   "_in": {
+    "height": "40⅞",
+    "chest": "22⅛",
+    "waist": "21½"
+   }
+  },
+  {
+   "label": "4–5y",
+   "height": 110,
+   "chest": 58,
+   "waist": 55,
+   "_in": {
+    "height": "43¼",
+    "chest": "22⅞",
+    "waist": "21⅝"
+   }
+  },
+  {
+   "label": "5–6y",
+   "height": 116,
+   "chest": 60.5,
+   "waist": 56,
+   "_in": {
+    "height": "45⅝",
+    "chest": "23¾",
+    "waist": "22"
+   }
+  },
+  {
+   "label": "6–7y",
+   "height": 122,
+   "chest": 63,
+   "waist": 57,
+   "_in": {
+    "height": "48⅛",
+    "chest": "24¾",
+    "waist": "22½"
+   }
+  },
+  {
+   "label": "7–8y (girls)",
+   "height": 128,
+   "chest": 65,
+   "waist": 58,
+   "_in": {
+    "height": "50⅜",
+    "chest": "25⅝",
+    "waist": "22⅞"
+   }
+  },
+  {
+   "label": "7–8y (boys)",
+   "height": 128,
+   "chest": 64,
+   "waist": 59,
+   "_in": {
+    "height": "50⅜",
+    "chest": "25¼",
+    "waist": "23¼"
+   }
+  },
+  {
+   "label": "8–9y (girls)",
+   "height": 134,
+   "chest": 68.5,
+   "waist": 60,
+   "_in": {
+    "height": "52¾",
+    "chest": "27",
+    "waist": "23⅝"
+   }
+  },
+  {
+   "label": "8–9y (boys)",
+   "height": 134,
+   "chest": 67.5,
+   "waist": 61.5,
+   "_in": {
+    "height": "52¾",
+    "chest": "26½",
+    "waist": "24¼"
+   }
+  },
+  {
+   "label": "9–10y (girls)",
+   "height": 140,
+   "chest": 71.5,
+   "waist": 61.5,
+   "_in": {
+    "height": "55⅛",
+    "chest": "28⅛",
+    "waist": "24¼"
+   }
+  },
+  {
+   "label": "9–10y (boys)",
+   "height": 140,
+   "chest": 71,
+   "waist": 63.5,
+   "_in": {
+    "height": "55⅛",
+    "chest": "28",
+    "waist": "25"
+   }
+  },
+  {
+   "label": "10–11y (girls)",
+   "height": 146,
+   "chest": 75,
+   "waist": 63.5,
+   "_in": {
+    "height": "57½",
+    "chest": "29½",
+    "waist": "25"
+   }
+  },
+  {
+   "label": "10–11y (boys)",
+   "height": 146,
+   "chest": 74.5,
+   "waist": 66,
+   "_in": {
+    "height": "57½",
+    "chest": "29¼",
+    "waist": "26"
+   }
+  },
+  {
+   "label": "11–12y (girls)",
+   "height": 152,
+   "chest": 78,
+   "waist": 65.5,
+   "_in": {
+    "height": "59⅞",
+    "chest": "30¾",
+    "waist": "25¾"
+   }
+  },
+  {
+   "label": "11–12y (boys)",
+   "height": 152,
+   "chest": 78,
+   "waist": 68,
+   "_in": {
+    "height": "59⅞",
+    "chest": "30¾",
+    "waist": "26¾"
+   }
+  },
+  {
+   "label": "12–13y (girls)",
+   "height": 158,
+   "chest": 81.5,
+   "waist": 67.5,
+   "_in": {
+    "height": "62¼",
+    "chest": "32",
+    "waist": "26½"
+   }
+  },
+  {
+   "label": "12–13y (boys)",
+   "height": 158,
+   "chest": 82,
+   "waist": 71.5,
+   "_in": {
+    "height": "62¼",
+    "chest": "32¼",
+    "waist": "28⅛"
+   }
+  },
+  {
+   "label": "13–14y (girls)",
+   "height": 164,
+   "chest": 85,
+   "waist": 69,
+   "_in": {
+    "height": "64⅝",
+    "chest": "33½",
+    "waist": "27¼"
+   }
+  },
+  {
+   "label": "13–14y (boys)",
+   "height": 164,
+   "chest": 86,
+   "waist": 75,
+   "_in": {
+    "height": "64⅝",
+    "chest": "33⅞",
+    "waist": "29½"
+   }
+  },
+  {
+   "label": "14–15y (girls)",
+   "height": 165,
+   "chest": 88,
+   "waist": 72,
+   "_in": {
+    "height": "65",
+    "chest": "34⅝",
+    "waist": "28¼"
+   }
+  },
+  {
+   "label": "14–15y (boys)",
+   "height": 170,
+   "chest": 89,
+   "waist": 77.5,
+   "_in": {
+    "height": "67",
+    "chest": "35",
+    "waist": "30½"
+   }
+  },
+  {
+   "label": "15–16y (girls)",
+   "height": 166,
+   "chest": 91,
+   "waist": 75,
+   "_in": {
+    "height": "65⅜",
+    "chest": "36",
+    "waist": "29½"
+   }
+  },
+  {
+   "label": "15–16y (boys)",
+   "height": 176,
+   "chest": 91.5,
+   "waist": 80,
+   "_in": {
+    "height": "69¼",
+    "chest": "36",
+    "waist": "31½"
+   }
+  },
+  {
+   "label": "Baby 12–18M",
+   "height": 86,
+   "chest": 50,
+   "waist": 49,
+   "_in": {
+    "height": "33⅞",
+    "chest": "20",
+    "waist": "19"
+   }
+  },
+  {
+   "label": "Baby 18–24M",
+   "height": 92,
+   "chest": 52.5,
+   "waist": 50.5,
+   "_in": {
+    "height": "36¼",
+    "chest": "20⅝",
+    "waist": "19⅞"
+   }
+  }
+ ],
+ "audit": "Old URL (direct.tesco.com) is gone; guide is on tesco.com. Boys' and Girls' clothing, cm as printed (inches in _in); desktop and mobile versions of both tables agree in cm and inches (unlike the women's chart, see fftesco-w). Identical to 6-7 years, separate rows after. 2–3y 53/51 → 54/52.5; 3–4y 55/52 → 56/54.5; 7–8y 66/60 → 65/58 girls, 64/59 boys; 9–10y 74/64 → 71.5/61.5 girls, 71/63.5 boys; 10–11y 78/66 → 75/63.5 girls, 74.5/66 boys. Official gives one height per size (the top of the old range). 1–2y, 11–12y to 15–16y and Baby 12–18M/18–24M added; UK/US/EU removed (not printed for kids' clothing). Letter sizes also printed (XS 3-5, S 5-7, M 7-10, L 10-13, XL 13-16 years), not stored. Baby clothing under 12 months has no chest and its Newborn row differs between desktop (50 cm, 3.4 kg) and mobile (41 cm, 1.4 kg), so not stored."
+}

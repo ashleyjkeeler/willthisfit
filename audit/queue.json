@@ -3966,7 +3966,9 @@
   "priority": 3,
   "stored_source": "decathlon.co.uk",
   "lastVerified": "2026-03",
-  "status": "todo"
+  "status": "verified",
+  "note": "Verified: Children's wear, Girls and Boys, 6 months to 14–15 years.",
+  "checked": "2026-12-18"
  },
  {
   "id": "dpam-k",
@@ -3975,7 +3977,9 @@
   "priority": 3,
   "stored_source": "dpam.com",
   "lastVerified": "2026-03",
-  "status": "todo"
+  "status": "verified",
+  "note": "Verified: girls' and boys' charts 3–12 ans. Baby chart has no chest, so not stored.",
+  "checked": "2026-12-18"
  },
  {
   "id": "elc-k",
@@ -3984,7 +3988,9 @@
   "priority": 3,
   "stored_source": "elc.co.uk",
   "lastVerified": "2026-03",
-  "status": "todo"
+  "status": "flagged",
+  "note": "Flagged: no size guide; costumes give age and sometimes height only.",
+  "checked": "2026-12-18"
  },
  {
   "id": "esprit-k",
@@ -3993,7 +3999,9 @@
   "priority": 3,
   "stored_source": "esprit.co.uk",
   "lastVerified": "2026-03",
-  "status": "todo"
+  "status": "flagged",
+  "note": "Flagged: esprit.com is a 'Coming soon' page; esprit.co.uk and esprit.eu would not load.",
+  "checked": "2026-12-18"
  },
  {
   "id": "f-and-f-k",
@@ -4002,7 +4010,9 @@
   "priority": 3,
   "stored_source": "direct.tesco.com",
   "lastVerified": "2026-03",
-  "status": "todo"
+  "status": "verified",
+  "note": "Verified: Boys' and Girls' clothing, 12–18 months to 15–16 years.",
+  "checked": "2026-12-18"
  },
  {
   "id": "fatface-k2",
@@ -4011,7 +4021,9 @@
   "priority": 3,
   "stored_source": "fatface.com",
   "lastVerified": "2026-03",
-  "status": "todo"
+  "status": "flagged",
+  "note": "Flagged: size guide is women's and men's only; kids' items give height per age, no chest or waist.",
+  "checked": "2026-12-18"
  },
  {
   "id": "firetrap-k",
@@ -4020,7 +4032,9 @@
   "priority": 3,
   "stored_source": "sportsdirect.com",
   "lastVerified": "2026-03",
-  "status": "todo"
+  "status": "flagged",
+  "note": "Flagged: only Frasers Group's generic multi-brand guide on product pages.",
+  "checked": "2026-12-18"
  },
  {
   "id": "frog-k",
@@ -4029,7 +4043,9 @@
   "priority": 3,
   "stored_source": "joules.com",
   "lastVerified": "2026-03",
-  "status": "todo"
+  "status": "flagged",
+  "note": "Flagged: no 'Frog' range found on joules.com.",
+  "checked": "2026-12-18"
  },
  {
   "id": "frugi-k",
