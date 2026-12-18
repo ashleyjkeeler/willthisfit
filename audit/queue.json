@@ -3878,7 +3878,9 @@
   "priority": 3,
   "stored_source": "columbiasportswear.co.uk",
   "lastVerified": "2026-03",
-  "status": "todo"
+  "status": "flagged",
+  "note": "Flagged: 'Press & Hold' bot check on the size guide and kids' pages.",
+  "checked": "2026-12-18"
  },
  {
   "id": "converse-k",
@@ -3887,7 +3889,9 @@
   "priority": 3,
   "stored_source": "converse.com",
   "lastVerified": "2026-03",
-  "status": "todo"
+  "status": "verified",
+  "note": "Verified: Kids' Sneakers 10C–6Y and Infant & Toddler 1C–11C.",
+  "checked": "2026-12-18"
  },
  {
   "id": "coq-k",
@@ -3896,7 +3900,9 @@
   "priority": 3,
   "stored_source": "coq-en-pate.com",
   "lastVerified": "2026-03",
-  "status": "todo"
+  "status": "flagged",
+  "note": "Flagged: official guide is an image only (height and chest); figures quoted in the flag.",
+  "checked": "2026-12-18"
  },
  {
   "id": "craghoppers-k",
@@ -3905,7 +3911,9 @@
   "priority": 3,
   "stored_source": "craghoppers.com",
   "lastVerified": "2026-03",
-  "status": "todo"
+  "status": "verified",
+  "note": "Verified: Kids Sizing Guide, 5–6 to 13.",
+  "checked": "2026-12-18"
  },
  {
   "id": "crewkids-k",
@@ -3914,7 +3922,9 @@
   "priority": 3,
   "stored_source": "crewclothing.co.uk",
   "lastVerified": "2026-03",
-  "status": "todo"
+  "status": "verified",
+  "note": "Verified: boys' Body Measurement table; girls' guide is garment measurements only.",
+  "checked": "2026-12-18"
  },
  {
   "id": "cyrillus-k",
@@ -3923,7 +3933,9 @@
   "priority": 3,
   "stored_source": "cyrillus.co.uk",
   "lastVerified": "2026-03",
-  "status": "todo"
+  "status": "verified",
+  "note": "Verified on cyrillus.fr: girls/boys 2–16 and baby 0–36 months.",
+  "checked": "2026-12-18"
  },
  {
   "id": "dare2b-k",
@@ -3932,7 +3944,9 @@
   "priority": 3,
   "stored_source": "dare2b.com",
   "lastVerified": "2026-03",
-  "status": "todo"
+  "status": "verified",
+  "note": "Verified: Unisex / Boys and Girls charts, 2 to 15–16 years.",
+  "checked": "2026-12-18"
  },
  {
   "id": "debenhams-k",
@@ -3941,7 +3955,9 @@
   "priority": 3,
   "stored_source": "asos.com",
   "lastVerified": "2026-03",
-  "status": "todo"
+  "status": "flagged",
+  "note": "Flagged: no size guide page and no own-label kids' range found.",
+  "checked": "2026-12-18"
  },
  {
   "id": "decathlon-k",

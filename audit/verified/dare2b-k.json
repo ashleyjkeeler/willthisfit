@@ -1,0 +1,217 @@
+{
+ "id": "dare2b-k",
+ "checked": "2026-12",
+ "chartYear": "2026",
+ "sources": [
+  {
+   "label": "Official Dare 2b Size Guide (Kids: Unisex / Boys, and Girls, cm)",
+   "url": "https://www.dare2b.com/size-guide/"
+  }
+ ],
+ "rows": [
+  {
+   "label": "2y",
+   "eu": "92",
+   "height": 92,
+   "chest": [
+    53,
+    55
+   ],
+   "waist": [
+    52,
+    53
+   ]
+  },
+  {
+   "label": "3–4y",
+   "eu": "104",
+   "height": [
+    98,
+    104
+   ],
+   "chest": [
+    55,
+    57
+   ],
+   "waist": [
+    53,
+    54
+   ]
+  },
+  {
+   "label": "5–6y",
+   "eu": "116",
+   "height": [
+    110,
+    116
+   ],
+   "chest": [
+    59,
+    61
+   ],
+   "waist": [
+    55,
+    57
+   ]
+  },
+  {
+   "label": "7–8y",
+   "eu": "128",
+   "height": [
+    122,
+    128
+   ],
+   "chest": [
+    63,
+    67
+   ],
+   "waist": [
+    58,
+    60
+   ]
+  },
+  {
+   "label": "9–10y (boys)",
+   "eu": "140",
+   "height": [
+    135,
+    140
+   ],
+   "chest": [
+    69,
+    73
+   ],
+   "waist": [
+    61,
+    64
+   ]
+  },
+  {
+   "label": "9–10y (girls)",
+   "eu": "140",
+   "height": [
+    135,
+    140
+   ],
+   "chest": [
+    69,
+    73
+   ],
+   "waist": [
+    60,
+    62
+   ]
+  },
+  {
+   "label": "11–12y (boys)",
+   "eu": "152",
+   "height": [
+    146,
+    152
+   ],
+   "chest": [
+    75,
+    79
+   ],
+   "waist": 66
+  },
+  {
+   "label": "11–12y (girls)",
+   "eu": "152",
+   "height": [
+    146,
+    152
+   ],
+   "chest": [
+    74,
+    77
+   ],
+   "waist": 64
+  },
+  {
+   "label": "13y (boys)",
+   "eu": "158",
+   "height": [
+    152,
+    158
+   ],
+   "chest": [
+    79,
+    83
+   ],
+   "waist": 68
+  },
+  {
+   "label": "13y (girls)",
+   "eu": "158",
+   "height": [
+    152,
+    158
+   ],
+   "chest": [
+    77,
+    79
+   ],
+   "waist": 66
+  },
+  {
+   "label": "14y (boys)",
+   "eu": "164",
+   "height": [
+    158,
+    164
+   ],
+   "chest": [
+    83,
+    85
+   ],
+   "waist": 70
+  },
+  {
+   "label": "14y (girls)",
+   "eu": "164",
+   "height": [
+    158,
+    164
+   ],
+   "chest": [
+    81,
+    83
+   ],
+   "waist": 68
+  },
+  {
+   "label": "15–16y (boys)",
+   "eu": "170–176",
+   "height": [
+    170,
+    176
+   ],
+   "chest": [
+    87,
+    89
+   ],
+   "waist": [
+    71,
+    74
+   ]
+  },
+  {
+   "label": "15–16y (girls)",
+   "eu": "170–176",
+   "height": [
+    170,
+    176
+   ],
+   "chest": [
+    85,
+    87
+   ],
+   "waist": [
+    69,
+    71
+   ]
+  }
+ ],
+ "audit": "Two kids' charts, 'Unisex / Boys' and 'Girls'; identical up to 7-8 Years, so those are single rows; 9-10 Years up stored as separate boys'/girls' rows ('boys' = the Unisex / Boys chart). 3–4y 55/52 → 55–57/53–54; 7–8y 64/57 → 63–67/58–60; 9–10y 69/60 → 69–73, waist 61–64 boys/60–62 girls; 11–12y 75/63 → boys 75–79/66, girls 74–77/64; 13y 80/65 → boys 79–83/68, girls 77–79/66. 2y, 14y, 15–16y added. EU as printed. UK/US removed (not printed). Infants (6-60 months) have height only, so not stored."
+}
