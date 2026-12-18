@@ -47,7 +47,7 @@ const CONFIG = {
   DEMO_MODE: false,
 };
 const GOOGLE_READY = /\.apps\.googleusercontent\.com$/.test(CONFIG.GOOGLE_CLIENT_ID);
-export const APP_VERSION = "v1.6.9";
+export const APP_VERSION = "v1.6.10";
 
 // ─── URL AUDIT REPORT (2026-03) ─────────────────────────────────────────────
 // Systematic review of all size chart source URLs. Network fetch not possible
@@ -7609,29 +7609,6 @@ const KIDS_BRANDS = [
     ],
   },
   {
-    id:"burberrykids-k", name:"Burberry Kids", origin:"UK", tier:"premium", lastVerified:"2026-12", chartYear:"2026",
-    sources:[{label:"Official Burberry UK size chart, Boy's Clothes 3Y–14Y (product page → Select Size → Size Chart, cm)",url:"https://uk.burberry.com/check-collar-cotton-polo-shirt-p81055711",checked:"2026-12"},{label:"Official Burberry UK size chart, Girl's Clothes 3Y–14Y (same figures)",url:"https://uk.burberry.com/check-collar-cotton-polo-shirt-dress-p81055851",checked:"2026-12"},{label:"Official Burberry UK size chart, Baby Clothes 6M–2Y",url:"https://uk.burberry.com/check-trim-cotton-t-shirt-p81089031",checked:"2026-12"}],
-    notes:"Iconic British luxury house with a kids range. Sizing follows UK age conventions with a classic tailored fit. Outerwear particularly generous; knitwear slimmer. Trench coats and heritage pieces are excellent secondhand investments — iconic and durable.",
-    fit:"UK age — classic tailored fit, outerwear generous", inconsistencyWarning:false, confidence:79,
-    verifiedBy:"official-page",
-    sizes:[
-      {label:"2Y",uk:"2Y",chest:52,waist:50.5,height:92},
-      {label:"3Y",uk:"3Y",chest:54.5,waist:52.5,height:98},
-      {label:"4Y",uk:"4Y",chest:56,waist:54.5,height:104},
-      {label:"5Y",uk:"5Y",chest:58,waist:55,height:110},
-      {label:"6Y",uk:"6Y",chest:60.5,waist:56,height:116},
-      {label:"7Y",uk:"7Y",chest:63,waist:57,height:122},
-      {label:"8Y",uk:"8Y",chest:64,waist:59,height:128},
-      {label:"10Y",uk:"10Y",chest:71,waist:63.5,height:140},
-      {label:"12Y",uk:"12Y",chest:78,waist:68,height:152},
-      {label:"14Y",uk:"14Y",chest:86,waist:73,height:164},
-      {label:"Baby 6M",chest:45.5,waist:45,height:68},
-      {label:"Baby 9M",chest:47,waist:46.5,height:74},
-      {label:"Baby 12M",chest:49.5,waist:48.75,height:80},
-      {label:"Baby 18M",chest:51,waist:49.75,height:86},
-    ],
-  },
-  {
     id:"ralphkids-k", name:"Ralph Lauren Kids (Polo)", origin:"US", tier:"premium", lastVerified:"2026-03", chartYear:"2026",
     sources:[{label:"Official size guide",url:"https://www.ralphlauren.co.uk/en/size-guide",checked:"2026-03"}],
     notes:"Preppy American heritage brand. Kids sizing runs slightly large for UK children — especially in shirts and outerwear. UK age equivalent tends to be one age below the label. A classic secondhand buy; Polo shirts in particular hold value and quality well.",
@@ -13035,6 +13012,7 @@ function MeasureGuideModal({ gender, onClose }) {
 
 // ─── ABOUT MODAL ─────────────────────────────────────────────────────────────
 const CHANGELOG = [
+  ["v1.6.10","2026-12-18","Merged the two Burberry kids' entries into one. Both already held the same official chart (baby 6 months up to 14Y), so no sizes have changed; the old Burberry Kids page now forwards to the Burberry kids' page."],
   ["v1.6.9","2026-12-17","Data audit, batch 45 (kids' brands): Bobux, Burberry (both kids' entries) and Carter's re-checked against the brands' own size guides and corrected (e.g. Bobux Soft Sole M is EU 19/UK 3 for a 105–118 mm foot, not EU 19–20/UK 3–4, and its full EU 15–39 range is now listed with foot lengths; Burberry 14Y is an 86 cm chest and 73 cm waist, not 83/67, and now runs from 6 months to 14Y; Carter's now lists girls' and boys' chests separately from 2T and runs to size 14). Flagged as unverified: Bonpoint (its guide gives height only), Cath Kidston kids (no kids' chart of its own) and Catimini (site closed for a relaunch). Carlijn Q was skipped because its website wouldn't load."],
   ["v1.6.8","2026-12-16","Data audit, batch 44 (kids' brands): Accessorize, adidas and Armani kids' charts re-checked against the brands' own size guides and corrected (e.g. Accessorize 9–10y is a 72 cm chest and 62 cm waist, not 74/66, and now uses its own 3–4y to 11–12y sizes; adidas 11–12y is for heights 147–152 cm, not 140–152, and now runs 1–2y to 15–16y with hips and inside leg; Armani 12A is a 77 cm chest and 67.8 cm waist, not 76/63, and now runs 4A–16A with hips). Flagged as unverified: Aldi, Berghaus and Bluezoo kids (no official kids' chart), ASICS kids (its guide gives age and height only) and Bobo Choses (garment measurements only)."],
   ["v1.6.7","2026-12-15","Data audit, batch 43: Vans, Weird Fish, Woolrich (both entries) and Wrangler men's charts re-checked against the brands' own size guides and corrected (e.g. Wrangler L is a 108 cm chest and 91.5 cm waist, not 103/88, and now runs XS–6XL; Weird Fish XL is a 117 cm chest and 104 cm waist, not 112/98, and now runs S–5XL; Woolrich M is a 91–97 cm chest and 80–86 cm waist, not 98/84, and now runs to 4XL; Vans L is a 104–112 cm chest, not 100). Flagged as unverified: Universal Works, Vivienne Westwood and Wax London (their size guides describe the garment, not the body)."],

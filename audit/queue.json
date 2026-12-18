@@ -3823,9 +3823,9 @@
   "priority": 3,
   "stored_source": "uk.burberry.com",
   "lastVerified": "2026-03",
-  "status": "verified",
-  "note": "Verified: same charts as burberry-k (duplicate entry).",
-  "checked": "2026-12-17"
+  "status": "merged",
+  "note": "Merged into burberry-k (identical official charts), approved by Ashley 18 Dec.",
+  "checked": "2026-12-18"
  },
  {
   "id": "carlijnq-k",
