@@ -47,7 +47,7 @@ const CONFIG = {
   DEMO_MODE: false,
 };
 const GOOGLE_READY = /\.apps\.googleusercontent\.com$/.test(CONFIG.GOOGLE_CLIENT_ID);
-export const APP_VERSION = "v1.6.1";
+export const APP_VERSION = "v1.6.2";
 
 // ─── URL AUDIT REPORT (2026-03) ─────────────────────────────────────────────
 // Systematic review of all size chart source URLs. Network fetch not possible
@@ -12860,6 +12860,7 @@ function MeasureGuideModal({ gender, onClose }) {
 
 // ─── ABOUT MODAL ─────────────────────────────────────────────────────────────
 const CHANGELOG = [
+  ["v1.6.2","2026-12-21","Site verified with Google Search Console so the brand size guides can be submitted to Google. Anonymous visit counting is now switched on."],
   ["v1.6.1","2026-12-09","Publishing fix: since 9 November a build setting had been cancelling every update before it reached the live site, so v1.5.23 to v1.6.0 (audit batches 23–36 and the new size guides) are published with this release."],
   ["v1.6.0","2026-12-09","Brand size guides: every brand now has its own page at willthisfit.me/size-guide/ (480 pages, plus Marks & Spencer vintage sizes by decade), readable without the app, with a cm/inch switch, sortable columns you can show or hide, the audit status and the brand's own source. Pages are built from the same data as the app, and only charts re-checked against the brand's own guide are offered to search engines. Anonymous visit counts: no cookies, no IP addresses stored, Do Not Track respected (details in Privacy). The Wardrobe leaderboard now opens once 10 people have joined it; until then it invites founding contributors. Footer audit figure now counts itself instead of saying 34."],
   ["v1.5.36","2026-12-09","Data audit, batch 36: New Balance, Norrøna, On and Organic Basics men's charts re-checked against the brands' own size guides and corrected (e.g. New Balance M is a 97–104 cm chest, not 102, and now runs XS–3XL with hips, from New Balance itself rather than a stockist; On M is a 97–102 cm chest, not 94; Norrøna XL is a 109–114 cm chest, not 108; Organic Basics publishes chest only, so waist was removed and XS dropped). Norse Projects, Nudie Jeans (both entries) and Oliver Spencer flagged: none publishes a body chart (Nudie Jeans and Oliver Spencer give garment measurements only). Conversions not printed by a brand were removed."],
