@@ -4054,7 +4054,9 @@
   "priority": 3,
   "stored_source": "frugi.com",
   "lastVerified": "2026-03",
-  "status": "todo"
+  "status": "skipped",
+  "note": "Skipped: frugi.com never finished loading in the built-in browser (3 attempts, Dec 2026); retry next run.",
+  "checked": "2026-12-21"
  },
  {
   "id": "gap-k-old",
@@ -4063,7 +4065,9 @@
   "priority": 3,
   "stored_source": "gap.co.uk",
   "lastVerified": "2026-03",
-  "status": "todo"
+  "status": "verified",
+  "note": "Verified: gap.co.uk/size-guide (Children's, Girls, Boys clothing, CM tab). Same data as gap-k; duplicate entry.",
+  "checked": "2026-12-21"
  },
  {
   "id": "gap-k",
@@ -4072,7 +4076,9 @@
   "priority": 3,
   "stored_source": "gap.co.uk",
   "lastVerified": "2026-02",
-  "status": "todo"
+  "status": "verified",
+  "note": "Verified: gap.co.uk/size-guide (Children's, Girls, Boys clothing, CM tab).",
+  "checked": "2026-12-21"
  },
  {
   "id": "asda-k",
@@ -4081,7 +4087,9 @@
   "priority": 3,
   "stored_source": "direct.asda.com",
   "lastVerified": "2026-03",
-  "status": "todo"
+  "status": "verified",
+  "note": "Verified: product-page Girls'/Boys' Size Charts (direct.asda.com/george/size-guide is 410).",
+  "checked": "2026-12-21"
  },
  {
   "id": "guesskids-k",
@@ -4090,7 +4098,9 @@
   "priority": 3,
   "stored_source": "guess.eu",
   "lastVerified": "2026-03",
-  "status": "todo"
+  "status": "verified",
+  "note": "Verified: guess.com product-page Size & Fit (Junior Girl / Junior Boy apparel); guess.eu size guide gone.",
+  "checked": "2026-12-21"
  },
  {
   "id": "hm-k",
@@ -4099,7 +4109,9 @@
   "priority": 3,
   "stored_source": "www2.hm.com",
   "lastVerified": "2026-03",
-  "status": "todo"
+  "status": "verified",
+  "note": "Verified: product-page Size Guide - Kids (all ranges, Girl/Boy 7-14+); old URL returns 500.",
+  "checked": "2026-12-21"
  },
  {
   "id": "hm2-k",
@@ -4108,7 +4120,9 @@
   "priority": 3,
   "stored_source": "www2.hm.com",
   "lastVerified": "2026-03",
-  "status": "todo"
+  "status": "verified",
+  "note": "Verified: no separate teen chart; 9-10Y to 14Y+ rows of the Kids guide (9-14Y products use it). Subset of hm-k.",
+  "checked": "2026-12-21"
  },
  {
   "id": "hanna-k",
@@ -4117,7 +4131,9 @@
   "priority": 3,
   "stored_source": "hannaandersson.com",
   "lastVerified": "2026-03",
-  "status": "todo"
+  "status": "flagged",
+  "note": "Flagged: size guide URL 410, site then blocked the browser ('Access to this page has been denied').",
+  "checked": "2026-12-21"
  },
  {
   "id": "hatleyfarm-k",

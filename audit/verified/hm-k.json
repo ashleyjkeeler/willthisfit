@@ -1,0 +1,479 @@
+{
+ "id": "hm-k",
+ "checked": "2026-12",
+ "chartYear": "2026",
+ "sources": [
+  {
+   "label": "Official H&M UK product-page Size Guide - Kids (all size ranges, Girl and Boy 7-14+ years, cm)",
+   "url": "https://www2.hm.com/en_gb/productpage.1373404002.html"
+  },
+  {
+   "label": "Same guide on a Kids 9-14Y product",
+   "url": "https://www2.hm.com/en_gb/productpage.1366040001.html"
+  }
+ ],
+ "rows": [
+  {
+   "label": "<0–1M",
+   "eu": "44",
+   "height": 44,
+   "chest": [
+    32,
+    34
+   ],
+   "waist": [
+    32,
+    34
+   ]
+  },
+  {
+   "label": "0–1M",
+   "eu": "50",
+   "height": 50,
+   "chest": [
+    35,
+    37
+   ],
+   "waist": [
+    35,
+    37
+   ]
+  },
+  {
+   "label": "1–2M",
+   "eu": "56",
+   "height": 56,
+   "chest": [
+    38,
+    40
+   ],
+   "waist": [
+    38,
+    40
+   ]
+  },
+  {
+   "label": "2–4M",
+   "eu": "62",
+   "height": 62,
+   "chest": [
+    41,
+    43
+   ],
+   "waist": [
+    41,
+    43
+   ]
+  },
+  {
+   "label": "4–6M",
+   "eu": "68",
+   "height": 68,
+   "chest": [
+    44,
+    46
+   ],
+   "waist": [
+    43,
+    45
+   ]
+  },
+  {
+   "label": "6–9M",
+   "eu": "74",
+   "height": 74,
+   "chest": [
+    46,
+    48
+   ],
+   "waist": [
+    47,
+    49
+   ]
+  },
+  {
+   "label": "9–12M",
+   "eu": "80",
+   "height": 80,
+   "chest": [
+    48,
+    50
+   ],
+   "waist": [
+    49,
+    50
+   ]
+  },
+  {
+   "label": "12–18M",
+   "eu": "86",
+   "height": 86,
+   "chest": [
+    50,
+    52
+   ],
+   "waist": [
+    50,
+    51
+   ]
+  },
+  {
+   "label": "1½–2Y",
+   "eu": "92",
+   "height": 92,
+   "chest": [
+    52,
+    54
+   ],
+   "waist": [
+    51,
+    53
+   ],
+   "hips": [
+    53,
+    55
+   ]
+  },
+  {
+   "label": "2–3Y",
+   "eu": "98",
+   "height": 98,
+   "chest": [
+    54,
+    56
+   ],
+   "waist": [
+    52,
+    54
+   ],
+   "hips": [
+    55,
+    57
+   ]
+  },
+  {
+   "label": "3–4Y",
+   "eu": "104",
+   "height": 104,
+   "chest": [
+    56,
+    58
+   ],
+   "waist": [
+    54,
+    55
+   ],
+   "hips": [
+    57,
+    59
+   ]
+  },
+  {
+   "label": "4–5Y",
+   "eu": "110",
+   "height": 110,
+   "chest": [
+    58,
+    60
+   ],
+   "waist": [
+    56,
+    58
+   ],
+   "hips": [
+    59,
+    61
+   ]
+  },
+  {
+   "label": "5–6Y",
+   "eu": "116",
+   "height": 116,
+   "chest": [
+    60,
+    62
+   ],
+   "waist": [
+    58,
+    59
+   ],
+   "hips": [
+    62,
+    64
+   ]
+  },
+  {
+   "label": "6–7Y",
+   "eu": "122",
+   "height": 122,
+   "chest": [
+    62,
+    65
+   ],
+   "waist": [
+    59,
+    61
+   ],
+   "hips": [
+    65,
+    67
+   ]
+  },
+  {
+   "label": "7–8Y",
+   "eu": "128",
+   "height": 128,
+   "chest": [
+    65,
+    67
+   ],
+   "waist": [
+    59,
+    61
+   ],
+   "hips": [
+    68,
+    70
+   ]
+  },
+  {
+   "label": "8–9Y (girls)",
+   "eu": "134",
+   "height": 134,
+   "chest": [
+    68,
+    70
+   ],
+   "waist": [
+    61,
+    62
+   ],
+   "hips": [
+    71,
+    74
+   ]
+  },
+  {
+   "label": "8–9Y (boys)",
+   "eu": "134",
+   "height": 134,
+   "chest": [
+    68,
+    70
+   ],
+   "waist": [
+    61,
+    63
+   ],
+   "hips": [
+    71,
+    73
+   ]
+  },
+  {
+   "label": "9–10Y (girls)",
+   "eu": "140",
+   "height": 140,
+   "chest": [
+    71,
+    73
+   ],
+   "waist": [
+    62,
+    64
+   ],
+   "hips": [
+    74,
+    77
+   ]
+  },
+  {
+   "label": "9–10Y (boys)",
+   "eu": "140",
+   "height": 140,
+   "chest": [
+    71,
+    73
+   ],
+   "waist": [
+    63,
+    65
+   ],
+   "hips": [
+    74,
+    76
+   ]
+  },
+  {
+   "label": "10–11Y (girls)",
+   "eu": "146",
+   "height": 146,
+   "chest": [
+    74,
+    76
+   ],
+   "waist": [
+    64,
+    65
+   ],
+   "hips": [
+    78,
+    81
+   ]
+  },
+  {
+   "label": "10–11Y (boys)",
+   "eu": "146",
+   "height": 146,
+   "chest": [
+    74,
+    76
+   ],
+   "waist": [
+    65,
+    67
+   ],
+   "hips": [
+    77,
+    79
+   ]
+  },
+  {
+   "label": "11–12Y (girls)",
+   "eu": "152",
+   "height": 152,
+   "chest": [
+    77,
+    79
+   ],
+   "waist": [
+    65,
+    67
+   ],
+   "hips": [
+    81,
+    84
+   ]
+  },
+  {
+   "label": "11–12Y (boys)",
+   "eu": "152",
+   "height": 152,
+   "chest": [
+    77,
+    79
+   ],
+   "waist": [
+    67,
+    69
+   ],
+   "hips": [
+    80,
+    82
+   ]
+  },
+  {
+   "label": "12–13Y (girls)",
+   "eu": "158",
+   "height": 158,
+   "chest": [
+    80,
+    82
+   ],
+   "waist": [
+    67,
+    68
+   ],
+   "hips": [
+    85,
+    87
+   ]
+  },
+  {
+   "label": "12–13Y (boys)",
+   "eu": "158",
+   "height": 158,
+   "chest": [
+    80,
+    82
+   ],
+   "waist": [
+    69,
+    71
+   ],
+   "hips": [
+    83,
+    85
+   ]
+  },
+  {
+   "label": "13–14Y (girls)",
+   "eu": "164",
+   "height": 164,
+   "chest": [
+    83,
+    85
+   ],
+   "waist": [
+    68,
+    70
+   ],
+   "hips": [
+    88,
+    90
+   ]
+  },
+  {
+   "label": "13–14Y (boys)",
+   "eu": "164",
+   "height": 164,
+   "chest": [
+    83,
+    85
+   ],
+   "waist": [
+    71,
+    73
+   ],
+   "hips": [
+    86,
+    88
+   ]
+  },
+  {
+   "label": "14Y+ (girls)",
+   "eu": "170",
+   "height": 170,
+   "chest": [
+    86,
+    88
+   ],
+   "waist": [
+    70,
+    72
+   ],
+   "hips": [
+    91,
+    93
+   ]
+  },
+  {
+   "label": "14Y+ (boys)",
+   "eu": "170",
+   "height": 170,
+   "chest": [
+    86,
+    88
+   ],
+   "waist": [
+    73,
+    75
+   ],
+   "hips": [
+    89,
+    91
+   ]
+  }
+ ],
+ "audit": "Stored URL (customer-service/size-guide/kids.html) returns HTTP 500; H&M's Sizing FAQ says the size guide is on each product page. 'Size Guide - Kids' read range by range (0-7Y: <0-2M, 2-9M, 9M-2Y, 2-5Y, 5-7Y; 7-14+Y: Girl and Boy, 7-10Y, 10-13Y, 13Y-14Y+). One EUR/Height per size (stored as eu and height), chest, waist, low hip (stored as hips from 1½-2Y; blank for babies), cm. Girls and boys share chest and height; from 8-9Y they differ in waist and hips, so separate rows there (7-8Y identical). Old 3-4y 56/53 -> 56-58/54-55; 6-7y 63/57 -> 62-65/59-61; 9-10y 71/62 -> 71-73/62-64 girls, 63-65 boys; 11-12y 78/65 -> 77-79/65-67 girls, 67-69 boys. Baby sizes <0-1M to 12-18M, 13-14Y, 14Y+ and hips added; height ranges replaced by the single printed EUR height; UK/US labels removed (UK column is the age label)."
+}
