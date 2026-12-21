@@ -1,0 +1,313 @@
+{
+ "id": "jacadi-k",
+ "checked": "2026-12",
+ "chartYear": "2026",
+ "sources": [
+  {
+   "label": "Official Jacadi UK size guide (Clothes and swimwear: Newborn and toddler, Child girl, Child boy; inches)",
+   "url": "https://www.jacadi.co.uk/size-chart"
+  }
+ ],
+ "rows": [
+  {
+   "label": "0M",
+   "height": 50.0,
+   "chest": 34.0,
+   "waist": 31.0,
+   "hips": 36.1,
+   "_in": {
+    "height": "19.7",
+    "chest": "13.4",
+    "waist": "12.2",
+    "hips": "14.2"
+   }
+  },
+  {
+   "label": "1M",
+   "height": 53.3,
+   "chest": 35.6,
+   "waist": 33.0,
+   "hips": 38.1,
+   "_in": {
+    "height": "21",
+    "chest": "14",
+    "waist": "13",
+    "hips": "15"
+   }
+  },
+  {
+   "label": "3M",
+   "height": 61.0,
+   "chest": 40.6,
+   "waist": 35.6,
+   "hips": 43.2,
+   "_in": {
+    "height": "24",
+    "chest": "16",
+    "waist": "14",
+    "hips": "17"
+   }
+  },
+  {
+   "label": "6M",
+   "height": 66.0,
+   "chest": 43.2,
+   "waist": 40.6,
+   "hips": 45.7,
+   "_in": {
+    "height": "26",
+    "chest": "17",
+    "waist": "16",
+    "hips": "18"
+   }
+  },
+  {
+   "label": "12M",
+   "height": 73.7,
+   "chest": 45.7,
+   "waist": 43.2,
+   "hips": 48.3,
+   "_in": {
+    "height": "29",
+    "chest": "18",
+    "waist": "17",
+    "hips": "19"
+   }
+  },
+  {
+   "label": "18M",
+   "height": 81.3,
+   "chest": 48.3,
+   "waist": 45.7,
+   "hips": 50.8,
+   "_in": {
+    "height": "32",
+    "chest": "19",
+    "waist": "18",
+    "hips": "20"
+   }
+  },
+  {
+   "label": "24M",
+   "height": 88.9,
+   "chest": 50.8,
+   "waist": 48.3,
+   "hips": 53.3,
+   "_in": {
+    "height": "35",
+    "chest": "20",
+    "waist": "19",
+    "hips": "21"
+   }
+  },
+  {
+   "label": "36M",
+   "height": 96.0,
+   "chest": 54.1,
+   "waist": 51.1,
+   "hips": 55.1,
+   "_in": {
+    "height": "37.8",
+    "chest": "21.3",
+    "waist": "20.1",
+    "hips": "21.7"
+   }
+  },
+  {
+   "label": "2Y",
+   "height": 88.9,
+   "chest": 50.8,
+   "waist": 48.3,
+   "hips": 48.3,
+   "_in": {
+    "height": "35",
+    "chest": "20",
+    "waist": "19",
+    "hips": "19"
+   }
+  },
+  {
+   "label": "3Y",
+   "height": 96.5,
+   "chest": 53.3,
+   "waist": 50.8,
+   "hips": 53.3,
+   "_in": {
+    "height": "38",
+    "chest": "21",
+    "waist": "20",
+    "hips": "21"
+   }
+  },
+  {
+   "label": "4Y (girls)",
+   "height": 104.1,
+   "chest": 54.6,
+   "waist": 50.8,
+   "hips": 55.9,
+   "_in": {
+    "height": "41",
+    "chest": "21.5",
+    "waist": "20",
+    "hips": "22"
+   }
+  },
+  {
+   "label": "4Y (boys)",
+   "height": 104.1,
+   "chest": 55.9,
+   "waist": 52.1,
+   "hips": 57.9,
+   "_in": {
+    "height": "41",
+    "chest": "22",
+    "waist": "20.5",
+    "hips": "22.8"
+   }
+  },
+  {
+   "label": "5Y (girls)",
+   "height": 109.2,
+   "chest": 55.9,
+   "waist": 53.3,
+   "hips": 58.4,
+   "_in": {
+    "height": "43",
+    "chest": "22",
+    "waist": "21",
+    "hips": "23"
+   }
+  },
+  {
+   "label": "5Y (boys)",
+   "height": 109.2,
+   "chest": 57.9,
+   "waist": 53.3,
+   "hips": 58.4,
+   "_in": {
+    "height": "43",
+    "chest": "22.8",
+    "waist": "21",
+    "hips": "23"
+   }
+  },
+  {
+   "label": "6Y (girls)",
+   "height": 116.8,
+   "chest": 58.4,
+   "waist": 53.3,
+   "hips": 61.0,
+   "_in": {
+    "height": "46",
+    "chest": "23",
+    "waist": "21",
+    "hips": "24"
+   }
+  },
+  {
+   "label": "6Y (boys)",
+   "height": 116.8,
+   "chest": 58.4,
+   "waist": 54.6,
+   "hips": 63.5,
+   "_in": {
+    "height": "46",
+    "chest": "23",
+    "waist": "21.5",
+    "hips": "25"
+   }
+  },
+  {
+   "label": "7Y (girls)",
+   "height": 121.9,
+   "chest": 61.0,
+   "waist": 55.9,
+   "hips": 66.0,
+   "_in": {
+    "height": "48",
+    "chest": "24",
+    "waist": "22",
+    "hips": "26"
+   }
+  },
+  {
+   "label": "7Y (boys)",
+   "height": 121.9,
+   "chest": 61.0,
+   "waist": 55.9,
+   "hips": 64.8,
+   "_in": {
+    "height": "48",
+    "chest": "24",
+    "waist": "22",
+    "hips": "25.5"
+   }
+  },
+  {
+   "label": "8Y",
+   "height": 127.0,
+   "chest": 63.5,
+   "waist": 55.9,
+   "hips": 68.6,
+   "_in": {
+    "height": "50",
+    "chest": "25",
+    "waist": "22",
+    "hips": "27"
+   }
+  },
+  {
+   "label": "10Y (girls)",
+   "height": 139.7,
+   "chest": 68.6,
+   "waist": 61.0,
+   "hips": 76.2,
+   "_in": {
+    "height": "55",
+    "chest": "27",
+    "waist": "24",
+    "hips": "30"
+   }
+  },
+  {
+   "label": "10Y (boys)",
+   "height": 139.7,
+   "chest": 68.6,
+   "waist": 62.2,
+   "hips": 73.7,
+   "_in": {
+    "height": "55",
+    "chest": "27",
+    "waist": "24.5",
+    "hips": "29"
+   }
+  },
+  {
+   "label": "12Y (girls)",
+   "height": 152.4,
+   "chest": 76.2,
+   "waist": 63.5,
+   "hips": 83.8,
+   "_in": {
+    "height": "60",
+    "chest": "30",
+    "waist": "25",
+    "hips": "33"
+   }
+  },
+  {
+   "label": "12Y (boys)",
+   "height": 152.4,
+   "chest": 76.2,
+   "waist": 66.0,
+   "hips": 81.3,
+   "_in": {
+    "height": "60",
+    "chest": "30",
+    "waist": "26",
+    "hips": "32"
+   }
+  }
+ ],
+ "audit": "Stored URL (/size-guide) returns HTTP 500; the site footer links /size-chart. The UK guide prints inches only ('Measures in inch'), converted at 2.54 and rounded to 0.1 (originals in _in). Girls and boys identical at 2Y, 3Y, 8Y; separate rows otherwise. Old 2y 52/51 (height 83-86) -> 50.8/48.3 (88.9); old 4y 57/54 -> 54.6/50.8 girls, 55.9/52.1 boys; old 8y 66/58 -> 63.5/55.9; old 10y 72/62 -> 68.6/61 girls, 68.6/62.2 boys; old 12y 78/65 -> 76.2/63.5 girls, 76.2/66 boys. 0M-36M, 7Y and hips added; UK/US/EU removed (not printed). No 14Y row in the guide."
+}

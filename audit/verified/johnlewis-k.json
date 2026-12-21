@@ -1,0 +1,235 @@
+{
+ "id": "johnlewis-k",
+ "checked": "2026-12",
+ "chartYear": "2026",
+ "sources": [
+  {
+   "label": "Official John Lewis product-page size chart, Boys' Shirts & Tops (cm)",
+   "url": "https://www.johnlewis.com/john-lewis-kids-crew-neck-t-shirts-pack-of-2-white/p114463472"
+  },
+  {
+   "label": "Same boys' chart on a second own-brand product",
+   "url": "https://www.johnlewis.com/john-lewis-kids-dino-wheels-t-shirt-olivine/p116077095"
+  },
+  {
+   "label": "Official John Lewis product-page Girls Shirts & Tops Size Guide (inch/cm)",
+   "url": "https://www.johnlewis.com/john-lewis-kids-sequinned-bow-star-long-sleeve-top-cream/p115950255"
+  }
+ ],
+ "rows": [
+  {
+   "label": "2y",
+   "uk": "2",
+   "height": 92,
+   "chest": 52.5,
+   "waist": 50.5
+  },
+  {
+   "label": "3y",
+   "uk": "3",
+   "height": 98,
+   "chest": 54,
+   "waist": 52.5
+  },
+  {
+   "label": "4y",
+   "uk": "4",
+   "height": 104,
+   "chest": 56,
+   "waist": 54.5
+  },
+  {
+   "label": "5y",
+   "uk": "5",
+   "height": 110,
+   "chest": 58,
+   "waist": 55
+  },
+  {
+   "label": "6y",
+   "uk": "6",
+   "height": 116,
+   "chest": 60.5,
+   "waist": 56
+  },
+  {
+   "label": "7y",
+   "uk": "7",
+   "height": 122,
+   "chest": 63,
+   "waist": 57
+  },
+  {
+   "label": "8y (girls)",
+   "uk": "8",
+   "height": 128,
+   "chest": 65,
+   "waist": 58,
+   "_in": {
+    "height": "50.5",
+    "chest": "25.5",
+    "waist": "23"
+   }
+  },
+  {
+   "label": "8y (boys)",
+   "uk": "8",
+   "height": 128,
+   "chest": 64,
+   "waist": 59
+  },
+  {
+   "label": "9y (girls)",
+   "uk": "9",
+   "height": 134,
+   "chest": 68,
+   "waist": 60,
+   "_in": {
+    "height": "53",
+    "chest": "27",
+    "waist": "23.5"
+   }
+  },
+  {
+   "label": "9y (boys)",
+   "uk": "9",
+   "height": 134,
+   "chest": 67.5,
+   "waist": 61
+  },
+  {
+   "label": "10y (girls)",
+   "uk": "10",
+   "height": 140,
+   "chest": 71.5,
+   "waist": 62,
+   "_in": {
+    "height": "55.5",
+    "chest": "28",
+    "waist": "24"
+   }
+  },
+  {
+   "label": "10y (boys)",
+   "uk": "10",
+   "height": 140,
+   "chest": 71,
+   "waist": 63.5
+  },
+  {
+   "label": "11y (girls)",
+   "uk": "11",
+   "height": 146,
+   "chest": 75,
+   "waist": 63.5,
+   "_in": {
+    "height": "57.5",
+    "chest": "29.5",
+    "waist": "25"
+   }
+  },
+  {
+   "label": "11y (boys)",
+   "uk": "11",
+   "height": 146,
+   "chest": 73.5,
+   "waist": 66
+  },
+  {
+   "label": "12y (girls)",
+   "uk": "12",
+   "height": 152,
+   "chest": 78,
+   "waist": 65.5,
+   "_in": {
+    "height": "60",
+    "chest": "31",
+    "waist": "25.5"
+   }
+  },
+  {
+   "label": "12y (boys)",
+   "uk": "12",
+   "height": 152,
+   "chest": 78,
+   "waist": 68
+  },
+  {
+   "label": "13y (girls)",
+   "uk": "13",
+   "height": 158,
+   "chest": 80,
+   "waist": 66,
+   "_in": {
+    "height": "62.5",
+    "chest": "31.5",
+    "waist": "26"
+   }
+  },
+  {
+   "label": "13y (boys)",
+   "uk": "13",
+   "height": 158,
+   "chest": 82.5,
+   "waist": 70.5
+  },
+  {
+   "label": "14y (girls)",
+   "uk": "14",
+   "height": 164,
+   "chest": 82.5,
+   "waist": 67,
+   "_in": {
+    "height": "64",
+    "chest": "32.5",
+    "waist": "26.5"
+   }
+  },
+  {
+   "label": "14y (boys)",
+   "uk": "14",
+   "height": 164,
+   "chest": 86,
+   "waist": 73
+  },
+  {
+   "label": "15y (girls)",
+   "uk": "15",
+   "height": 165,
+   "chest": 85,
+   "waist": 68,
+   "_in": {
+    "height": "64.5",
+    "chest": "33.5",
+    "waist": "27"
+   }
+  },
+  {
+   "label": "15y (boys)",
+   "uk": "15",
+   "height": 170,
+   "chest": 89,
+   "waist": 75
+  },
+  {
+   "label": "16y (girls)",
+   "uk": "16",
+   "height": 166,
+   "chest": 87,
+   "waist": 69,
+   "_in": {
+    "height": "65",
+    "chest": "34.5",
+    "waist": "27"
+   }
+  },
+  {
+   "label": "16y (boys)",
+   "uk": "16",
+   "height": 176,
+   "chest": 91.5,
+   "waist": 76
+  }
+ ],
+ "audit": "Both stored size-guide URLs are dead (/inspiration/... 404; /content/size-guides/children-size-guide renders an empty page). Own-brand product pages carry a 'Size chart': Boys' Shirts & Tops (age, chest, height, waist, inside leg; cm) and Girls Shirts & Tops Size Guide (age, height, chest, waist; inch/cm). Identical 2-7 years, separate rows from 8 years; cm as printed. Boys' inside leg (2y 38 ... 16y 82 cm) not stored, as this is a tops entry. The girls' 2 years height cell prints '36.5 92' (no slash); 92 cm used. Girls' heights stop rising after 14 (164, 165, 166 cm), as printed. Old 2-3y 54/53 -> 2y 52.5/50.5, 3y 54/52.5; old 5-6y 60/56 -> 5y 58/55, 6y 60.5/56; old 9-10y 68/60 -> 9y 68/60 girls, 67.5/61 boys, 10y 71.5/62 girls, 71/63.5 boys; old 13-14y 80/66 -> 13y 80/66 girls, 82.5/70.5 boys, 14y 82.5/67 girls, 86/73 boys. Two-year bands replaced by the single years printed; 15y and 16y added; EU/US removed (not printed)."
+}

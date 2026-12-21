@@ -1,0 +1,166 @@
+{
+ "id": "hummel-k",
+ "checked": "2026-12",
+ "chartYear": "2026",
+ "sources": [
+  {
+   "label": "Official hummel size guide (Babies clothing and Kids Clothing tables, cm)",
+   "url": "https://hummel.net/pages/size-guide"
+  }
+ ],
+ "rows": [
+  {
+   "label": "56 (0–1m)",
+   "eu": "56",
+   "height": 56,
+   "chest": 41,
+   "waist": 41,
+   "hips": 41
+  },
+  {
+   "label": "62 (2–4m)",
+   "eu": "62",
+   "height": 62,
+   "chest": 43,
+   "waist": 43,
+   "hips": 43
+  },
+  {
+   "label": "68 (4–6m)",
+   "eu": "68",
+   "height": 68,
+   "chest": 45,
+   "waist": 45,
+   "hips": 45
+  },
+  {
+   "label": "74 (6–9m)",
+   "eu": "74",
+   "height": 74,
+   "chest": 47,
+   "waist": 47,
+   "hips": 47
+  },
+  {
+   "label": "80 (9–12m)",
+   "eu": "80",
+   "height": 80,
+   "chest": 49,
+   "waist": 49,
+   "hips": 49
+  },
+  {
+   "label": "86 (15–18m)",
+   "eu": "86",
+   "height": 86,
+   "chest": 51,
+   "waist": 51,
+   "hips": 51
+  },
+  {
+   "label": "92 (2y)",
+   "eu": "92",
+   "height": 92,
+   "chest": 53,
+   "waist": 53,
+   "hips": 53
+  },
+  {
+   "label": "98 (3y)",
+   "eu": "98",
+   "height": 98,
+   "chest": 55,
+   "waist": 55,
+   "hips": 55
+  },
+  {
+   "label": "104 (4y)",
+   "eu": "104",
+   "height": 104,
+   "chest": 57,
+   "waist": 54,
+   "hips": 58
+  },
+  {
+   "label": "110 (5y)",
+   "eu": "110",
+   "height": 110,
+   "chest": 59,
+   "waist": 56,
+   "hips": 61
+  },
+  {
+   "label": "116 (6y)",
+   "eu": "116",
+   "height": 116,
+   "chest": 61,
+   "waist": 58,
+   "hips": 64
+  },
+  {
+   "label": "122 (7y)",
+   "eu": "122",
+   "height": 122,
+   "chest": 64,
+   "waist": 60,
+   "hips": 67
+  },
+  {
+   "label": "128 (8y)",
+   "eu": "128",
+   "height": 128,
+   "chest": 67,
+   "waist": 61.5,
+   "hips": 70
+  },
+  {
+   "label": "134 (9y)",
+   "eu": "134",
+   "height": 134,
+   "chest": 70,
+   "waist": 63,
+   "hips": 73
+  },
+  {
+   "label": "140 (10y)",
+   "eu": "140",
+   "height": 140,
+   "chest": 73,
+   "waist": 64.5,
+   "hips": 76
+  },
+  {
+   "label": "146 (11y)",
+   "eu": "146",
+   "height": 146,
+   "chest": 76,
+   "waist": 66,
+   "hips": 79
+  },
+  {
+   "label": "152 (12y)",
+   "eu": "152",
+   "height": 152,
+   "chest": 79,
+   "waist": 67.5,
+   "hips": 82
+  },
+  {
+   "label": "164 (14y)",
+   "eu": "164",
+   "height": 164,
+   "chest": 83,
+   "waist": 70.5,
+   "hips": 87
+  },
+  {
+   "label": "176 (16y)",
+   "eu": "176",
+   "height": 176,
+   "chest": 88,
+   "waist": 73.5,
+   "hips": 92
+  }
+ ],
+ "audit": "hummel.net/size-guide now redirects to /pages/size-guide. Babies clothing (56-92) and Kids Clothing (86-176) tables, one height/chest/waist/hip value per size, cm; 86 and 92 appear in both with identical figures. Old 110 58/54 -> 59/56; old 122 63/56 -> 64/60; old 140 70/60 -> 73/64.5; old 152 76/63 -> 79/67.5; old 164 82/66 -> 83/70.5. Baby 56-80, 92, 104, 116, 134, 146, 176 and hips added; height now the single printed value; UK/US removed (not printed). Printed waist dips from 55 (98) to 54 (104); stored as printed."
+}

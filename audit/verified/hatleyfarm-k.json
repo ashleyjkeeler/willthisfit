@@ -1,0 +1,183 @@
+{
+ "id": "hatleyfarm-k",
+ "checked": "2026-12",
+ "chartYear": "2026",
+ "sources": [
+  {
+   "label": "Official Hatley size chart (Kids table: US/UK, EU, chest, waist, hips, height; cm with inches)",
+   "url": "https://hatley.com/pages/size-chart"
+  }
+ ],
+ "rows": [
+  {
+   "label": "2",
+   "us": "2",
+   "uk": "2",
+   "eu": "89",
+   "height": 89,
+   "chest": 53,
+   "waist": 52,
+   "hips": 53,
+   "_in": {
+    "height": "35.0",
+    "chest": "21.0",
+    "waist": "20.5",
+    "hips": "21.0"
+   }
+  },
+  {
+   "label": "3",
+   "us": "3",
+   "uk": "3",
+   "eu": "98",
+   "height": 98,
+   "chest": 56,
+   "waist": 53,
+   "hips": 56,
+   "_in": {
+    "height": "38.50",
+    "chest": "22.0",
+    "waist": "21.0",
+    "hips": "22.0"
+   }
+  },
+  {
+   "label": "4",
+   "us": "4",
+   "uk": "4",
+   "eu": "104",
+   "height": 104,
+   "chest": 58,
+   "waist": 55,
+   "hips": 58,
+   "_in": {
+    "height": "41.0",
+    "chest": "23.0",
+    "waist": "21.5",
+    "hips": "23.0"
+   }
+  },
+  {
+   "label": "5",
+   "us": "5",
+   "uk": "5",
+   "eu": "110",
+   "height": 110,
+   "chest": 61,
+   "waist": 56,
+   "hips": 61,
+   "_in": {
+    "height": "43.25",
+    "chest": "24.0",
+    "waist": "22.0",
+    "hips": "24.0"
+   }
+  },
+  {
+   "label": "6",
+   "us": "6",
+   "uk": "6",
+   "eu": "116",
+   "height": 116,
+   "chest": 64,
+   "waist": 57,
+   "hips": 64,
+   "_in": {
+    "height": "45.75",
+    "chest": "25.0",
+    "waist": "22.5",
+    "hips": "25.0"
+   }
+  },
+  {
+   "label": "7",
+   "us": "7",
+   "uk": "7",
+   "eu": "122",
+   "height": 122,
+   "chest": 66,
+   "waist": 58,
+   "hips": 66,
+   "_in": {
+    "height": "48.0",
+    "chest": "26.0",
+    "waist": "23.0",
+    "hips": "26.0"
+   }
+  },
+  {
+   "label": "8",
+   "us": "8",
+   "uk": "8",
+   "eu": "128",
+   "height": 128,
+   "chest": 69,
+   "waist": 60,
+   "hips": 71,
+   "_in": {
+    "height": "50.25",
+    "chest": "27.0",
+    "waist": "23.5",
+    "hips": "28.0"
+   }
+  },
+  {
+   "label": "10 / 9–10",
+   "us": "10",
+   "uk": "9–10",
+   "eu": "134–140",
+   "height": [
+    134,
+    140
+   ],
+   "chest": 72,
+   "waist": 62,
+   "hips": 74,
+   "_in": {
+    "height": "52.75-55.00",
+    "chest": "28.5",
+    "waist": "24.5",
+    "hips": "29.0"
+   }
+  },
+  {
+   "label": "12 / 11–12",
+   "us": "12",
+   "uk": "11–12",
+   "eu": "146–152",
+   "height": [
+    146,
+    152
+   ],
+   "chest": 76,
+   "waist": 65,
+   "hips": 79,
+   "_in": {
+    "height": "57.50-60.00",
+    "chest": "30.0",
+    "waist": "25.5",
+    "hips": "31.0"
+   }
+  },
+  {
+   "label": "14",
+   "us": "14",
+   "uk": "14",
+   "eu": "155–160",
+   "height": [
+    155,
+    160
+   ],
+   "chest": 80,
+   "waist": 67,
+   "hips": 83,
+   "_in": {
+    "height": "61.0-63.0",
+    "chest": "31.5",
+    "waist": "26.5",
+    "hips": "32.5"
+   }
+  }
+ ],
+ "audit": "Stored URL (/pages/size-guide) is 404; the chart is now at /pages/size-chart (hatley.com, the brand's own Canadian site; no separate UK site found). Kids table, sizes 2 to 14, one chest/waist/hips value per size, cm as printed (inches in _in). Old 5 59/54 -> 61/56; old 7 63/56 -> 66/58; old 10 70/61 -> 72/62; old 12 76/63 -> 76/65. Kids 2, 3, 4 replace the old 2T, 3T, 4T rows (2T 53/52 -> 53/52; 4T 57/54 -> 58/55); 6, 8, 14 and hips added. Baby (preemie to 18-24m) and Toddler (2T-6T) tables give weight and length only, no chest, so the old 6m, 12m, 18m rows are removed. EU now as printed (2 = 89, not 92). The US/UK column prints '10/9-10' and '12/11-12', stored as US 10 / UK 9-10 and US 12 / UK 11-12."
+}

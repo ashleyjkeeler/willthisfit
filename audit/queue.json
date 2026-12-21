@@ -4142,7 +4142,9 @@
   "priority": 3,
   "stored_source": "hatley.com",
   "lastVerified": "2026-03",
-  "status": "todo"
+  "status": "verified",
+  "note": "Verified: /pages/size-guide 404; Kids table (sizes 2-14) at hatley.com/pages/size-chart. Baby/Toddler tables have no chest.",
+  "checked": "2026-12-21"
  },
  {
   "id": "hipkin-k",
@@ -4151,7 +4153,9 @@
   "priority": 3,
   "stored_source": "hipkin.co.uk",
   "lastVerified": "2026-03",
-  "status": "todo"
+  "status": "flagged",
+  "note": "Flagged: hipkin.co.uk won't load, hipkin.com is for sale; no UK own-brand Hipkin site found.",
+  "checked": "2026-12-21"
  },
  {
   "id": "hummel-k",
@@ -4160,7 +4164,9 @@
   "priority": 3,
   "stored_source": "hummel.net",
   "lastVerified": "2026-03",
-  "status": "todo"
+  "status": "verified",
+  "note": "Verified: hummel.net/pages/size-guide Babies clothing + Kids Clothing tables (cm).",
+  "checked": "2026-12-21"
  },
  {
   "id": "hust-k",
@@ -4169,7 +4175,9 @@
   "priority": 3,
   "stored_source": "hustandclaire.com",
   "lastVerified": "2026-03",
-  "status": "todo"
+  "status": "flagged",
+  "note": "Flagged: eu.hustandclaire.com/pages/size-chart gives height and age only, no chest/waist.",
+  "checked": "2026-12-21"
  },
  {
   "id": "jacadi-k",
@@ -4178,7 +4186,9 @@
   "priority": 3,
   "stored_source": "jacadi.co.uk",
   "lastVerified": "2026-03",
-  "status": "todo"
+  "status": "verified",
+  "note": "Verified: jacadi.co.uk/size-chart (inches, converted at 2.54); girls/boys split where they differ.",
+  "checked": "2026-12-21"
  },
  {
   "id": "johnlewis-k-old",
@@ -4187,7 +4197,9 @@
   "priority": 3,
   "stored_source": "johnlewis.com",
   "lastVerified": "2026-03",
-  "status": "todo"
+  "status": "verified",
+  "note": "Verified: size-guide URLs dead; own-brand product-page Boys' and Girls' Shirts & Tops charts. Same data as johnlewis-k.",
+  "checked": "2026-12-21"
  },
  {
   "id": "johnlewis-k",
@@ -4196,7 +4208,9 @@
   "priority": 3,
   "stored_source": "johnlewis.com",
   "lastVerified": "2026-02",
-  "status": "todo"
+  "status": "verified",
+  "note": "Verified: size-guide URLs dead; own-brand product-page Boys' and Girls' Shirts & Tops charts (2-16 years).",
+  "checked": "2026-12-21"
  },
  {
   "id": "johnlewis2-k",
@@ -4205,7 +4219,9 @@
   "priority": 3,
   "stored_source": "johnlewis.com",
   "lastVerified": "2026-03",
-  "status": "todo"
+  "status": "flagged",
+  "note": "Flagged: own Babywear Size Guide has weight and height only, no chest/waist.",
+  "checked": "2026-12-21"
  },
  {
   "id": "jojobabyitems-k",
