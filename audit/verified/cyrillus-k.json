@@ -1,0 +1,200 @@
+{
+ "id": "cyrillus-k",
+ "checked": "2026-12",
+ "chartYear": "2026",
+ "sources": [
+  {
+   "label": "Official Cyrillus size guide, girls and boys 2–16 (product page → Guide des tailles)",
+   "url": "https://cyrillus.fr/products/pull-pull-bleu_6941"
+  },
+  {
+   "label": "Official Cyrillus size guide, baby 0–36 months",
+   "url": "https://cyrillus.fr/products/bodies-body-blanc-casse_7070"
+  }
+ ],
+ "rows": [
+  {
+   "label": "2y",
+   "height": 86,
+   "chest": 52,
+   "waist": 51,
+   "hips": 56
+  },
+  {
+   "label": "3y",
+   "height": 98,
+   "chest": 54,
+   "waist": 53,
+   "hips": 58
+  },
+  {
+   "label": "4y",
+   "height": 104,
+   "chest": 56,
+   "waist": 55,
+   "hips": 60
+  },
+  {
+   "label": "5y",
+   "height": 110,
+   "chest": 58,
+   "waist": 56,
+   "hips": 62
+  },
+  {
+   "label": "6y",
+   "height": 116,
+   "chest": 60,
+   "waist": 57,
+   "hips": 64
+  },
+  {
+   "label": "7y",
+   "height": 122,
+   "chest": 62,
+   "waist": 58,
+   "hips": 67
+  },
+  {
+   "label": "8y",
+   "height": 128,
+   "chest": 64,
+   "waist": 59,
+   "hips": 70
+  },
+  {
+   "label": "9y (girls)",
+   "height": 134,
+   "chest": 66,
+   "waist": 60.5,
+   "hips": 73
+  },
+  {
+   "label": "9y (boys)",
+   "height": 134,
+   "chest": 67,
+   "waist": 61.5,
+   "hips": 73
+  },
+  {
+   "label": "10y (girls)",
+   "height": 140,
+   "chest": 70,
+   "waist": 62,
+   "hips": 76
+  },
+  {
+   "label": "10y (boys)",
+   "height": 140,
+   "chest": 70,
+   "waist": 64,
+   "hips": 76
+  },
+  {
+   "label": "12y (girls)",
+   "height": 152,
+   "chest": 78,
+   "waist": 66,
+   "hips": 82
+  },
+  {
+   "label": "12y (boys)",
+   "height": 152,
+   "chest": 76,
+   "waist": 69,
+   "hips": 82
+  },
+  {
+   "label": "14y (girls)",
+   "height": 158,
+   "chest": 82,
+   "waist": 68,
+   "hips": 86
+  },
+  {
+   "label": "14y (boys)",
+   "height": 164,
+   "chest": 82,
+   "waist": 73,
+   "hips": 88
+  },
+  {
+   "label": "16y (girls)",
+   "height": 164,
+   "chest": 86,
+   "waist": 70,
+   "hips": 90
+  },
+  {
+   "label": "16y (boys)",
+   "height": 172,
+   "chest": 88,
+   "waist": 75,
+   "hips": 92
+  },
+  {
+   "label": "Baby 0M",
+   "height": 50,
+   "chest": 36.5,
+   "waist": 36,
+   "hips": 35
+  },
+  {
+   "label": "Baby 1M",
+   "height": 53,
+   "chest": 38.5,
+   "waist": 38,
+   "hips": 37
+  },
+  {
+   "label": "Baby 3M",
+   "height": 59,
+   "chest": 43,
+   "waist": 43,
+   "hips": 42
+  },
+  {
+   "label": "Baby 6M",
+   "height": 68,
+   "chest": 45.5,
+   "waist": 45,
+   "hips": 45
+  },
+  {
+   "label": "Baby 9M",
+   "height": 71,
+   "chest": 46,
+   "waist": 46,
+   "hips": 46
+  },
+  {
+   "label": "Baby 12M",
+   "height": 74,
+   "chest": 47,
+   "waist": 46.5,
+   "hips": 47
+  },
+  {
+   "label": "Baby 18M",
+   "height": 80,
+   "chest": 48.5,
+   "waist": 47,
+   "hips": 49
+  },
+  {
+   "label": "Baby 24M",
+   "height": 86,
+   "chest": 50.5,
+   "waist": 49.5,
+   "hips": 51.5
+  },
+  {
+   "label": "Baby 36M",
+   "height": 98,
+   "chest": 52.5,
+   "waist": 51.5,
+   "hips": 53.5
+  }
+ ],
+ "audit": "cyrillus.co.uk no longer loads; the brand's own shop is cyrillus.fr (French). Guide des tailles on product pages, body measurements ('mètre ruban sur le corps'): Fille and Garçon 2–16 ans (both shown on a boys' jumper and a girls' dress) and Bébé 0–36 mois. No unit is printed on the clothing tables; stored as cm (heights of 50–172 can only be cm). Girls and boys are identical for 2–8, so single rows there; 9–16 are separate. 10y is split because the waists differ (62 girls/64 boys). Baby sizes listed last and labelled 'Baby 6M' so the age search doesn't read months as years. Old: 3y height 91–94 → 98, 55/52 → 54/53; 6y 61/55 → 60/57; 8y height 121–124 → 128, 66/58 → 64/59; 10y 72/62 → 70, waist 62 girls/64 boys; 12y 78/65 → girls 78/66, boys 76/69. 5y, 7y, 9y, 14y, 16y, baby sizes and hips added. UK/EU/US removed (not printed)."
+}

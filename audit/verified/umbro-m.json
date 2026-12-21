@@ -1,0 +1,119 @@
+{
+ "id": "umbro-m",
+ "checked": "2026-12",
+ "chartYear": "2026",
+ "sources": [
+  {
+   "label": "Official Umbro UK store size guide (umbro.co.uk, \"Official Umbro Store\"): MEN → \"Chest: Tops & Suit\" and \"Waist: Trousers & Shorts\", Cms column (Inches kept in _in)",
+   "url": "https://www.umbro.co.uk/customer-care/size-guides"
+  }
+ ],
+ "rows": [
+  {
+   "label": "S",
+   "chest": [
+    89,
+    94
+   ],
+   "waist": [
+    76,
+    81
+   ],
+   "_in": {
+    "chest": "35-37",
+    "waist": "30-32"
+   }
+  },
+  {
+   "label": "M",
+   "chest": [
+    97,
+    102
+   ],
+   "waist": [
+    81,
+    86
+   ],
+   "_in": {
+    "chest": "38-40",
+    "waist": "32-34"
+   }
+  },
+  {
+   "label": "L",
+   "chest": [
+    104,
+    109
+   ],
+   "waist": [
+    86,
+    92
+   ],
+   "_in": {
+    "chest": "41-43",
+    "waist": "34-36"
+   }
+  },
+  {
+   "label": "XL",
+   "chest": [
+    112,
+    117
+   ],
+   "waist": [
+    92,
+    97
+   ],
+   "_in": {
+    "chest": "44-46",
+    "waist": "36-38"
+   }
+  },
+  {
+   "label": "XXL",
+   "chest": [
+    119,
+    124
+   ],
+   "waist": [
+    97,
+    102
+   ],
+   "_in": {
+    "chest": "47-49",
+    "waist": "38-40"
+   }
+  },
+  {
+   "label": "3XL",
+   "chest": [
+    127,
+    132
+   ],
+   "waist": [
+    102,
+    107
+   ],
+   "_in": {
+    "chest": "50-52",
+    "waist": "40-42"
+   }
+  },
+  {
+   "label": "4XL",
+   "chest": [
+    135,
+    140
+   ],
+   "waist": [
+    107,
+    112
+   ],
+   "_in": {
+    "chest": "53-55",
+    "waist": "42-44"
+   }
+  }
+ ],
+ "audit": "Stored umbro.com/en-gb/size-guide 404s; umbro.com is now an editorial site with no shop or size guide. The UK store umbro.co.uk has /customer-care/size-guides. Men: chest from 'Tops & Suit', waist from 'Trousers & Shorts' (same letter sizes), cm as printed. Old single values: S 88/73 -> chest 89-94/waist 76-81; M 94/79 -> 97-102/81-86; L 100/85 -> 104-109/86-92; XL 106/91 -> 112-117/92-97; XXL 112/97 -> 119-124/97-102; 3XL 118/103 -> 127-132/102-107. 4XL added. UK/US/EU removed (not printed)."
+}

@@ -1,0 +1,105 @@
+{
+ "id": "craghoppers-k",
+ "checked": "2026-12",
+ "chartYear": "2026",
+ "sources": [
+  {
+   "label": "Official Craghoppers Sizing Guide (Kids Sizing Guide, cm)",
+   "url": "https://www.craghoppers.com/sizing-guides/"
+  }
+ ],
+ "rows": [
+  {
+   "label": "5–6y",
+   "eu": "116",
+   "height": [
+    110,
+    116
+   ],
+   "chest": [
+    59,
+    61
+   ],
+   "waist": [
+    55,
+    57
+   ],
+   "_in": {
+    "chest": "23.25-24",
+    "waist": "21.75-22.5"
+   }
+  },
+  {
+   "label": "7–8y",
+   "eu": "128",
+   "height": [
+    122,
+    128
+   ],
+   "chest": [
+    63,
+    67
+   ],
+   "waist": [
+    58,
+    60
+   ],
+   "_in": {
+    "chest": "24.75-26.5",
+    "waist": "22.75-23.5"
+   }
+  },
+  {
+   "label": "9–10y",
+   "eu": "140",
+   "height": [
+    134,
+    140
+   ],
+   "chest": [
+    69,
+    73
+   ],
+   "waist": [
+    61,
+    64
+   ],
+   "_in": {
+    "chest": "27.25-28.75",
+    "waist": "24-25.25"
+   }
+  },
+  {
+   "label": "11–12y",
+   "eu": "152",
+   "height": [
+    146,
+    152
+   ],
+   "chest": [
+    75,
+    79
+   ],
+   "waist": [
+    65,
+    67
+   ],
+   "_in": {
+    "chest": "29.5-31",
+    "waist": "25-26.5"
+   }
+  },
+  {
+   "label": "13y",
+   "eu": "158",
+   "height": 158,
+   "chest": 83,
+   "waist": 70,
+   "_in": {
+    "chest": "32.5",
+    "waist": "27.5"
+   }
+  }
+ ],
+ "audit": "Old /size-guide; guide is /sizing-guides/. Kids Sizing Guide: ages 5-6 to 13 with height, chest, waist (inches and cm; printed cm used) and EU. 5–6y 59/54 → 59–61/55–57; 7–8y 64/57 → 63–67/58–60; 9–10y 69/60 → 69–73/61–64; 11–12y 74/62 → 75–79/65–67. 13y added; 3–4y removed (not in the chart). EU now as printed (116, 128, 140, 152, 158). UK/US removed (not printed: the row is headed 'Age in years')."
+}

@@ -1,0 +1,122 @@
+{
+ "id": "crewkids-k",
+ "checked": "2026-12",
+ "chartYear": "2026",
+ "sources": [
+  {
+   "label": "Official Crew Clothing Boys' Fit & Style Guide (Body Measurement, cm)",
+   "url": "https://www.crewclothing.co.uk/pages/boys-fit-style-guides"
+  }
+ ],
+ "rows": [
+  {
+   "label": "3–4y",
+   "height": 104,
+   "chest": 56,
+   "waist": 54,
+   "hips": 60,
+   "_in": {
+    "chest": "23",
+    "waist": "22",
+    "hips": "24"
+   }
+  },
+  {
+   "label": "4–5y",
+   "height": 110,
+   "chest": 58,
+   "waist": 55,
+   "hips": 62,
+   "_in": {
+    "chest": "23",
+    "waist": "22",
+    "hips": "25"
+   }
+  },
+  {
+   "label": "5–6y",
+   "height": 116,
+   "chest": 60,
+   "waist": 56,
+   "hips": 64,
+   "_in": {
+    "chest": "24",
+    "waist": "23",
+    "hips": "26"
+   }
+  },
+  {
+   "label": "6–7y",
+   "height": 122,
+   "chest": 63,
+   "waist": 57,
+   "hips": 66,
+   "_in": {
+    "chest": "25",
+    "waist": "23",
+    "hips": "26"
+   }
+  },
+  {
+   "label": "7–8y",
+   "height": 128,
+   "chest": 64.5,
+   "waist": 58.6,
+   "hips": 69.5,
+   "_in": {
+    "chest": "26",
+    "waist": "24",
+    "hips": "28"
+   }
+  },
+  {
+   "label": "8–9y",
+   "height": 134,
+   "chest": 66.5,
+   "waist": 60.5,
+   "hips": 75.5,
+   "_in": {
+    "chest": "27",
+    "waist": "24",
+    "hips": "30"
+   }
+  },
+  {
+   "label": "9–10y",
+   "height": 140,
+   "chest": 71,
+   "waist": 62,
+   "hips": 77,
+   "_in": {
+    "chest": "28",
+    "waist": "25",
+    "hips": "31"
+   }
+  },
+  {
+   "label": "10–11y",
+   "height": 146,
+   "chest": 75,
+   "waist": 63,
+   "hips": 80,
+   "_in": {
+    "chest": "30",
+    "waist": "25",
+    "hips": "32"
+   }
+  },
+  {
+   "label": "11–12y",
+   "height": 152,
+   "chest": 78,
+   "waist": 64,
+   "hips": 84,
+   "_in": {
+    "chest": "31",
+    "waist": "26",
+    "hips": "34"
+   }
+  }
+ ],
+ "audit": "Old /size-guide 404s; guides are linked from /pages/sizeguide. The boys' guide has a Body Measurement table (cm used; inches are rounded to whole numbers, kept in _in). The girls' guide (/pages/girls-fit-style-guides) prints garment measurements only, for the same ages, so this is the boys' body chart. One height per age instead of a range. 3–4y 55/52 → 56/54; 8–9y 70/62 → 66.5/60.5; 9–10y 74/64 → 71/62; 11–12y 82/68 → 78/64. Hips added. UK/EU/US removed (not printed)."
+}

@@ -1,0 +1,693 @@
+{
+ "id": "asda-k",
+ "checked": "2026-12",
+ "chartYear": "2026",
+ "sources": [
+  {
+   "label": "Official George at ASDA product-page size guide (Girls' Clothing, cm)",
+   "url": "https://direct.asda.com/george/kids/tops-t-shirts/mint-green-sushi-squad-dumpling-graphic-t-shirt/GEM1502659,default,pd.html"
+  },
+  {
+   "label": "Official George at ASDA product-page size guide (Boys' Clothing, cm)",
+   "url": "https://direct.asda.com/george/kids/tops-t-shirts/short-sleeve-t-shirts-5-pack/GEM1377243,default,pd.html"
+  }
+ ],
+ "rows": [
+  {
+   "label": "1–1.5y",
+   "height": [
+    80,
+    86
+   ],
+   "chest": [
+    49.5,
+    51
+   ],
+   "waist": [
+    49,
+    50
+   ],
+   "hips": [
+    50,
+    51.5
+   ],
+   "_in": {
+    "height": "31.5-34",
+    "chest": "19.5-20",
+    "waist": "19-19.5",
+    "hips": "19.5-20"
+   }
+  },
+  {
+   "label": "1.5–2y",
+   "height": [
+    86,
+    92
+   ],
+   "chest": [
+    51,
+    52.5
+   ],
+   "waist": [
+    50,
+    51
+   ],
+   "hips": [
+    51.5,
+    53
+   ],
+   "_in": {
+    "height": "34-36",
+    "chest": "20-20.5",
+    "waist": "19.5-20",
+    "hips": "20-21"
+   }
+  },
+  {
+   "label": "2–3y",
+   "height": [
+    92,
+    98
+   ],
+   "chest": [
+    52.5,
+    54
+   ],
+   "waist": [
+    50.5,
+    52.5
+   ],
+   "hips": [
+    53,
+    56
+   ],
+   "_in": {
+    "height": "36-38.5",
+    "chest": "20.5-21",
+    "waist": "20-20.5",
+    "hips": "21-22"
+   }
+  },
+  {
+   "label": "3–4y",
+   "height": [
+    98,
+    104
+   ],
+   "chest": [
+    54.5,
+    56
+   ],
+   "waist": [
+    52.5,
+    54.5
+   ],
+   "hips": [
+    56,
+    60
+   ],
+   "_in": {
+    "height": "38.5-41",
+    "chest": "21.5-22",
+    "waist": "20.5-21.5",
+    "hips": "22-23.5"
+   }
+  },
+  {
+   "label": "4–5y",
+   "height": [
+    104,
+    110
+   ],
+   "chest": [
+    56,
+    58
+   ],
+   "waist": [
+    54.5,
+    55
+   ],
+   "hips": [
+    60,
+    62
+   ],
+   "_in": {
+    "height": "41-43",
+    "chest": "22-23",
+    "waist": "21.5",
+    "hips": "23.5-24.5"
+   }
+  },
+  {
+   "label": "5–6y",
+   "height": [
+    110,
+    116
+   ],
+   "chest": [
+    58,
+    60.5
+   ],
+   "waist": [
+    55,
+    56
+   ],
+   "hips": [
+    62,
+    64
+   ],
+   "_in": {
+    "height": "43-45.5",
+    "chest": "23-24",
+    "waist": "21.5-22",
+    "hips": "24.5-25"
+   }
+  },
+  {
+   "label": "6–7y",
+   "height": [
+    116,
+    122
+   ],
+   "chest": [
+    60.5,
+    63
+   ],
+   "waist": [
+    56,
+    57
+   ],
+   "hips": [
+    64,
+    66
+   ],
+   "_in": {
+    "height": "45.5-48",
+    "chest": "24-25",
+    "waist": "22-22.5",
+    "hips": "25-26"
+   }
+  },
+  {
+   "label": "7–8y (girls)",
+   "height": [
+    122,
+    128
+   ],
+   "chest": [
+    63,
+    65
+   ],
+   "waist": [
+    57,
+    58
+   ],
+   "hips": [
+    66,
+    70
+   ],
+   "_in": {
+    "height": "48-50.5",
+    "chest": "25-25.5",
+    "waist": "22.5-23",
+    "hips": "26-27.5"
+   }
+  },
+  {
+   "label": "7–8y (boys)",
+   "height": [
+    122,
+    128
+   ],
+   "chest": [
+    63,
+    64
+   ],
+   "waist": [
+    57,
+    59
+   ],
+   "hips": [
+    66,
+    68
+   ],
+   "_in": {
+    "height": "48-50.5",
+    "chest": "25",
+    "waist": "22.5-23",
+    "hips": "26-27"
+   }
+  },
+  {
+   "label": "8–9y (girls)",
+   "height": [
+    128,
+    134
+   ],
+   "chest": [
+    65,
+    68
+   ],
+   "waist": [
+    58,
+    60
+   ],
+   "hips": [
+    70,
+    73.5
+   ],
+   "_in": {
+    "height": "50.5-53",
+    "chest": "25.5-27",
+    "waist": "23-23.5",
+    "hips": "27.5-29"
+   }
+  },
+  {
+   "label": "8–9y (boys)",
+   "height": [
+    128,
+    134
+   ],
+   "chest": [
+    64,
+    67.5
+   ],
+   "waist": [
+    59,
+    61
+   ],
+   "hips": [
+    68,
+    71
+   ],
+   "_in": {
+    "height": "50.5-53",
+    "chest": "25-26.5",
+    "waist": "23-24",
+    "hips": "27-28"
+   }
+  },
+  {
+   "label": "9–10y (girls)",
+   "height": [
+    134,
+    140
+   ],
+   "chest": [
+    68,
+    71.5
+   ],
+   "waist": [
+    60,
+    62
+   ],
+   "hips": [
+    73.5,
+    77
+   ],
+   "_in": {
+    "height": "53-55",
+    "chest": "27-28",
+    "waist": "23.5-24.5",
+    "hips": "29-30"
+   }
+  },
+  {
+   "label": "9–10y (boys)",
+   "height": [
+    134,
+    140
+   ],
+   "chest": [
+    67.5,
+    71
+   ],
+   "waist": [
+    61,
+    63.5
+   ],
+   "hips": [
+    71,
+    74
+   ],
+   "_in": {
+    "height": "53-55",
+    "chest": "26.5-28",
+    "waist": "24-25",
+    "hips": "28-29"
+   }
+  },
+  {
+   "label": "10–11y (girls)",
+   "height": [
+    140,
+    146
+   ],
+   "chest": [
+    71.5,
+    75
+   ],
+   "waist": [
+    62,
+    63.5
+   ],
+   "hips": [
+    77,
+    80.5
+   ],
+   "_in": {
+    "height": "55-57.5",
+    "chest": "28-29.5",
+    "waist": "24.5-25",
+    "hips": "30-31.5"
+   }
+  },
+  {
+   "label": "10–11y (boys)",
+   "height": [
+    140,
+    146
+   ],
+   "chest": [
+    71,
+    74.5
+   ],
+   "waist": [
+    63.5,
+    66
+   ],
+   "hips": [
+    74,
+    78
+   ],
+   "_in": {
+    "height": "55-57.5",
+    "chest": "28-29",
+    "waist": "25-26",
+    "hips": "29-30.5"
+   }
+  },
+  {
+   "label": "11–12y (girls)",
+   "height": [
+    146,
+    152
+   ],
+   "chest": [
+    75,
+    78
+   ],
+   "waist": [
+    63.5,
+    65.5
+   ],
+   "hips": [
+    80.5,
+    84
+   ],
+   "_in": {
+    "height": "57.5-60",
+    "chest": "29.5-30.5",
+    "waist": "25-26",
+    "hips": "31.5-33"
+   }
+  },
+  {
+   "label": "11–12y (boys)",
+   "height": [
+    146,
+    152
+   ],
+   "chest": [
+    74.5,
+    78
+   ],
+   "waist": [
+    66,
+    68
+   ],
+   "hips": [
+    78,
+    81
+   ],
+   "_in": {
+    "height": "57.5-60",
+    "chest": "29-30.5",
+    "waist": "26-27",
+    "hips": "30.5-32"
+   }
+  },
+  {
+   "label": "12–13y (girls)",
+   "height": [
+    152,
+    158
+   ],
+   "chest": [
+    78,
+    80
+   ],
+   "waist": [
+    65.5,
+    66
+   ],
+   "hips": [
+    84,
+    86
+   ],
+   "_in": {
+    "height": "60-62",
+    "chest": "30.5-31.5",
+    "waist": "26",
+    "hips": "33-34"
+   }
+  },
+  {
+   "label": "12–13y (boys)",
+   "height": [
+    152,
+    158
+   ],
+   "chest": [
+    78,
+    82
+   ],
+   "waist": [
+    68,
+    70.5
+   ],
+   "hips": [
+    81,
+    85
+   ],
+   "_in": {
+    "height": "60-62",
+    "chest": "30.5-32",
+    "waist": "27-28",
+    "hips": "32-33.5"
+   }
+  },
+  {
+   "label": "13–14y (girls)",
+   "height": [
+    158,
+    164
+   ],
+   "chest": [
+    80,
+    82.5
+   ],
+   "waist": [
+    66,
+    67
+   ],
+   "hips": [
+    86,
+    88
+   ],
+   "_in": {
+    "height": "62-64.5",
+    "chest": "31.5-32.5",
+    "waist": "26",
+    "hips": "34-34.5"
+   }
+  },
+  {
+   "label": "13–14y (boys)",
+   "height": [
+    158,
+    164
+   ],
+   "chest": [
+    82,
+    86
+   ],
+   "waist": [
+    70.5,
+    73
+   ],
+   "hips": [
+    85,
+    89
+   ],
+   "_in": {
+    "height": "62-64.5",
+    "chest": "32-34",
+    "waist": "28-28.5",
+    "hips": "33.5-35"
+   }
+  },
+  {
+   "label": "14–15y (girls)",
+   "height": [
+    164,
+    165
+   ],
+   "chest": [
+    82.5,
+    85
+   ],
+   "waist": [
+    67,
+    68
+   ],
+   "hips": [
+    88,
+    90
+   ],
+   "_in": {
+    "height": "64.5-65",
+    "chest": "32.5-33.5",
+    "waist": "26-27",
+    "hips": "34.5-35.5"
+   }
+  },
+  {
+   "label": "14–15y (boys)",
+   "height": [
+    164,
+    170
+   ],
+   "chest": [
+    86,
+    89
+   ],
+   "waist": [
+    73,
+    75
+   ],
+   "hips": [
+    89,
+    91.5
+   ],
+   "_in": {
+    "height": "64.5-67",
+    "chest": "34-35",
+    "waist": "28.5-29.5",
+    "hips": "35-36"
+   }
+  },
+  {
+   "label": "15–16y (girls)",
+   "height": [
+    165,
+    166
+   ],
+   "chest": [
+    85,
+    87
+   ],
+   "waist": [
+    68,
+    69
+   ],
+   "hips": [
+    90,
+    92
+   ],
+   "_in": {
+    "height": "65",
+    "chest": "33-34",
+    "waist": "26.5-27",
+    "hips": "35.5-36"
+   }
+  },
+  {
+   "label": "15–16y (boys)",
+   "height": [
+    170,
+    176
+   ],
+   "chest": [
+    89,
+    91.5
+   ],
+   "waist": [
+    75,
+    76
+   ],
+   "hips": [
+    91.5,
+    94
+   ],
+   "_in": {
+    "height": "67-69",
+    "chest": "35-36",
+    "waist": "29.5-30",
+    "hips": "36-37"
+   }
+  },
+  {
+   "label": "16–17y (boys)",
+   "height": [
+    176,
+    178
+   ],
+   "chest": [
+    91.5,
+    96
+   ],
+   "waist": [
+    76,
+    82
+   ],
+   "hips": [
+    94,
+    97
+   ],
+   "_in": {
+    "height": "69-70",
+    "chest": "36-38",
+    "waist": "30-32",
+    "hips": "37-38"
+   }
+  },
+  {
+   "label": "17–18y (boys)",
+   "height": [
+    178,
+    180
+   ],
+   "chest": [
+    96,
+    101
+   ],
+   "waist": [
+    82,
+    88
+   ],
+   "hips": [
+    97,
+    100
+   ],
+   "_in": {
+    "height": "70-71",
+    "chest": "38-40",
+    "waist": "32-34.5",
+    "hips": "38-39.5"
+   }
+  }
+ ],
+ "audit": "Stored URL direct.asda.com/george/size-guide returns 410; no standalone guide found. Product-page 'Size guide' panels give Girls' and Boys' Size Charts (cm and in for height, chest, waist, hip; cm used, inches in _in). Identical from 1-1.5y to 6-7y (single rows), separate from 7-8y; girls run to 15-16y, boys to 17-18y. Old single values replaced by printed ranges: 3-4y 56/53 -> 54.5-56/52.5-54.5; 7-8y 66/57 -> girls 63-65/57-58, boys 63-64/57-59; 9-10y 71/61 -> girls 68-71.5/60-62, boys 67.5-71/61-63.5; 11-12y 77/64 -> girls 75-78/63.5-65.5, boys 74.5-78/66-68; 13-14y 83/67 -> girls 80-82.5/66-67, boys 82-86/70.5-73. 1-1.5y, 1.5-2y, 6-7y, 8-9y, 10-11y, 12-13y, 14-15y up and hips added; UK/US/EU removed (not printed). Letter-size row (XS/S/M/L) not stored: on the 6-7y..9-10y block it prints three XS values for four columns, so its alignment is ambiguous. The girls' panel also carries an adult UK 6-14 bust/waist/hip block, not stored here."
+}

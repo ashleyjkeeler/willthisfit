@@ -1,0 +1,84 @@
+{
+ "id": "rohan-travel-m",
+ "checked": "2026-12",
+ "chartYear": "2026",
+ "sources": [
+  {
+   "label": "Official Rohan Sizing Guide — Men's Measuring Guide, 'Men's S-XXL Sizes' table (body: 'Measure against your body rather than over your clothes'), cm rows used, inch rows kept in _in",
+   "url": "https://www.rohan.co.uk/help/sizing-information/"
+  }
+ ],
+ "rows": [
+  {
+   "label": "S",
+   "chest": [
+    91,
+    96
+   ],
+   "_in": {
+    "chest": "36-38",
+    "waist": "30-32"
+   },
+   "waist": [
+    76,
+    81
+   ]
+  },
+  {
+   "label": "M",
+   "chest": [
+    99,
+    104
+   ],
+   "_in": {
+    "chest": "39-41",
+    "waist": "34-36"
+   },
+   "waist": [
+    86,
+    91
+   ]
+  },
+  {
+   "label": "L",
+   "chest": [
+    107,
+    112
+   ],
+   "_in": {
+    "chest": "42-44",
+    "waist": "38-40"
+   },
+   "waist": [
+    97,
+    102
+   ]
+  },
+  {
+   "label": "XL",
+   "chest": [
+    115,
+    120
+   ],
+   "_in": {
+    "chest": "45-47",
+    "waist": "42-44"
+   },
+   "waist": [
+    107,
+    112
+   ]
+  },
+  {
+   "label": "XXL",
+   "chest": [
+    122,
+    127
+   ],
+   "_in": {
+    "chest": "48-50"
+   }
+  }
+ ],
+ "audit": "Stored /pages/mens-size-guide 404s; its 'Size Guide' link goes to /help/sizing-information/. Men's S-XXL Sizes table prints chest and waist as ranges in inches and cm (cm used). Old values were single numbers: S 94/80 -> chest 91-96/waist 76-81; M 100/86 -> 99-104/86-91; L 106/92 -> 107-112/97-102; XL 112/98 -> 115-120/107-112; XXL 118/104 -> chest 122-127, waist cell blank on the page so waist left out for XXL. XS removed (not printed). UK/US/EU removed (not printed for men's tops). The separate trouser waist table (30-46 in) and leg lengths were not stored."
+}

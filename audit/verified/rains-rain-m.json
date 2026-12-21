@@ -1,0 +1,93 @@
+{
+ "id": "rains-rain-m",
+ "checked": "2026-12",
+ "chartYear": "2026",
+ "sources": [
+  {
+   "label": "Official Rains UK Size Guide \u2014 'Unisex' body-measurement chart (inches; cm at 2.54, inches kept in _in)",
+   "url": "https://uk.rains.com/pages/size-guide"
+  },
+  {
+   "label": "Men's Long Jacket product page (described as 'unisex rain jacket'; its Size guide gives garment measurements only, XS-XXL)",
+   "url": "https://uk.rains.com/products/long-jacket-male"
+  }
+ ],
+ "rows": [
+  {
+   "label": "XS",
+   "chest": [
+    78.7,
+    83.8
+   ],
+   "hips": [
+    83.8,
+    88.9
+   ],
+   "_in": {
+    "chest": "31-33",
+    "hips": "33-35"
+   }
+  },
+  {
+   "label": "S",
+   "chest": [
+    86.4,
+    91.4
+   ],
+   "hips": [
+    88.9,
+    94.0
+   ],
+   "_in": {
+    "chest": "34-36",
+    "hips": "35-37"
+   }
+  },
+  {
+   "label": "M",
+   "chest": [
+    91.4,
+    96.5
+   ],
+   "hips": [
+    96.5,
+    101.6
+   ],
+   "_in": {
+    "chest": "36-38",
+    "hips": "38-40"
+   }
+  },
+  {
+   "label": "L",
+   "chest": [
+    96.5,
+    101.6
+   ],
+   "hips": [
+    101.6,
+    106.7
+   ],
+   "_in": {
+    "chest": "38-40",
+    "hips": "40-42"
+   }
+  },
+  {
+   "label": "XL",
+   "chest": [
+    104.1,
+    109.2
+   ],
+   "hips": [
+    106.7,
+    111.8
+   ],
+   "_in": {
+    "chest": "41-43",
+    "hips": "42-44"
+   }
+  }
+ ],
+ "audit": "rains.com's en-GB alternate is uk.rains.com; /pages/size-guide is the same there. It says 'The measurements shown here are body measurements' and that most of the collection is unisex, sizes XS-XL. Women, Unisex and Pants charts, inches only. Men's raincoats are unisex (the men's Long Jacket page calls it a 'unisex rain jacket'), so the Unisex chart is used: chest and hip only, no waist row. Old rows XS/S..XL/XXL (chest 94-118, waist 80-104) didn't match the brand's sizes; now XS chest 78.7-83.8/hip 83.8-88.9; M 91.4-96.5/96.5-101.6; XL 104.1-109.2/106.7-111.8. Waist and uk/us/eu removed (not printed). The Long Jacket is sold in XXL but the body chart stops at XL, so no XXL row. Product-page size guides give garment measurements only (not used)."
+}

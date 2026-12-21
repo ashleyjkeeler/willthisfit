@@ -1,0 +1,134 @@
+{
+ "id": "timberland-m",
+ "checked": "2026-12",
+ "chartYear": "2026",
+ "sources": [
+  {
+   "label": "Official Timberland UK Size Charts → Men → Clothing → \"Men's Tops\" (How to Measure Yourself: body chest/waist), Cm toggle (Inch kept in _in)",
+   "url": "https://www.timberland.com/en-gb/customer-care/size-chart"
+  }
+ ],
+ "rows": [
+  {
+   "label": "XXS",
+   "chest": [
+    84,
+    87
+   ],
+   "waist": [
+    66,
+    69
+   ],
+   "_in": {
+    "chest": "33-34",
+    "waist": "26-27"
+   }
+  },
+  {
+   "label": "XS",
+   "chest": [
+    89,
+    92
+   ],
+   "waist": [
+    71,
+    74
+   ],
+   "_in": {
+    "chest": "35-36",
+    "waist": "28-29"
+   }
+  },
+  {
+   "label": "S",
+   "chest": [
+    94,
+    97
+   ],
+   "waist": [
+    76,
+    79
+   ],
+   "_in": {
+    "chest": "37-38",
+    "waist": "30-31"
+   }
+  },
+  {
+   "label": "M",
+   "chest": [
+    99,
+    104
+   ],
+   "waist": [
+    81,
+    86
+   ],
+   "_in": {
+    "chest": "39-41",
+    "waist": "32-34"
+   }
+  },
+  {
+   "label": "L",
+   "chest": [
+    106,
+    112
+   ],
+   "waist": [
+    88,
+    94
+   ],
+   "_in": {
+    "chest": "42-44",
+    "waist": "35-37"
+   }
+  },
+  {
+   "label": "XL",
+   "chest": [
+    114,
+    120
+   ],
+   "waist": [
+    96,
+    102
+   ],
+   "_in": {
+    "chest": "45-47",
+    "waist": "38-40"
+   }
+  },
+  {
+   "label": "XXL",
+   "chest": [
+    122,
+    127
+   ],
+   "waist": [
+    104,
+    110
+   ],
+   "_in": {
+    "chest": "48-50",
+    "waist": "41-43"
+   }
+  },
+  {
+   "label": "3XL",
+   "chest": [
+    129,
+    135
+   ],
+   "waist": [
+    111,
+    117
+   ],
+   "_in": {
+    "chest": "51-53",
+    "waist": "44-46"
+   }
+  }
+ ],
+ "audit": "timberland.co.uk/size-guide now redirects to timberland.com/en-gb/size-guide, which 404s; the UK guide is /en-gb/customer-care/size-chart. Men → Clothing → Men's Tops, body measurements (chest, waist; neck, shoulder and sleeve not stored), cm as printed (the cm are rounded up from the inches, e.g. 33-34 in printed 84-87). Old single values: S 88/74 -> chest 94-97/waist 76-79; M 94/80 -> 99-104/81-86; L 100/86 -> 106-112/88-94; XL 106/92 -> 114-120/96-102; XXL 112/98 -> 122-127/104-110. XXS, XS and 3XL added. UK/US/EU removed (not printed for tops)."
+}

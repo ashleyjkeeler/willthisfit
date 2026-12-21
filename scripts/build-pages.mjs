@@ -185,7 +185,7 @@ ${sections}
 <section id="vintage"><h2>Vintage sizing by decade</h2><p>A size 12 from the 1970s isn’t a size 12 today. These charts come from the “to fit” measurements printed on dated garment labels.</p>
 <ul class="az">${vintage.map((v) => `<li><a href="/size-guide/vintage/${v.slug}/">${esc(v.title)}</a></li>`).join("")}</ul></section>`;
   return layout({
-    title: "Brand size guides A–Z: body measurements for 480+ brands",
+    title: "Brand size guides A–Z: body measurements for 470+ brands",
     description: `Size charts with bust, chest, waist and hip measurements for ${counts.all} brand guides, each linked to its source and dated. ${counts.verified} re-checked against the brand’s own guide. For second-hand shoppers.`,
     canonical: "/size-guide/", indexable: true, body, slug: "size-guide", version,
     crumbs: [["Size guides", "/size-guide/"]],

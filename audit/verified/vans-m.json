@@ -1,0 +1,134 @@
+{
+ "id": "vans-m",
+ "checked": "2026-12",
+ "chartYear": "2026",
+ "sources": [
+  {
+   "label": "Official Vans UK Size Charts → Men: Tops (chest, hip) and Bottoms (waist, same letter sizes), cm",
+   "url": "https://www.vans.com/en-gb/help/size-charts"
+  }
+ ],
+ "rows": [
+  {
+   "label": "XS",
+   "chest": [
+    74,
+    81
+   ],
+   "waist": [
+    62,
+    69
+   ],
+   "hips": [
+    80,
+    86
+   ],
+   "_in": {
+    "chest": "29-32",
+    "waist": "24.5-27",
+    "hips": "31.5-34"
+   }
+  },
+  {
+   "label": "S",
+   "chest": [
+    84,
+    91
+   ],
+   "waist": [
+    70,
+    76
+   ],
+   "hips": [
+    88,
+    94
+   ],
+   "_in": {
+    "chest": "33-36",
+    "waist": "27.5-30",
+    "hips": "34.5-37"
+   }
+  },
+  {
+   "label": "M",
+   "chest": [
+    94,
+    102
+   ],
+   "waist": [
+    77,
+    84
+   ],
+   "hips": [
+    95,
+    102
+   ],
+   "_in": {
+    "chest": "37-40",
+    "waist": "30.5-33",
+    "hips": "37.5-40"
+   }
+  },
+  {
+   "label": "L",
+   "chest": [
+    104,
+    112
+   ],
+   "waist": [
+    85,
+    91
+   ],
+   "hips": [
+    103,
+    109
+   ],
+   "_in": {
+    "chest": "41-44",
+    "waist": "33.5-36",
+    "hips": "40.5-43"
+   }
+  },
+  {
+   "label": "XL",
+   "chest": [
+    114,
+    122
+   ],
+   "waist": [
+    95,
+    102
+   ],
+   "hips": [
+    113,
+    119
+   ],
+   "_in": {
+    "chest": "45-48",
+    "waist": "37.5-40",
+    "hips": "44.5-47"
+   }
+  },
+  {
+   "label": "XXL",
+   "chest": [
+    124,
+    132
+   ],
+   "waist": [
+    104,
+    112
+   ],
+   "hips": [
+    122,
+    130
+   ],
+   "_in": {
+    "chest": "49-52",
+    "waist": "41-44",
+    "hips": "48-51"
+   }
+  }
+ ],
+ "audit": "vans.co.uk now redirects to vans.com/en-gb; old /help/size-guide 404s, guide is /help/size-charts. Men > Tops prints chest/hip; waist comes from Men > Bottoms, keyed on the same letters with identical hip ranges (How to measure: waist slightly below natural waist). Old: XS 83/69, S 88/74, M 94/80, L 100/86, XL 106/92, XXL 112/98. Hips added. UK/US/EU removed (not printed). Small gaps between sizes are as printed."
+}

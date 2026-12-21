@@ -1,0 +1,222 @@
+{
+ "id": "hm2-k",
+ "checked": "2026-12",
+ "chartYear": "2026",
+ "sources": [
+  {
+   "label": "Official H&M UK product-page Size Guide - Kids (all size ranges, Girl and Boy 7-14+ years, cm)",
+   "url": "https://www2.hm.com/en_gb/productpage.1373404002.html"
+  },
+  {
+   "label": "Same guide on a Kids 9-14Y product",
+   "url": "https://www2.hm.com/en_gb/productpage.1366040001.html"
+  }
+ ],
+ "rows": [
+  {
+   "label": "9–10Y (girls)",
+   "eu": "140",
+   "height": 140,
+   "chest": [
+    71,
+    73
+   ],
+   "waist": [
+    62,
+    64
+   ],
+   "hips": [
+    74,
+    77
+   ]
+  },
+  {
+   "label": "9–10Y (boys)",
+   "eu": "140",
+   "height": 140,
+   "chest": [
+    71,
+    73
+   ],
+   "waist": [
+    63,
+    65
+   ],
+   "hips": [
+    74,
+    76
+   ]
+  },
+  {
+   "label": "10–11Y (girls)",
+   "eu": "146",
+   "height": 146,
+   "chest": [
+    74,
+    76
+   ],
+   "waist": [
+    64,
+    65
+   ],
+   "hips": [
+    78,
+    81
+   ]
+  },
+  {
+   "label": "10–11Y (boys)",
+   "eu": "146",
+   "height": 146,
+   "chest": [
+    74,
+    76
+   ],
+   "waist": [
+    65,
+    67
+   ],
+   "hips": [
+    77,
+    79
+   ]
+  },
+  {
+   "label": "11–12Y (girls)",
+   "eu": "152",
+   "height": 152,
+   "chest": [
+    77,
+    79
+   ],
+   "waist": [
+    65,
+    67
+   ],
+   "hips": [
+    81,
+    84
+   ]
+  },
+  {
+   "label": "11–12Y (boys)",
+   "eu": "152",
+   "height": 152,
+   "chest": [
+    77,
+    79
+   ],
+   "waist": [
+    67,
+    69
+   ],
+   "hips": [
+    80,
+    82
+   ]
+  },
+  {
+   "label": "12–13Y (girls)",
+   "eu": "158",
+   "height": 158,
+   "chest": [
+    80,
+    82
+   ],
+   "waist": [
+    67,
+    68
+   ],
+   "hips": [
+    85,
+    87
+   ]
+  },
+  {
+   "label": "12–13Y (boys)",
+   "eu": "158",
+   "height": 158,
+   "chest": [
+    80,
+    82
+   ],
+   "waist": [
+    69,
+    71
+   ],
+   "hips": [
+    83,
+    85
+   ]
+  },
+  {
+   "label": "13–14Y (girls)",
+   "eu": "164",
+   "height": 164,
+   "chest": [
+    83,
+    85
+   ],
+   "waist": [
+    68,
+    70
+   ],
+   "hips": [
+    88,
+    90
+   ]
+  },
+  {
+   "label": "13–14Y (boys)",
+   "eu": "164",
+   "height": 164,
+   "chest": [
+    83,
+    85
+   ],
+   "waist": [
+    71,
+    73
+   ],
+   "hips": [
+    86,
+    88
+   ]
+  },
+  {
+   "label": "14Y+ (girls)",
+   "eu": "170",
+   "height": 170,
+   "chest": [
+    86,
+    88
+   ],
+   "waist": [
+    70,
+    72
+   ],
+   "hips": [
+    91,
+    93
+   ]
+  },
+  {
+   "label": "14Y+ (boys)",
+   "eu": "170",
+   "height": 170,
+   "chest": [
+    86,
+    88
+   ],
+   "waist": [
+    73,
+    75
+   ],
+   "hips": [
+    89,
+    91
+   ]
+  }
+ ],
+ "audit": "No separate Teen or Divided kids' chart exists on H&M UK: 9-14Y products (e.g. the sweatshirt source, sizes 8-10Y to 14Y+) open the same 'Size Guide - Kids'. This entry now holds that guide's 9-10Y to 14Y+ rows (Girl and Boy 7-14+ years tables, cm), the range the old entry covered (EU 140-170). Old 140 (10y) 70/60 -> 9-10Y (EUR 140) 71-73/62-64 girls, 63-65 boys; 152 (12y) 76/63 -> 11-12Y 77-79/65-67 girls, 67-69 boys; 170 (15-16y) 88/69 -> 14Y+ 86-88/70-72 girls, 73-75 boys. Labels now as printed (UK age; EUR height in eu); hips added; US removed. Old note's 'teen XS = UK 10-12y' letter mapping is not in the guide. Subset of hm-k: could be merged or removed."
+}

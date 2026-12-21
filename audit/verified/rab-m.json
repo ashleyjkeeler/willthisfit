@@ -1,0 +1,86 @@
+{
+ "id": "rab-m",
+ "checked": "2026-12",
+ "chartYear": "2026",
+ "sources": [
+  {
+   "label": "Official Rab UK 'Sizing guide: men's' \u2014 Men's upper body sizing, Jackets and tops (body measurements; cm and in printed side by side, inches kept in _in)",
+   "url": "https://rab.equipment/uk/help/sizing-guide-mens"
+  }
+ ],
+ "rows": [
+  {
+   "label": "XXS",
+   "chest": 86,
+   "waist": 68.5,
+   "_in": {
+    "chest": "34",
+    "waist": "27"
+   }
+  },
+  {
+   "label": "XS",
+   "chest": 90,
+   "waist": 71,
+   "_in": {
+    "chest": "35.5",
+    "waist": "28"
+   }
+  },
+  {
+   "label": "S",
+   "chest": 94,
+   "waist": 76,
+   "_in": {
+    "chest": "37",
+    "waist": "30"
+   }
+  },
+  {
+   "label": "M",
+   "chest": 102,
+   "waist": 81,
+   "_in": {
+    "chest": "40",
+    "waist": "32"
+   }
+  },
+  {
+   "label": "L",
+   "chest": 109,
+   "waist": 86,
+   "_in": {
+    "chest": "43",
+    "waist": "34"
+   }
+  },
+  {
+   "label": "XL",
+   "chest": 117,
+   "waist": 91,
+   "_in": {
+    "chest": "46",
+    "waist": "36"
+   }
+  },
+  {
+   "label": "XXL",
+   "chest": 122,
+   "waist": 96,
+   "_in": {
+    "chest": "48",
+    "waist": "38"
+   }
+  },
+  {
+   "label": "3XL",
+   "chest": 129.5,
+   "waist": 104,
+   "_in": {
+    "chest": "51",
+    "waist": "41"
+   }
+  }
+ ],
+ "audit": "Stored /pages/size-guide 404s; the 404 page's 'Size guides' link leads to /uk/help/sizing-guides -> 'Sizing guide: men's'. 'Jackets and tops' chart, stated as 'body measurements, not the measurements of our garments', single values printed as 'cm / in'. Old -> new: XS 84/70 -> chest 90/waist 71; S 90/76 -> 94/76; M 96/82 -> 102/81; L 102/88 -> 109/86; XL 108/94 -> 117/91; XXL 115/101 -> 122/96. XXS (86/68.5) and 3XL (129.5/104) added. Arm length not stored. The tops waist (top of hip) is used; the separate Legwear chart prints the same waists except 3XL (101.5 vs 104). No UK/US/EU conversion printed, so uk/us/eu removed."
+}

@@ -1,0 +1,290 @@
+{
+ "id": "converse-k",
+ "checked": "2026-12",
+ "chartYear": "2026",
+ "sources": [
+  {
+   "label": "Official Converse UK size chart (Kids' Sneakers)",
+   "url": "https://www.converse.com/uk/en/size-chart-guide?id=kids"
+  },
+  {
+   "label": "Official Converse UK size chart (Infant & Toddler Sneakers)",
+   "url": "https://www.converse.com/uk/en/size-chart-guide?id=infantandtoddler-shoes&modal=false"
+  }
+ ],
+ "rows": [
+  {
+   "label": "10C (16.9 cm)",
+   "uk": "9.5",
+   "us": "10C",
+   "eu": "26",
+   "foot": 16.9
+  },
+  {
+   "label": "10.5C (17.3 cm)",
+   "uk": "10",
+   "us": "10.5C",
+   "eu": "27",
+   "foot": 17.3
+  },
+  {
+   "label": "11C (17.7 cm)",
+   "uk": "10.5",
+   "us": "11C",
+   "eu": "28",
+   "foot": 17.7
+  },
+  {
+   "label": "11.5C (18.2 cm)",
+   "uk": "11",
+   "us": "11.5C",
+   "eu": "28.5",
+   "foot": 18.2
+  },
+  {
+   "label": "12C (18.6 cm)",
+   "uk": "11.5",
+   "us": "12C",
+   "eu": "29",
+   "foot": 18.6
+  },
+  {
+   "label": "12.5C (19 cm)",
+   "uk": "12",
+   "us": "12.5C",
+   "eu": "30",
+   "foot": 19
+  },
+  {
+   "label": "13C (19.4 cm)",
+   "uk": "12.5",
+   "us": "13C",
+   "eu": "31",
+   "foot": 19.4
+  },
+  {
+   "label": "13.5C (19.8 cm)",
+   "uk": "13",
+   "us": "13.5C",
+   "eu": "31.5",
+   "foot": 19.8
+  },
+  {
+   "label": "1Y (20.3 cm)",
+   "uk": "13.5",
+   "us": "1Y",
+   "eu": "32",
+   "foot": 20.3
+  },
+  {
+   "label": "1.5Y (20.7 cm)",
+   "uk": "1",
+   "us": "1.5Y",
+   "eu": "33",
+   "foot": 20.7
+  },
+  {
+   "label": "2Y (21.1 cm)",
+   "uk": "1.5",
+   "us": "2Y",
+   "eu": "33.5",
+   "foot": 21.1
+  },
+  {
+   "label": "2.5Y (21.5 cm)",
+   "uk": "2",
+   "us": "2.5Y",
+   "eu": "34",
+   "foot": 21.5
+  },
+  {
+   "label": "3Y (22 cm)",
+   "uk": "2.5",
+   "us": "3Y",
+   "eu": "35",
+   "foot": 22
+  },
+  {
+   "label": "3.5Y (22.4 cm)",
+   "uk": "3",
+   "us": "3.5Y",
+   "eu": "35.5",
+   "foot": 22.4
+  },
+  {
+   "label": "4Y (22.8 cm)",
+   "uk": "3.5",
+   "us": "4Y",
+   "eu": "36",
+   "foot": 22.8
+  },
+  {
+   "label": "4.5Y (23.2 cm)",
+   "uk": "4",
+   "us": "4.5Y",
+   "eu": "37",
+   "foot": 23.2
+  },
+  {
+   "label": "5Y (23.6 cm)",
+   "uk": "4.5",
+   "us": "5Y",
+   "eu": "37.5",
+   "foot": 23.6
+  },
+  {
+   "label": "5.5Y (24.1 cm)",
+   "uk": "5",
+   "us": "5.5Y",
+   "eu": "38",
+   "foot": 24.1
+  },
+  {
+   "label": "6Y (24.5 cm)",
+   "uk": "5.5",
+   "us": "6Y",
+   "eu": "38.5",
+   "foot": 24.5
+  },
+  {
+   "label": "Toddler 1C (9.3 cm)",
+   "uk": "1",
+   "us": "1C",
+   "eu": "17",
+   "foot": 9.3
+  },
+  {
+   "label": "Toddler 2C (10.1 cm)",
+   "uk": "2",
+   "us": "2C",
+   "eu": "18",
+   "foot": 10.1
+  },
+  {
+   "label": "Toddler 2.5C (10.5 cm)",
+   "uk": "2.5",
+   "us": "2.5C",
+   "eu": "18.5",
+   "foot": 10.5
+  },
+  {
+   "label": "Toddler 3C (11 cm)",
+   "uk": "3",
+   "us": "3C",
+   "eu": "19",
+   "foot": 11
+  },
+  {
+   "label": "Toddler 3.5C (11.4 cm)",
+   "uk": "3.5",
+   "us": "3.5C",
+   "eu": "19.5",
+   "foot": 11.4
+  },
+  {
+   "label": "Toddler 4C (11.8 cm)",
+   "uk": "4",
+   "us": "4C",
+   "eu": "20",
+   "foot": 11.8
+  },
+  {
+   "label": "Toddler 4.5C (12.2 cm)",
+   "uk": "4.5",
+   "us": "4.5C",
+   "eu": "20.5",
+   "foot": 12.2
+  },
+  {
+   "label": "Toddler 5C (12.7 cm)",
+   "uk": "5",
+   "us": "5C",
+   "eu": "21",
+   "foot": 12.7
+  },
+  {
+   "label": "Toddler 5.5C (13.1 cm)",
+   "uk": "5.5",
+   "us": "5.5C",
+   "eu": "21.5",
+   "foot": 13.1
+  },
+  {
+   "label": "Toddler 6C (13.5 cm)",
+   "us": "6C",
+   "eu": "22",
+   "foot": 13.5
+  },
+  {
+   "label": "Toddler 6.5C (13.9 cm)",
+   "uk": "6.5",
+   "us": "6.5C",
+   "eu": "22.5",
+   "foot": 13.9
+  },
+  {
+   "label": "Toddler 7C (14.4 cm)",
+   "uk": "7",
+   "us": "7C",
+   "eu": "23",
+   "foot": 14.4
+  },
+  {
+   "label": "Toddler 7.5C (14.8 cm)",
+   "uk": "7.5",
+   "us": "7.5C",
+   "eu": "23.5",
+   "foot": 14.8
+  },
+  {
+   "label": "Toddler 8C (15.2 cm)",
+   "uk": "8",
+   "us": "8C",
+   "eu": "24",
+   "foot": 15.2
+  },
+  {
+   "label": "Toddler 8.5C (15.6 cm)",
+   "uk": "8.5",
+   "us": "8.5C",
+   "eu": "24.5",
+   "foot": 15.6
+  },
+  {
+   "label": "Toddler 9C (16 cm)",
+   "uk": "9",
+   "us": "9C",
+   "eu": "25",
+   "foot": 16
+  },
+  {
+   "label": "Toddler 9.5C (16.5 cm)",
+   "uk": "9.5",
+   "us": "9.5C",
+   "eu": "25.5",
+   "foot": 16.5
+  },
+  {
+   "label": "Toddler 10C (16.9 cm)",
+   "uk": "10",
+   "us": "10C",
+   "eu": "26",
+   "foot": 16.9
+  },
+  {
+   "label": "Toddler 10.5C (17.3 cm)",
+   "uk": "10.5",
+   "us": "10.5C",
+   "eu": "26.5",
+   "foot": 17.3
+  },
+  {
+   "label": "Toddler 11C (17.7 cm)",
+   "uk": "11",
+   "us": "11C",
+   "eu": "27",
+   "foot": 17.7
+  }
+ ],
+ "audit": "Old /gb/en/help/size-guide gone. Kids' Sneakers 10C–6Y and Infant & Toddler 1C–11C: US, UK, EU and length in cm. Old UK sizes were badly wrong: 10C UK 4–5/EU 27 → UK 9.5/EU 26; 11C UK 5–6 → 10.5; 12C UK 6–7/EU 29–30 → UK 11.5/EU 29; 13C UK 7–8 → 12.5; 1Y UK 13/EU 33 → UK 13.5/EU 32; 3Y UK 2 → 2.5; 5Y UK 4 → 4.5. Half sizes, 2Y, 4Y, 6Y and toddler sizes added; placeholder chest/waist 0 removed. The two charts overlap at 10C–11C and print different UK/EU sizes (e.g. 10C UK 9.5 vs UK 10; 11C EU 28 vs 27); both stored as printed, the second labelled 'Toddler'. Toddler 6C prints UK 6.5, the same as 6.5C, while every other toddler row has UK = US, so it looks like a misprint and that UK size is left blank. Converse also prints kids' tops/bottoms charts (younger kids 4–6x/7, older boys 8–20, older girls 7–16), not stored because this entry is about shoes."
+}

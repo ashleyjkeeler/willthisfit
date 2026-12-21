@@ -1,0 +1,265 @@
+{
+ "id": "gap-k-old",
+ "checked": "2026-12",
+ "chartYear": "2026",
+ "sources": [
+  {
+   "label": "Official Gap UK size guide (Girls clothing, Boys clothing, Children's clothing; CM tab)",
+   "url": "https://www.gap.co.uk/size-guide"
+  }
+ ],
+ "rows": [
+  {
+   "label": "Toddler 12–18M",
+   "height": [
+    74,
+    79
+   ],
+   "chest": 48,
+   "waist": 48,
+   "hips": 51,
+   "_in": {
+    "height": "29-31",
+    "chest": "19",
+    "waist": "18.5",
+    "hips": "20.5"
+   }
+  },
+  {
+   "label": "Toddler 18–24M",
+   "height": [
+    79,
+    84
+   ],
+   "chest": 50,
+   "waist": 49.5,
+   "hips": 53,
+   "_in": {
+    "height": "31-33",
+    "chest": "19.5",
+    "waist": "19.5",
+    "hips": "21"
+   }
+  },
+  {
+   "label": "Toddler 2y",
+   "height": [
+    84,
+    91
+   ],
+   "chest": 52,
+   "waist": 51,
+   "hips": 55,
+   "_in": {
+    "height": "33-36",
+    "chest": "20",
+    "waist": "20",
+    "hips": "21.5"
+   }
+  },
+  {
+   "label": "Toddler 3y",
+   "height": [
+    91,
+    99
+   ],
+   "chest": 54,
+   "waist": 52,
+   "hips": 56.5,
+   "_in": {
+    "height": "36-39",
+    "chest": "20.5",
+    "waist": "20.5",
+    "hips": "22.5"
+   }
+  },
+  {
+   "label": "Toddler 4y",
+   "height": [
+    99,
+    107
+   ],
+   "chest": 56,
+   "waist": 53,
+   "hips": 58,
+   "_in": {
+    "height": "39-42",
+    "chest": "21",
+    "waist": "21",
+    "hips": "23"
+   }
+  },
+  {
+   "label": "Toddler 5y",
+   "height": [
+    107,
+    114
+   ],
+   "chest": 58,
+   "waist": 55,
+   "hips": 60,
+   "_in": {
+    "height": "42-45",
+    "chest": "21.5",
+    "waist": "21.5",
+    "hips": "23.5"
+   }
+  },
+  {
+   "label": "4–5y (XS)",
+   "us": "4–5",
+   "height": [
+    99,
+    114
+   ],
+   "chest": [
+    58,
+    61
+   ],
+   "_in": {
+    "height": "39-45",
+    "chest": "23-24"
+   }
+  },
+  {
+   "label": "6–7y (S, girls)",
+   "us": "6–7",
+   "height": [
+    114,
+    134
+   ],
+   "chest": [
+    64,
+    66
+   ],
+   "_in": {
+    "height": "45-52",
+    "chest": "25-26"
+   }
+  },
+  {
+   "label": "6–7y (S, boys)",
+   "us": "6–7",
+   "height": [
+    114,
+    130
+   ],
+   "chest": [
+    64,
+    66
+   ],
+   "_in": {
+    "height": "45-51",
+    "chest": "25-26"
+   }
+  },
+  {
+   "label": "8–9y (M, girls)",
+   "us": "8",
+   "height": [
+    134,
+    137
+   ],
+   "chest": 69,
+   "_in": {
+    "height": "52-54",
+    "chest": "27"
+   }
+  },
+  {
+   "label": "8–9y (M, boys)",
+   "us": "8",
+   "height": [
+    130,
+    137
+   ],
+   "chest": 69,
+   "_in": {
+    "height": "51-54",
+    "chest": "27"
+   }
+  },
+  {
+   "label": "10–11y (L, girls)",
+   "us": "10",
+   "height": [
+    137,
+    145
+   ],
+   "chest": 72,
+   "_in": {
+    "height": "54-57",
+    "chest": "28.5"
+   }
+  },
+  {
+   "label": "10–11y (L, boys)",
+   "us": "10",
+   "height": [
+    137,
+    145
+   ],
+   "chest": 71,
+   "_in": {
+    "height": "54-57",
+    "chest": "28"
+   }
+  },
+  {
+   "label": "12y (XL, girls)",
+   "us": "12",
+   "height": [
+    145,
+    152
+   ],
+   "chest": 76,
+   "_in": {
+    "height": "57-60",
+    "chest": "30"
+   }
+  },
+  {
+   "label": "12y (XL, boys)",
+   "us": "12",
+   "height": [
+    145,
+    152
+   ],
+   "chest": 74,
+   "_in": {
+    "height": "57-60",
+    "chest": "29"
+   }
+  },
+  {
+   "label": "13y (XXL, girls)",
+   "us": "14",
+   "height": [
+    152,
+    163
+   ],
+   "chest": [
+    80,
+    84
+   ],
+   "_in": {
+    "height": "60-64",
+    "chest": "31-33"
+   }
+  },
+  {
+   "label": "13y (XXL, boys)",
+   "us": "14",
+   "height": [
+    152,
+    170
+   ],
+   "chest": 76,
+   "_in": {
+    "height": "60-67",
+    "chest": "30-31"
+   }
+  }
+ ],
+ "audit": "Stored URL (info.do?cid=82614) replaced by gap.co.uk/size-guide (Gap UK, run by Next); a girls' hoodie product page's 'Size Guide' links to the same page. Three kids' tables, CM tab used (inches in _in): Children's clothing 6-12 Months to 5 Years (height, chest, waist, hips; 6-12 Months prints '-' for every measurement, so not stored) and Girls/Boys clothing 4-5 to 13 Years (height and chest only, no waist). Girls and boys differ in height from 6-7y and in chest from 10-11y, so separate rows. US sizes from the guide's International Sizing table (4-5 Years = US 4/5, 13 Years = US 14); UK/EU removed. Old values: Toddler 3T 54/53, 5y 58/55, 8y 67/58, 10y 72/62, 12y 79/65, 14y 85/69 (chest/waist). Caveats: (1) the Children's clothing inch chest column repeats the waist column (e.g. 5 Years chest 21.5 in vs 58 cm), so the cm figures were used; (2) boys' 13 Years chest is printed as 30-31 in but a single 76 cm; 76 stored as printed. Duplicate of the other Gap Kids entry (gap-k / gap-k-old now hold identical data and could be merged)."
+}

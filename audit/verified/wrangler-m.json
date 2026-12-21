@@ -1,0 +1,125 @@
+{
+ "id": "wrangler-m",
+ "checked": "2026-12",
+ "chartYear": "2026",
+ "sources": [
+  {
+   "label": "Official Wrangler UK Size Charts (Men > Tops & Jackets, body measurements, cm)",
+   "url": "https://eu.wrangler.com/uk-en/size-charts.html"
+  }
+ ],
+ "rows": [
+  {
+   "label": "XS",
+   "chest": 90,
+   "waist": 72.5,
+   "hips": 86.5,
+   "_in": {
+    "chest": "35½",
+    "waist": "28½",
+    "hips": "34"
+   }
+  },
+  {
+   "label": "S",
+   "chest": 95.5,
+   "waist": 77.5,
+   "hips": 91.5,
+   "_in": {
+    "chest": "37½",
+    "waist": "30½",
+    "hips": "36"
+   }
+  },
+  {
+   "label": "M",
+   "chest": 100.5,
+   "waist": 82.5,
+   "hips": 96.5,
+   "_in": {
+    "chest": "39½",
+    "waist": "32½",
+    "hips": "38"
+   }
+  },
+  {
+   "label": "L",
+   "chest": 108,
+   "waist": 91.5,
+   "hips": 103,
+   "_in": {
+    "chest": "42½",
+    "waist": "36",
+    "hips": "40½"
+   }
+  },
+  {
+   "label": "XL",
+   "chest": 115.5,
+   "waist": 101.5,
+   "hips": 110,
+   "_in": {
+    "chest": "45½",
+    "waist": "40",
+    "hips": "43¼"
+   }
+  },
+  {
+   "label": "2XL",
+   "chest": 123,
+   "waist": 112,
+   "hips": 117,
+   "_in": {
+    "chest": "48½",
+    "waist": "44",
+    "hips": "46"
+   }
+  },
+  {
+   "label": "3XL",
+   "chest": 132,
+   "waist": 122,
+   "hips": 124.5,
+   "_in": {
+    "chest": "52",
+    "waist": "48",
+    "hips": "49"
+   }
+  },
+  {
+   "label": "4XL",
+   "chest": 142,
+   "waist": 133.5,
+   "hips": 132.5,
+   "_in": {
+    "chest": "52½",
+    "waist": "52½",
+    "hips": "52¼"
+   }
+  },
+  {
+   "label": "5XL",
+   "chest": 152.5,
+   "waist": 145,
+   "hips": 141,
+   "_in": {
+    "chest": "60",
+    "waist": "57",
+    "hips": "55½"
+   }
+  },
+  {
+   "label": "6XL",
+   "chest": 162.5,
+   "waist": 156,
+   "hips": 150,
+   "_in": {
+    "chest": "64",
+    "waist": "61½",
+    "hips": "59"
+   }
+  }
+ ],
+ "audit": "wrangler.co.uk redirects to eu.wrangler.com/uk-en; old /size-guide 404s. Men > Tops & Jackets ('All measurements should be taken directly on the body'), cm (printed ½ read as .5). Old: S 91/76 -> 95.5/77.5; M 97/82 -> 100.5/82.5; L 103/88 -> 108/91.5; XL 109/94 -> 115.5/101.5; XXL 115/100 -> 2XL 123/112. XS, 3XL-6XL and hips added. UK/US/EU removed (not printed). Neck/shoulder/arm and the Men > Bottoms chart not stored. The inch tab prints 4XL chest as 52½ (its waist figure; 142 cm is about 56 in), so the cm table was used. Note corrected ('Tops use S–XXL' -> 'Tops and jackets run XS–6XL').",
+ "notes": "US denim heritage brand. Jeans use waist×inseam in inches. 5-star cut (relaxed) vs Texas (slim). Runs generous vs Levi's — same waist measurement will feel roomier. Tops and jackets run XS–6XL."
+}

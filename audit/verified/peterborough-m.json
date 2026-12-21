@@ -1,0 +1,78 @@
+{
+ "id": "peterborough-m",
+ "checked": "2026-12",
+ "chartYear": "2026",
+ "sources": [
+  {
+   "label": "Official Peter Millar product-page Size Chart (Alpha/Numeric size, chest, neck, sleeve in inches) on the Empire Performance Jersey Polo (Tailored Fit)",
+   "url": "https://www.petermillar.com/p/empire-performance-jersey-polo/ms27xk13e.html?dwvar_ms27xk13e_color=WHT"
+  },
+  {
+   "label": "Same chart on the Herringbone Performance Jersey Polo (Classic Fit) and the Autumn Crest Suede Trim Quarter-Zip",
+   "url": "https://www.petermillar.com/p/herringbone-performance-jersey-polo/ms27ek15s_CBLU.html?dwvar_ms27ek15s_color=CBLU"
+  }
+ ],
+ "rows": [
+  {
+   "label": "S",
+   "chest": [
+    94.0,
+    99.1
+   ],
+   "_in": {
+    "chest": "37-39"
+   }
+  },
+  {
+   "label": "M",
+   "chest": [
+    101.6,
+    106.7
+   ],
+   "_in": {
+    "chest": "40-42"
+   }
+  },
+  {
+   "label": "L",
+   "chest": [
+    109.2,
+    114.3
+   ],
+   "_in": {
+    "chest": "43-45"
+   }
+  },
+  {
+   "label": "XL",
+   "chest": [
+    116.8,
+    121.9
+   ],
+   "_in": {
+    "chest": "46-48"
+   }
+  },
+  {
+   "label": "XXL",
+   "chest": [
+    124.5,
+    129.5
+   ],
+   "_in": {
+    "chest": "49-51"
+   }
+  },
+  {
+   "label": "3XL",
+   "chest": [
+    132.1,
+    137.2
+   ],
+   "_in": {
+    "chest": "52-54"
+   }
+  }
+ ],
+ "audit": "Stored /pages/size-guide and /size-guide return 410 (no standalone guide; US store only, no UK site). Product-page Size Chart in inches (converted at 2.54, inches in _in); identical on Tailored-fit and Classic-fit polos and a quarter-zip, so it reads as a body chart (it also prints neck and sleeve ranges, not stored). S 92 → chest 94–99.1; M 98 → 101.6–106.7; L 104 → 109.2–114.3; XL 110 → 116.8–121.9; XXL 117 → 124.5–129.5. XS removed (no chart row); 3XL added. Waist removed (not printed); UK/US/EU removed (chart prints a 'Numeric Size' 38/40/42-44/46/48/50, not labelled US/UK/EU, so not stored)."
+}

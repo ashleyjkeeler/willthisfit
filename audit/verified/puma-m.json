@@ -1,0 +1,206 @@
+{
+ "id": "puma-m",
+ "checked": "2026-12",
+ "chartYear": "2026",
+ "sources": [
+  {
+   "label": "Official PUMA UK product-page 'Size guide' — Mens' Clothing, Body Measurements (CM tab; inches tab kept in _in), Essentials No. 1 Logo Tee Men",
+   "url": "https://uk.puma.com/uk/en/pd/essentials-no-1-logo-tee-men/682532?swatch=01"
+  },
+  {
+   "label": "Same Body Measurements chart on the Essentials Elevated No.1 Relaxed Tee Men",
+   "url": "https://uk.puma.com/uk/en/pd/essentials-elevated-no1-relaxed-tee-men/636714?swatch=35"
+  }
+ ],
+ "rows": [
+  {
+   "label": "XXS",
+   "eu": "38",
+   "chest": [
+    73,
+    80
+   ],
+   "waist": [
+    60,
+    67
+   ],
+   "hips": [
+    72,
+    79
+   ],
+   "_in": {
+    "chest": "29.0-31.5",
+    "waist": "24.0-26.5",
+    "hips": "28.5-31.0"
+   }
+  },
+  {
+   "label": "XS",
+   "eu": "40-42",
+   "chest": [
+    81,
+    88
+   ],
+   "waist": [
+    68,
+    75
+   ],
+   "hips": [
+    80,
+    87
+   ],
+   "_in": {
+    "chest": "32.0-34.5",
+    "waist": "27.0-29.5",
+    "hips": "31.5-34.0"
+   }
+  },
+  {
+   "label": "S",
+   "eu": "44-46",
+   "chest": [
+    89,
+    96
+   ],
+   "waist": [
+    76,
+    83
+   ],
+   "hips": [
+    88,
+    95
+   ],
+   "_in": {
+    "chest": "35.0-38.0",
+    "waist": "30.0-32.5",
+    "hips": "34.5-37.5"
+   }
+  },
+  {
+   "label": "M",
+   "eu": "48-50",
+   "chest": [
+    97,
+    104
+   ],
+   "waist": [
+    84,
+    91
+   ],
+   "hips": [
+    96,
+    103
+   ],
+   "_in": {
+    "chest": "38.5-41.0",
+    "waist": "33.0-36.0",
+    "hips": "38.0-40.5"
+   }
+  },
+  {
+   "label": "L",
+   "eu": "52-54",
+   "chest": [
+    105,
+    113
+   ],
+   "waist": [
+    92,
+    100
+   ],
+   "hips": [
+    104,
+    112
+   ],
+   "_in": {
+    "chest": "41.5-44.5",
+    "waist": "36.5-39.5",
+    "hips": "41.0-44.0"
+   }
+  },
+  {
+   "label": "XL",
+   "eu": "56-58",
+   "chest": [
+    114,
+    123
+   ],
+   "waist": [
+    101,
+    110
+   ],
+   "hips": [
+    113,
+    122
+   ],
+   "_in": {
+    "chest": "45.0-48.5",
+    "waist": "40.0-43.5",
+    "hips": "44.5-48.0"
+   }
+  },
+  {
+   "label": "XXL",
+   "eu": "60-62",
+   "chest": [
+    124,
+    133
+   ],
+   "waist": [
+    111,
+    121
+   ],
+   "hips": [
+    123,
+    132
+   ],
+   "_in": {
+    "chest": "49.0-52.5",
+    "waist": "44.0-47.5",
+    "hips": "48.5-52.0"
+   }
+  },
+  {
+   "label": "3XL",
+   "eu": "64-66",
+   "chest": [
+    134,
+    143
+   ],
+   "waist": [
+    122,
+    132
+   ],
+   "hips": [
+    133,
+    142
+   ],
+   "_in": {
+    "chest": "53.0-56.5",
+    "waist": "48.0-52.0",
+    "hips": "52.5-56.0"
+   }
+  },
+  {
+   "label": "4XL",
+   "chest": [
+    144,
+    153
+   ],
+   "waist": [
+    133,
+    144
+   ],
+   "hips": [
+    143,
+    152
+   ],
+   "_in": {
+    "chest": "57.0-60.5",
+    "waist": "52.5-56.5",
+    "hips": "56.5-60.0"
+   }
+  }
+ ],
+ "audit": "Stored source eu.puma.com/en/size-guide is not the UK store; uk.puma.com/uk/en/size-guide 404s and the footer has no size-guide link. Product 'Size guide' on men's tees shows 'Mens' Clothing — Body Measurements' (chest/waist/hip/inseam, INCHES and CM tabs; CM used, inches in _in), identical on two tees. Old single values -> ranges: XS 85/70 -> chest 81-88/waist 68-75; S 90/75 -> 89-96/76-83; M 96/81 -> 97-104/84-91; L 102/87 -> 105-113/92-100; XL 108/93 -> 114-123/101-110; XXL 115/100 -> 124-133/111-121 (printed '111- 121'). XXS, 3XL, 4XL and hips added. Inseam (82 cm for most sizes) not stored for a tops entry. UK and US columns of the 'International Size Conversion' repeat the letter size, so uk/us removed; DE column (same as FR) stored as eu, as printed (4XL has no conversion row). A heavy-fleece boxy hoodie's Size guide showed only the conversion table, no measurements."
+}

@@ -1,0 +1,149 @@
+{
+ "id": "underarmour-m",
+ "checked": "2026-12",
+ "chartYear": "2026",
+ "sources": [
+  {
+   "label": "Official Under Armour UK Size and Fit Guide → Men's Tops (How to measure: body chest/waist), Centimetres tab (Inches kept in _in)",
+   "url": "https://www.underarmour.co.uk/en-gb/t/size-guide/mens-tops/"
+  }
+ ],
+ "rows": [
+  {
+   "label": "XS",
+   "chest": [
+    76,
+    81
+   ],
+   "waist": [
+    67,
+    70
+   ],
+   "_in": {
+    "chest": "30-32",
+    "waist": "26.5-27.5"
+   }
+  },
+  {
+   "label": "S",
+   "chest": [
+    86.4,
+    91.4
+   ],
+   "waist": [
+    71.1,
+    73.7
+   ],
+   "_in": {
+    "chest": "34-36",
+    "waist": "28-29"
+   }
+  },
+  {
+   "label": "M",
+   "chest": [
+    96.5,
+    101.6
+   ],
+   "waist": [
+    76.2,
+    81.3
+   ],
+   "_in": {
+    "chest": "38-40",
+    "waist": "30-32"
+   }
+  },
+  {
+   "label": "L",
+   "chest": [
+    106.7,
+    111.8
+   ],
+   "waist": [
+    86.4,
+    91.4
+   ],
+   "_in": {
+    "chest": "42-44",
+    "waist": "34-36"
+   }
+  },
+  {
+   "label": "XL",
+   "chest": [
+    116.8,
+    121.9
+   ],
+   "waist": [
+    96.5,
+    101.6
+   ],
+   "_in": {
+    "chest": "46-48",
+    "waist": "38-40"
+   }
+  },
+  {
+   "label": "XXL",
+   "chest": [
+    127,
+    132.1
+   ],
+   "waist": [
+    106.7,
+    111.8
+   ],
+   "_in": {
+    "chest": "50-52",
+    "waist": "42-44"
+   }
+  },
+  {
+   "label": "3XL",
+   "chest": [
+    132.1,
+    137.2
+   ],
+   "waist": [
+    111.8,
+    116.8
+   ],
+   "_in": {
+    "chest": "52-54",
+    "waist": "44-46"
+   }
+  },
+  {
+   "label": "4XL",
+   "chest": [
+    137.2,
+    142.2
+   ],
+   "waist": [
+    116.8,
+    121.9
+   ],
+   "_in": {
+    "chest": "54-56",
+    "waist": "46-48"
+   }
+  },
+  {
+   "label": "5XL",
+   "chest": [
+    142.2,
+    147.3
+   ],
+   "waist": [
+    121.9,
+    127
+   ],
+   "_in": {
+    "chest": "56-58",
+    "waist": "48-50"
+   }
+  }
+ ],
+ "audit": "Old source was a stockist (More Sports). Official UK guide: underarmour.co.uk/en-gb/t/size-guide/mens-tops/ (old /size-charts.html 404s). Body chest/waist, cm as printed (decimal commas converted). Old single values: XS 79/69 -> chest 76-81/waist 67-70; S 89/72 -> 86.4-91.4/71.1-73.7; M 99/79 -> 96.5-101.6/76.2-81.3; L 109/89 -> 106.7-111.8/86.4-91.4; XL 119/99 -> 116.8-121.9/96.5-101.6; XXL 130/109 -> 127-132.1/106.7-111.8. 3XL, 4XL, 5XL added. UK/US/EU removed (not printed). Gaps between XS and S (81-86.4 chest) and steps of only 2 in from XXL up are as printed."
+}
