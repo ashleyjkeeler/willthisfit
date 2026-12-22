@@ -1,0 +1,161 @@
+{
+ "id": "kite-k",
+ "checked": "2026-12",
+ "chartYear": "2026",
+ "sources": [
+  {
+   "label": "Official Kite Clothing 'Sizing' page (Newborn - 13 years; Older Girls; Older Boys; cm)",
+   "url": "https://kite-clothing.co.uk/pages/size-charts"
+  }
+ ],
+ "rows": [
+  {
+   "label": "Newborn",
+   "height": 50,
+   "chest": 36,
+   "waist": 36,
+   "hips": 34
+  },
+  {
+   "label": "1m",
+   "height": 56,
+   "chest": 38.5,
+   "waist": 39,
+   "hips": 37
+  },
+  {
+   "label": "0–3m",
+   "height": 62,
+   "chest": 43,
+   "waist": 43,
+   "hips": 42
+  },
+  {
+   "label": "3–6m",
+   "height": 68,
+   "chest": 45.5,
+   "waist": 45,
+   "hips": 45
+  },
+  {
+   "label": "6–9m",
+   "height": 74,
+   "chest": 47,
+   "waist": 46.5,
+   "hips": 47.5
+  },
+  {
+   "label": "9–12m",
+   "height": 80,
+   "chest": 49.5,
+   "waist": 49,
+   "hips": 50
+  },
+  {
+   "label": "12–18m",
+   "height": 86,
+   "chest": 51,
+   "waist": 50,
+   "hips": 51.5
+  },
+  {
+   "label": "18–24m / 2y",
+   "height": 92,
+   "chest": 52.5,
+   "waist": 50.5,
+   "hips": 53
+  },
+  {
+   "label": "3y",
+   "height": 98,
+   "chest": 54,
+   "waist": 52.5,
+   "hips": 56
+  },
+  {
+   "label": "4y",
+   "height": 104,
+   "chest": 56,
+   "waist": 54.5,
+   "hips": 60
+  },
+  {
+   "label": "5y",
+   "height": 110,
+   "chest": 58,
+   "waist": 55,
+   "hips": 62
+  },
+  {
+   "label": "6y",
+   "height": 116,
+   "chest": 60.5,
+   "waist": 56,
+   "hips": 64
+  },
+  {
+   "label": "7y",
+   "height": 122,
+   "chest": 63,
+   "waist": 57,
+   "hips": 66
+  },
+  {
+   "label": "8y (girls)",
+   "height": 128,
+   "chest": 65,
+   "waist": 58,
+   "hips": 70
+  },
+  {
+   "label": "9y (girls)",
+   "height": 134,
+   "chest": 68,
+   "waist": 60,
+   "hips": 73.5
+  },
+  {
+   "label": "10–11y (girls)",
+   "height": 146,
+   "chest": 75,
+   "waist": 63.5,
+   "hips": 80.5
+  },
+  {
+   "label": "12–13y (girls)",
+   "height": 158,
+   "chest": 80,
+   "waist": 66,
+   "hips": 86
+  },
+  {
+   "label": "8y (boys)",
+   "height": 128,
+   "chest": 64,
+   "waist": 59,
+   "hips": 68
+  },
+  {
+   "label": "9y (boys)",
+   "height": 134,
+   "chest": 67.5,
+   "waist": 61,
+   "hips": 71
+  },
+  {
+   "label": "10–11y (boys)",
+   "height": 146,
+   "chest": 74.5,
+   "waist": 66,
+   "hips": 77.5
+  },
+  {
+   "label": "12–13y (boys)",
+   "height": 158,
+   "chest": 82,
+   "waist": 70.5,
+   "hips": 85
+  }
+ ],
+ "audit": "Old URL (/pages/size-guide) is 404; the site's 'Sizing' link goes to /pages/size-charts. Body measurements in cm as printed: one table Newborn to 7y, then separate Older Girls and Older Boys tables (8y, 9y, 10-11y, 12-13y). Old sizes were 0-3m to 7-8y with height ranges; the official labels differ (single years to 7y). Old 0-3m 50-62/40/41 -> 62/43/43; 3-4y 92-104/57/53 -> 3y 98/54/52.5, 4y 104/56/54.5; 7-8y 116-128/66/57 -> 7y 122/63/57, 8y girls 128/65/58, boys 128/64/59. Newborn, 1m, 6-9m to 18-24m, 5y, 6y, 9y to 12-13y and hips added; UK/US/EU removed (not printed). The premature/neonatal weight-only rows were not stored."
+}

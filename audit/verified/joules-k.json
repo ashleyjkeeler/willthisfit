@@ -1,0 +1,243 @@
+{
+ "id": "joules-k",
+ "checked": "2026-12",
+ "chartYear": "2026",
+ "sources": [
+  {
+   "label": "Official Joules product-page Size Guide: GIRLS' DRESSES (height, chest, waist, hip; cm and inches)",
+   "url": "https://www.joules.com/style/sv018689/v52260"
+  },
+  {
+   "label": "Official Joules product-page Size Guide: BOYS CLOTHING (height, chest, waist, hip, inside leg; cm and inches)",
+   "url": "https://www.joules.com/style/sv480400/v27926"
+  },
+  {
+   "label": "Official Joules product-page Size Guide: GIRLS T-SHIRTS (height, chest, waist; same figures as the dresses chart)",
+   "url": "https://www.joules.com/style/sv126390/v29296"
+  }
+ ],
+ "rows": [
+  {
+   "label": "9–12m",
+   "height": 80,
+   "chest": 49,
+   "waist": 48,
+   "hips": 50,
+   "_in": {
+    "height": "31.5",
+    "chest": "19.5",
+    "waist": "19",
+    "hips": "19.5"
+   }
+  },
+  {
+   "label": "1–2y",
+   "height": 92,
+   "chest": 52,
+   "waist": 50,
+   "hips": 53,
+   "_in": {
+    "height": "36",
+    "chest": "20.5",
+    "waist": "19.5",
+    "hips": "21"
+   }
+  },
+  {
+   "label": "2–3y",
+   "height": 98,
+   "chest": 54,
+   "waist": 52,
+   "hips": 56,
+   "_in": {
+    "height": "38.5",
+    "chest": "21.5",
+    "waist": "20.5",
+    "hips": "22"
+   }
+  },
+  {
+   "label": "3–4y",
+   "height": 104,
+   "chest": 56,
+   "waist": 54,
+   "hips": 60,
+   "_in": {
+    "height": "41",
+    "chest": "22",
+    "waist": "21.5",
+    "hips": "23.5"
+   }
+  },
+  {
+   "label": "4–5y",
+   "height": 110,
+   "chest": 58,
+   "waist": 55,
+   "hips": 62,
+   "_in": {
+    "height": "43.5",
+    "chest": "23",
+    "waist": "21.5",
+    "hips": "24.5"
+   }
+  },
+  {
+   "label": "5–6y",
+   "height": 116,
+   "chest": 61,
+   "waist": 56,
+   "hips": 64,
+   "_in": {
+    "height": "45.5",
+    "chest": "24",
+    "waist": "22",
+    "hips": "25"
+   }
+  },
+  {
+   "label": "6–7y",
+   "height": 122,
+   "chest": 63,
+   "waist": 57,
+   "hips": 66,
+   "_in": {
+    "height": "48",
+    "chest": "25",
+    "waist": "22.5",
+    "hips": "26"
+   }
+  },
+  {
+   "label": "7–8y (girls)",
+   "height": 128,
+   "chest": 66,
+   "waist": 58,
+   "hips": 70,
+   "_in": {
+    "height": "50.5",
+    "chest": "26",
+    "waist": "23",
+    "hips": "27.5"
+   }
+  },
+  {
+   "label": "8–9y (girls)",
+   "height": 134,
+   "chest": 69,
+   "waist": 60,
+   "hips": 74,
+   "_in": {
+    "height": "53",
+    "chest": "27",
+    "waist": "23.5",
+    "hips": "29"
+   }
+  },
+  {
+   "label": "9–10y (girls)",
+   "height": 140,
+   "chest": 72,
+   "waist": 62,
+   "hips": 77,
+   "_in": {
+    "height": "55",
+    "chest": "28.5",
+    "waist": "24.5",
+    "hips": "30.5"
+   }
+  },
+  {
+   "label": "10–11y (girls)",
+   "height": 146,
+   "chest": 75,
+   "waist": 64,
+   "hips": 81,
+   "_in": {
+    "height": "57.5",
+    "chest": "29.5",
+    "waist": "25",
+    "hips": "32"
+   }
+  },
+  {
+   "label": "11–12y (girls)",
+   "height": 152,
+   "chest": 78,
+   "waist": 66,
+   "hips": 84,
+   "_in": {
+    "height": "60",
+    "chest": "30.5",
+    "waist": "26",
+    "hips": "33"
+   }
+  },
+  {
+   "label": "7–8y (boys)",
+   "height": 128,
+   "chest": 64,
+   "waist": 59,
+   "hips": 68,
+   "_in": {
+    "height": "50.5",
+    "chest": "25",
+    "waist": "23",
+    "hips": "27"
+   }
+  },
+  {
+   "label": "8–9y (boys)",
+   "height": 134,
+   "chest": 67,
+   "waist": 62,
+   "hips": 71,
+   "_in": {
+    "height": "53",
+    "chest": "26.5",
+    "waist": "24.5",
+    "hips": "28"
+   }
+  },
+  {
+   "label": "9–10y (boys)",
+   "height": 140,
+   "chest": 71,
+   "waist": 64,
+   "hips": 74,
+   "_in": {
+    "height": "55",
+    "chest": "28",
+    "waist": "25",
+    "hips": "29"
+   }
+  },
+  {
+   "label": "10–11y (boys)",
+   "height": 146,
+   "chest": 74,
+   "waist": 66,
+   "hips": 77,
+   "_in": {
+    "height": "57.5",
+    "chest": "29",
+    "waist": "26",
+    "hips": "30.5"
+   }
+  },
+  {
+   "label": "11–12y (boys)",
+   "height": 152,
+   "chest": 78,
+   "waist": 68,
+   "hips": 81,
+   "_in": {
+    "height": "60",
+    "chest": "30.5",
+    "waist": "27",
+    "hips": "32"
+   }
+  }
+ ],
+ "audit": "Old URL (joules.com/page/kids-size-guide) is gone and joules.com/sizeguide is 404; the guide is behind the 'Size Guide' button on some product pages (not all: three boys' and three baby items had none). Charts read in cm (inches in _in), both as printed. Girls' (dresses) and boys' charts are identical from 9-12 mths to 6-7 yrs, so single rows there; separate rows from 7-8 yrs. The girls' T-shirt chart has the same height/chest/waist as the dresses chart but no hip. The boys' 9-12 mths row is missing its SIZE cell (6 cells under 7 headers); read as 80/49/48/50/31 by position from the right, which matches the girls' dresses row (80/49/48/50). Old 2-3y 92-98/53/51 -> 98/54/52; 5-6y 110-116/61/56 -> 116/61/56; 7-8y 122-128/67/60 -> girls 128/66/58, boys 128/64/59; 9-10y 134-140/75/64 -> girls 140/72/62, boys 140/71/64; 10-11y 140-146/79/66 -> girls 146/75/64, boys 146/74/66. One height per size (old ranges were not printed). 9-12 mths, 1-2y, 11-12y and hips added; UK/US/EU removed (not printed). Boys' inside leg (31 cm at 9-12 mths to 71 cm at 11-12 yrs) not stored."
+}

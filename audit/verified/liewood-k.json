@@ -1,0 +1,154 @@
+{
+ "id": "liewood-k",
+ "checked": "2026-12",
+ "chartYear": "2026",
+ "sources": [
+  {
+   "label": "Official LIEWOOD product-page Clothing 'Size chart' (body measurements, cm): kids 1 Y - 12 Y",
+   "url": "https://www.liewood.com/products/noam-pile-jacket-garden-green-multi-mix"
+  },
+  {
+   "label": "Same chart on a baby item: 1-2 M - 2 Y",
+   "url": "https://www.liewood.com/products/theodore-baby-fleece-jumpsuit-mist"
+  }
+ ],
+ "rows": [
+  {
+   "label": "1–2M",
+   "eu": "56",
+   "height": 56,
+   "chest": 38.5,
+   "waist": 38.5,
+   "hips": 37
+  },
+  {
+   "label": "3M",
+   "eu": "62",
+   "height": 62,
+   "chest": 42.5,
+   "waist": 41.5,
+   "hips": 41
+  },
+  {
+   "label": "6M",
+   "eu": "68",
+   "height": 68,
+   "chest": 45.5,
+   "waist": 44,
+   "hips": 44.5
+  },
+  {
+   "label": "9M",
+   "eu": "74",
+   "height": 74,
+   "chest": 47.5,
+   "waist": 46,
+   "hips": 46.5
+  },
+  {
+   "label": "1y",
+   "eu": "80",
+   "height": 80,
+   "chest": 49,
+   "waist": 47.5,
+   "hips": 49
+  },
+  {
+   "label": "1.5y",
+   "eu": "86",
+   "height": 86,
+   "chest": 51,
+   "waist": 49,
+   "hips": 51
+  },
+  {
+   "label": "2y",
+   "eu": "92",
+   "height": 92,
+   "chest": 52.5,
+   "waist": 50.5,
+   "hips": 53.5
+  },
+  {
+   "label": "3y",
+   "eu": "98",
+   "height": 98,
+   "chest": 54.5,
+   "waist": 52,
+   "hips": 55.5
+  },
+  {
+   "label": "4y",
+   "eu": "104",
+   "height": 104,
+   "chest": 56.5,
+   "waist": 53.5,
+   "hips": 58
+  },
+  {
+   "label": "5y",
+   "eu": "110",
+   "height": 110,
+   "chest": 58.5,
+   "waist": 55,
+   "hips": 60.5
+  },
+  {
+   "label": "6y",
+   "eu": "116",
+   "height": 116,
+   "chest": 60.5,
+   "waist": 56.5,
+   "hips": 63.5
+  },
+  {
+   "label": "7y",
+   "eu": "122",
+   "height": 122,
+   "chest": 63,
+   "waist": 58,
+   "hips": 66
+  },
+  {
+   "label": "8y",
+   "eu": "128",
+   "height": 128,
+   "chest": 66,
+   "waist": 60.5,
+   "hips": 69.5
+  },
+  {
+   "label": "9y",
+   "eu": "134",
+   "height": 134,
+   "chest": 69.5,
+   "waist": 63,
+   "hips": 73
+  },
+  {
+   "label": "10y",
+   "eu": "140",
+   "height": 140,
+   "chest": 72.5,
+   "waist": 65.5,
+   "hips": 76.5
+  },
+  {
+   "label": "11y",
+   "eu": "146",
+   "height": 146,
+   "chest": 76,
+   "waist": 68,
+   "hips": 80
+  },
+  {
+   "label": "12y",
+   "eu": "152",
+   "height": 152,
+   "chest": 79,
+   "waist": 70.5,
+   "hips": 83.5
+  }
+ ],
+ "audit": "Old URL (liewood.com/pages/size-guide) now redirects to a German sandals chart; the Guides page has shoe and outerwear guides only. Product pages carry a Clothing 'Size chart' stated as body measurements, cm (an 'in' toggle exists; not read). Sizes are sold as '<height> cm · <age>', so eu = the height. Baby (1-2 M to 2 Y) and kids (1 Y to 12 Y) charts agree where they overlap. Old labels were paired EU sizes (62/68, 74/80 …) that LIEWOOD doesn't use. Old 62/68 (0-6m) 43/43 -> 3M 62: 42.5/41.5, 6M 68: 45.5/44; 98/104 (3-4y) 56/52 -> 3y 54.5/52, 4y 56.5/53.5; 134/140 (9-10y) 70/60 -> 9y 69.5/63, 10y 72.5/65.5. 1-2M, 11y, 12y and hips added; UK/US removed (not printed)."
+}

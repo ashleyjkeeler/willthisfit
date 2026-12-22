@@ -4230,7 +4230,9 @@
   "priority": 3,
   "stored_source": "jojomamanbebe.co.uk",
   "lastVerified": "2026-03",
-  "status": "todo"
+  "status": "flagged",
+  "note": "Flagged: /size-guide 404; JoJo's own /sizeguide gives children's height, outside leg and arm only (no chest/waist).",
+  "checked": "2026-12-22"
  },
  {
   "id": "joules-k",
@@ -4239,7 +4241,9 @@
   "priority": 3,
   "stored_source": "joules.com",
   "lastVerified": "2026-02",
-  "status": "todo"
+  "status": "verified",
+  "note": "Verified: product-page Size Guide (Girls' Dresses, Boys Clothing, Girls T-shirts), cm; 9-12 mths to 11-12 yrs.",
+  "checked": "2026-12-22"
  },
  {
   "id": "joules3-k",
@@ -4248,7 +4252,9 @@
   "priority": 3,
   "stored_source": "joules.com",
   "lastVerified": "2026-03",
-  "status": "todo"
+  "status": "flagged",
+  "note": "Flagged: no size guide page; three baby items have no Size Guide; kids' charts start at 9-12 mths.",
+  "checked": "2026-12-22"
  },
  {
   "id": "joules2-k",
@@ -4257,7 +4263,9 @@
   "priority": 3,
   "stored_source": "joules.com",
   "lastVerified": "2026-03",
-  "status": "todo"
+  "status": "flagged",
+  "note": "Flagged: Junior J is a Debenhams label, not on joules.com; no range or size guide found on debenhams.com.",
+  "checked": "2026-12-22"
  },
  {
   "id": "kenzo-k",
@@ -4266,7 +4274,9 @@
   "priority": 3,
   "stored_source": "kenzo.com",
   "lastVerified": "2026-03",
-  "status": "todo"
+  "status": "verified",
+  "note": "Verified: product-page Size Guide (Boy/Girl, cm), 1M to 12A.",
+  "checked": "2026-12-22"
  },
  {
   "id": "kite-k",
@@ -4275,7 +4285,9 @@
   "priority": 3,
   "stored_source": "kite-clothing.co.uk",
   "lastVerified": "2026-03",
-  "status": "todo"
+  "status": "verified",
+  "note": "Verified: /pages/size-charts (Newborn-13 years, Older Girls, Older Boys), cm.",
+  "checked": "2026-12-22"
  },
  {
   "id": "lidl-k",
@@ -4284,7 +4296,9 @@
   "priority": 3,
   "stored_source": "lidl.co.uk",
   "lastVerified": "2026-03",
-  "status": "todo"
+  "status": "flagged",
+  "note": "Flagged: stored clothing page gone; lidl.co.uk lists no Lupilu/Pepperts clothing or size guide.",
+  "checked": "2026-12-22"
  },
  {
   "id": "liewood-k",
@@ -4293,7 +4307,9 @@
   "priority": 3,
   "stored_source": "liewood.com",
   "lastVerified": "2026-03",
-  "status": "todo"
+  "status": "verified",
+  "note": "Verified: product-page Clothing size chart (body measurements, cm), 1-2 M to 12 Y.",
+  "checked": "2026-12-22"
  },
  {
   "id": "lindex-k",

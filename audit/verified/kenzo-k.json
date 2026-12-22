@@ -1,0 +1,226 @@
+{
+ "id": "kenzo-k",
+ "checked": "2026-12",
+ "chartYear": "2026",
+ "sources": [
+  {
+   "label": "Official KENZO Kids size guide (product-page 'Size Guide': BOY and GIRL, Stature/Bust/Waist/Pelvis, cm and inches)",
+   "url": "https://www.kenzo.com/en-gb/festive-long-sleeves-t-shirt-in-cotton/LG6K62222GIR.01.html"
+  },
+  {
+   "label": "Same guide linked from the product page as kenzo.com FAQ size chart",
+   "url": "https://www.kenzo.com/en-gb/faq#eu_sizechart"
+  }
+ ],
+ "rows": [
+  {
+   "label": "1M",
+   "height": 53,
+   "chest": 35,
+   "waist": 33,
+   "hips": 32,
+   "_in": {
+    "height": "20.87",
+    "chest": "13.78",
+    "waist": "12.99",
+    "hips": "12.60"
+   }
+  },
+  {
+   "label": "3M",
+   "height": 59,
+   "chest": 39,
+   "waist": 36,
+   "hips": 36,
+   "_in": {
+    "height": "23.23",
+    "chest": "15.35",
+    "waist": "14.17",
+    "hips": "14.17"
+   }
+  },
+  {
+   "label": "6M",
+   "height": 68,
+   "chest": 44,
+   "waist": 41,
+   "hips": 43,
+   "_in": {
+    "height": "26.77",
+    "chest": "17.32",
+    "waist": "16.14",
+    "hips": "16.93"
+   }
+  },
+  {
+   "label": "9M",
+   "height": 71,
+   "chest": 45,
+   "waist": 42,
+   "hips": 44,
+   "_in": {
+    "height": "27.95",
+    "chest": "17.72",
+    "waist": "16.54",
+    "hips": "17.32"
+   }
+  },
+  {
+   "label": "12M",
+   "height": 74,
+   "chest": 46,
+   "waist": 43,
+   "hips": 46,
+   "_in": {
+    "height": "29.13",
+    "chest": "18.11",
+    "waist": "16.93",
+    "hips": "18.11"
+   }
+  },
+  {
+   "label": "18M",
+   "height": 80,
+   "chest": 48,
+   "waist": 45,
+   "hips": 48,
+   "_in": {
+    "height": "31.50",
+    "chest": "18.90",
+    "waist": "17.72",
+    "hips": "18.90"
+   }
+  },
+  {
+   "label": "2y",
+   "height": 86,
+   "chest": 50,
+   "waist": 48,
+   "hips": 50,
+   "_in": {
+    "height": "33.86",
+    "chest": "19.69",
+    "waist": "18.90",
+    "hips": "19.69"
+   }
+  },
+  {
+   "label": "3y",
+   "height": 98,
+   "chest": 54,
+   "waist": 50,
+   "hips": 54,
+   "_in": {
+    "height": "38.58",
+    "chest": "21.26",
+    "waist": "19.69",
+    "hips": "21.26"
+   }
+  },
+  {
+   "label": "4y",
+   "height": 104,
+   "chest": 56,
+   "waist": 52,
+   "hips": 57,
+   "_in": {
+    "height": "40.94",
+    "chest": "22.05",
+    "waist": "20.47",
+    "hips": "22.44"
+   }
+  },
+  {
+   "label": "6y",
+   "height": 116,
+   "chest": 59,
+   "waist": 55,
+   "hips": 63,
+   "_in": {
+    "height": "45.67",
+    "chest": "23.23",
+    "waist": "21.65",
+    "hips": "24.80"
+   }
+  },
+  {
+   "label": "8y (girls)",
+   "height": 128,
+   "chest": 63,
+   "waist": 57,
+   "hips": 69,
+   "_in": {
+    "height": "50.39",
+    "chest": "24.80",
+    "waist": "22.44",
+    "hips": "27.17"
+   }
+  },
+  {
+   "label": "10y (girls)",
+   "height": 140,
+   "chest": 70,
+   "waist": 61,
+   "hips": 77,
+   "_in": {
+    "height": "55.12",
+    "chest": "27.56",
+    "waist": "24.02",
+    "hips": "30.31"
+   }
+  },
+  {
+   "label": "12y (girls)",
+   "height": 149,
+   "chest": 76,
+   "waist": 64,
+   "hips": 82,
+   "_in": {
+    "height": "58.66",
+    "chest": "29.92",
+    "waist": "25.20",
+    "hips": "32.28"
+   }
+  },
+  {
+   "label": "8y (boys)",
+   "height": 128,
+   "chest": 63,
+   "waist": 57,
+   "hips": 68,
+   "_in": {
+    "height": "50.39",
+    "chest": "24.80",
+    "waist": "22.44",
+    "hips": "26.77"
+   }
+  },
+  {
+   "label": "10y (boys)",
+   "height": 140,
+   "chest": 70,
+   "waist": 62,
+   "hips": 74,
+   "_in": {
+    "height": "55.12",
+    "chest": "27.56",
+    "waist": "24.41",
+    "hips": "29.13"
+   }
+  },
+  {
+   "label": "12y (boys)",
+   "height": 152,
+   "chest": 75,
+   "waist": 64,
+   "hips": 80,
+   "_in": {
+    "height": "59.84",
+    "chest": "29.53",
+    "waist": "25.20",
+    "hips": "31.50"
+   }
+  }
+ ],
+ "audit": "Old URL (kenzo.com/en/size-guide; en-gb/size-guide is 404) replaced by the product-page Size Guide. 'Measurements in CENTIMETERS' tables used (inches in _in); Stature = height, Bust = chest, Pelvis = hips. Boy and girl identical from 1M to 6A, so single rows there; separate from 8A. Sizes printed are 1M, 3M, 6M, 9M, 12M, 18M, 2A, 3A, 4A, 6A, 8A, 10A, 12A: no 5y or 14y rows (old 5y 110/59/55 and 14y 164/86/70 removed as unpublished). Old 3y 98/54/51 -> 98/54/50; 6y 116/62/57 -> 116/59/55; 8y 128/68/61 -> 128/63/57; 10y 140/74/64 -> 140/70/61 girls, 62 boys; 12y 152/80/67 -> girls 149/76/64, boys 152/75/64. Babies 1M-18M and hips added; UK/US/EU removed (not printed)."
+}
