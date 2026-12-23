@@ -1,0 +1,114 @@
+{
+ "id": "mango-k",
+ "checked": "2026-12",
+ "chartYear": "2026",
+ "sources": [
+  {
+   "label": "Official Mango UK product-page 'Measurements' > Body (baby girls ribbed round-neck cardigan, 12-18m to 5-6y; cm)",
+   "url": "https://shop.mango.com/gb/en/p/kids/baby-girls/sweaters-and-cardigans/cardigans/ribbed-round-neck-cardigan/37067923/14/00"
+  },
+  {
+   "label": "Official Mango UK product-page 'Measurements' > Body (girls quilted long coat, 6y to 13-14y; identical on two boys' anoraks)",
+   "url": "https://shop.mango.com/gb/en/p/kids/girls/coats-and-jackets/online-exclusive/quilted-long-coat/37036722/99/00"
+  },
+  {
+   "label": "Official Mango UK product-page 'Measurements' > Body (boys long padded anorak with hood)",
+   "url": "https://shop.mango.com/gb/en/p/kids/boys/coats-and-jackets/quilted-coats/long-padded-anorak-with-hood/37086720/99/00"
+  }
+ ],
+ "rows": [
+  {
+   "label": "12–18m",
+   "height": 86,
+   "chest": 50,
+   "waist": 51
+  },
+  {
+   "label": "18–24m",
+   "height": 92,
+   "chest": 53,
+   "waist": 52
+  },
+  {
+   "label": "2–3y",
+   "height": 98,
+   "chest": 55,
+   "waist": 53
+  },
+  {
+   "label": "3–4y",
+   "height": 104,
+   "chest": 56,
+   "waist": 54
+  },
+  {
+   "label": "4–5y",
+   "height": 110,
+   "chest": 58,
+   "waist": 55
+  },
+  {
+   "label": "5–6y",
+   "height": 116,
+   "chest": 60,
+   "waist": 56
+  },
+  {
+   "label": "6y",
+   "height": 116,
+   "chest": 60,
+   "waist": 56,
+   "hips": 64
+  },
+  {
+   "label": "7y",
+   "height": 122,
+   "chest": 62,
+   "waist": 58,
+   "hips": 67
+  },
+  {
+   "label": "8y",
+   "height": 128,
+   "chest": 65,
+   "waist": 60,
+   "hips": 70
+  },
+  {
+   "label": "9y",
+   "height": 134,
+   "chest": 68,
+   "waist": 62,
+   "hips": 73
+  },
+  {
+   "label": "10y",
+   "height": 140,
+   "chest": 71,
+   "waist": 64,
+   "hips": 77
+  },
+  {
+   "label": "11y",
+   "height": 146,
+   "chest": 73,
+   "waist": 65,
+   "hips": 80
+  },
+  {
+   "label": "12y",
+   "height": 152,
+   "chest": 76,
+   "waist": 66,
+   "hips": 83
+  },
+  {
+   "label": "13–14y",
+   "height": 164,
+   "chest": 81,
+   "waist": 69,
+   "hips": 88
+  }
+ ],
+ "audit": "Old /gb/size-guide returns 403 (blocked); no standalone kids chart found. Product-page 'Measurements' panel, Body, United Kingdom, unit switched from the default inches to cm. Kids line (6y to 13-14y) prints height/bust/waist/hip, identical on a girls' coat and two boys' anoraks; baby line (cardigan, 12-18m to 5-6y) prints height/bust/waist only. A girls' tee (5-6, 7-8, 9-10, 11-12, 13-14 years; no hip row) prints the same values as 5-6y, 8y, 10y, 12y and 13-14y, so those double sizes were not added separately. 'Bust' stored as chest. Old 2y 92/52/50 -> 18-24m 92/53/52; 4y 104/56/53 -> 3-4y 104/56/54; 8y 128/68/61 -> 128/65/60; 10y 140/76/65 -> 140/71/64; 12y 152/84/69 -> 152/76/66. Old single-year 2y-5y labels don't exist (baby line uses 2-3y etc.); 12-18m and 13-14y added; hips added from 6y. UK/US/EU removed (not printed)."
+}

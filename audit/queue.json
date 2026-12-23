@@ -4318,7 +4318,9 @@
   "priority": 3,
   "stored_source": "lindex.com",
   "lastVerified": "2026-03",
-  "status": "todo"
+  "status": "verified",
+  "note": "Kids Boys/Girls + Baby size chart at /uk/size-guides, cm; split from 128",
+  "checked": "2026-12-23"
  },
  {
   "id": "lgrads-k",
@@ -4327,7 +4329,9 @@
   "priority": 3,
   "stored_source": "littlegreenradicals.co.uk",
   "lastVerified": "2026-03",
-  "status": "todo"
+  "status": "verified",
+  "note": "Now littlegreenradicals.com/pages/size-chart; height + chest only (no waist published)",
+  "checked": "2026-12-23"
  },
  {
   "id": "loudapp-k",
@@ -4336,7 +4340,9 @@
   "priority": 3,
   "stored_source": "loudapparel.com",
   "lastVerified": "2026-03",
-  "status": "todo"
+  "status": "flagged",
+  "note": "loudapparel.com / .com.au don't load; no official site found",
+  "checked": "2026-12-23"
  },
  {
   "id": "lucyandyak-k",
@@ -4345,7 +4351,9 @@
   "priority": 3,
   "stored_source": "lucyandyak.com",
   "lastVerified": "2026-02",
-  "status": "todo"
+  "status": "flagged",
+  "note": "Size & Fit page is adult-only; no kids range or kids chart on lucyandyak.com",
+  "checked": "2026-12-23"
  },
  {
   "id": "mango-k",
@@ -4354,7 +4362,9 @@
   "priority": 3,
   "stored_source": "shop.mango.com",
   "lastVerified": "2026-03",
-  "status": "todo"
+  "status": "verified",
+  "note": "Product-page Measurements (Body, cm); /gb/size-guide 403",
+  "checked": "2026-12-23"
  },
  {
   "id": "ms-k",
@@ -4363,7 +4373,9 @@
   "priority": 3,
   "stored_source": "marksandspencer.com",
   "lastVerified": "2026-03",
-  "status": "todo"
+  "status": "verified",
+  "note": "Girls/Boys Body Measurements (CM) on the size-guide hub; split from 7-8y",
+  "checked": "2026-12-23"
  },
  {
   "id": "dunelm-k",
@@ -4372,7 +4384,9 @@
   "priority": 3,
   "stored_source": "matalan.co.uk",
   "lastVerified": "2026-03",
-  "status": "todo"
+  "status": "verified",
+  "note": "Matalan product-page Kids Unisex Size Guides 1-7y and 7-15y (cm)",
+  "checked": "2026-12-23"
  },
  {
   "id": "maxomorra-k",
@@ -4381,7 +4395,9 @@
   "priority": 3,
   "stored_source": "maxomorra.com",
   "lastVerified": "2026-03",
-  "status": "todo"
+  "status": "flagged",
+  "note": "Official size guide is an image only (no DOM table)",
+  "checked": "2026-12-23"
  },
  {
   "id": "mayoral-k",

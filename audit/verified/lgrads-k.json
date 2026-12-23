@@ -1,0 +1,89 @@
+{
+ "id": "lgrads-k",
+ "checked": "2026-12",
+ "chartYear": "2026",
+ "sources": [
+  {
+   "label": "Official Little Green Radicals 'Size guide' page (age, height, chest, arm length; cm)",
+   "url": "https://littlegreenradicals.com/pages/size-chart"
+  }
+ ],
+ "rows": [
+  {
+   "label": "Newborn",
+   "height": 56,
+   "chest": 41
+  },
+  {
+   "label": "0–3m",
+   "height": 62,
+   "chest": 44
+  },
+  {
+   "label": "3–6m",
+   "height": 68,
+   "chest": 45.5
+  },
+  {
+   "label": "6–9m",
+   "height": 74,
+   "chest": 46
+  },
+  {
+   "label": "9–12m",
+   "height": 80,
+   "chest": 50
+  },
+  {
+   "label": "12–18m",
+   "height": 86,
+   "chest": 52
+  },
+  {
+   "label": "18–24m",
+   "height": 92,
+   "chest": 54
+  },
+  {
+   "label": "2–3y",
+   "height": 98,
+   "chest": 55
+  },
+  {
+   "label": "3–4y",
+   "height": 104,
+   "chest": 57
+  },
+  {
+   "label": "4–5y",
+   "height": 110,
+   "chest": 59
+  },
+  {
+   "label": "5–6y",
+   "height": 116,
+   "chest": 61
+  },
+  {
+   "label": "6–7y",
+   "height": 122,
+   "chest": 63
+  },
+  {
+   "label": "7–8y",
+   "height": 128,
+   "chest": 66
+  },
+  {
+   "label": "8–9y",
+   "height": 134,
+   "chest": 67
+  },
+  {
+   "label": "9–10y",
+   "height": 140,
+   "chest": 69
+  }
+ ],
+ "audit": "littlegreenradicals.co.uk redirects to littlegreenradicals.com; old /size-guide is 404, footer 'Size guide' goes to /pages/size-chart. One table, cm as printed: Age / Height / Chest / Arm length, Newborn to 9-10y. No waist is published, so waist removed (the page's 'How to measure' mentions waist but the table has no waist column). Old 0-6m 62-68/42/42 -> 0-3m 62/44, 3-6m 68/45.5; 2-3y 86-98/54/51 -> 98/55; 5-6y 104-116/61/55 -> 116/61. Newborn, 6-9m to 18-24m and 6-7y to 9-10y added; old 1-2y band replaced by 12-18m/18-24m. UK/US/EU removed (not printed). Arm length (19-52 cm) not stored. Page says sizing is based on 75th-percentile children."
+}

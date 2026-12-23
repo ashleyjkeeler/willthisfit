@@ -1,0 +1,227 @@
+{
+ "id": "lindex-k",
+ "checked": "2026-12",
+ "chartYear": "2026",
+ "sources": [
+  {
+   "label": "Official Lindex UK size guides: Kids > Boys, Girls; Baby > Baby size chart",
+   "url": "https://www.lindex.com/uk/size-guides"
+  }
+ ],
+ "rows": [
+  {
+   "label": "44 (0m)",
+   "eu": "44",
+   "height": 44,
+   "chest": 31.5,
+   "waist": 31.5
+  },
+  {
+   "label": "50 (0–1m)",
+   "eu": "50",
+   "height": 50,
+   "chest": 35,
+   "waist": 35
+  },
+  {
+   "label": "56 (1–2m)",
+   "eu": "56",
+   "height": 56,
+   "chest": 38.5,
+   "waist": 38.5
+  },
+  {
+   "label": "62 (2–4m)",
+   "eu": "62",
+   "height": 62,
+   "chest": 42,
+   "waist": 41.5
+  },
+  {
+   "label": "68 (4–6m)",
+   "eu": "68",
+   "height": 68,
+   "chest": 45.5,
+   "waist": 44.5
+  },
+  {
+   "label": "74 (7–9m)",
+   "eu": "74",
+   "height": 74,
+   "chest": 47.5,
+   "waist": 46.5
+  },
+  {
+   "label": "80 (10–12m)",
+   "eu": "80",
+   "height": 80,
+   "chest": 49,
+   "waist": 48
+  },
+  {
+   "label": "86 (12–18m)",
+   "eu": "86",
+   "height": 86,
+   "chest": 50.5,
+   "waist": 49.5
+  },
+  {
+   "label": "92 (1.5–2y)",
+   "eu": "92",
+   "height": 92,
+   "chest": 52,
+   "waist": 51,
+   "hips": 57
+  },
+  {
+   "label": "98 (2–3y)",
+   "eu": "98",
+   "height": 98,
+   "chest": 54,
+   "waist": 52.5,
+   "hips": 60
+  },
+  {
+   "label": "104 (3–4y)",
+   "eu": "104",
+   "height": 104,
+   "chest": 56,
+   "waist": 54,
+   "hips": 60
+  },
+  {
+   "label": "110 (4–5y)",
+   "eu": "110",
+   "chest": 58,
+   "waist": 55,
+   "hips": 62
+  },
+  {
+   "label": "116 (5–6y)",
+   "eu": "116",
+   "chest": 60,
+   "waist": 56,
+   "hips": 64
+  },
+  {
+   "label": "122 (6–7y)",
+   "eu": "122",
+   "chest": 63,
+   "waist": 57,
+   "hips": 66
+  },
+  {
+   "label": "128 (7–8y, girls)",
+   "eu": "128",
+   "chest": 66,
+   "waist": 58,
+   "hips": 69
+  },
+  {
+   "label": "134 (8–9y, girls)",
+   "eu": "134",
+   "chest": 69,
+   "waist": 60,
+   "hips": 73
+  },
+  {
+   "label": "140 (9–10y, girls)",
+   "eu": "140",
+   "chest": 72,
+   "waist": 62,
+   "hips": 77
+  },
+  {
+   "label": "146 (10–11y, girls)",
+   "eu": "146",
+   "chest": 75,
+   "waist": 64,
+   "hips": 80
+  },
+  {
+   "label": "152 (11–12y, girls)",
+   "eu": "152",
+   "chest": 78,
+   "waist": 66,
+   "hips": 83
+  },
+  {
+   "label": "158 (12–13y, girls)",
+   "eu": "158",
+   "chest": 81,
+   "waist": 67,
+   "hips": 86
+  },
+  {
+   "label": "164 (13–14+y, girls)",
+   "eu": "164",
+   "chest": 83,
+   "waist": 68,
+   "hips": 88
+  },
+  {
+   "label": "170 (13–14+y, girls)",
+   "eu": "170",
+   "chest": 85,
+   "waist": 69,
+   "hips": 90
+  },
+  {
+   "label": "128 (7–8y, boys)",
+   "eu": "128",
+   "chest": 65,
+   "waist": 59,
+   "hips": 68
+  },
+  {
+   "label": "134 (8–9y, boys)",
+   "eu": "134",
+   "chest": 68,
+   "waist": 61,
+   "hips": 71
+  },
+  {
+   "label": "140 (9–10y, boys)",
+   "eu": "140",
+   "chest": 71,
+   "waist": 63,
+   "hips": 74
+  },
+  {
+   "label": "146 (10–11y, boys)",
+   "eu": "146",
+   "chest": 74,
+   "waist": 65,
+   "hips": 77
+  },
+  {
+   "label": "152 (11–12y, boys)",
+   "eu": "152",
+   "chest": 78,
+   "waist": 67,
+   "hips": 81
+  },
+  {
+   "label": "158 (12–13y, boys)",
+   "eu": "158",
+   "chest": 82,
+   "waist": 70,
+   "hips": 85
+  },
+  {
+   "label": "164 (13–14+y, boys)",
+   "eu": "164",
+   "chest": 86,
+   "waist": 73,
+   "hips": 89
+  },
+  {
+   "label": "170 (13–14+y, boys)",
+   "eu": "170",
+   "chest": 89,
+   "waist": 76,
+   "hips": 92
+  }
+ ],
+ "audit": "Old URL (/uk/size-guide) replaced by /uk/size-guides (footer 'Size guides'). Kids Boys and Girls tables (sizes 92-170, chest/waist/hips/inner leg) are identical 92-122 and split from 128; Baby size chart (44-104) prints 'Size (length)' and 'cm', and its 92-104 rows match the kids tables exactly, which is the only unit statement covering the kids tables. Old two-size bands with height ranges replaced by single sizes: 2-3y 92-98/53/51 -> 98 (2-3y) 54/52.5; 4-5y 104-110/58/54 -> 110 (4-5y) 58/55; 7-8y 122-128/67/60 -> 128 girls 66/58, boys 65/59; 9-10y 134-140/75/64 -> 140 girls 72/62, boys 71/63. Baby 44-86, 146-170 and hips added. Height stored only for 44-104, where the baby chart labels the size as length; the kids tables just say 'Size'. EU = the printed size. UK/US removed (not printed). Inner leg (38-80.5 cm) not stored on this tops entry. Ages printed with decimal commas ('1,5-2'); 164 and 170 both print age '13-14+'."
+}
