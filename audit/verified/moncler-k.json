@@ -1,0 +1,114 @@
+{
+ "id": "moncler-k",
+ "checked": "2026-12",
+ "chartYear": "2026",
+ "sources": [
+  {
+   "label": "Official Moncler UK product-page 'Find My Size and Size Chart' (girls: Gles hooded down jacket; identical on Liane packable down gilet; cm)",
+   "url": "https://www.moncler.com/en-gb/children/girl/down-jackets-and-vests/gles-hooded-down-jacket-navy-blue-L19541A00031597YF778.html"
+  },
+  {
+   "label": "Official Moncler UK product-page 'Find My Size and Size Chart' (boys: Serapio down jacket; identical on Lauros hooded down jacket; cm)",
+   "url": "https://www.moncler.com/en-gb/children/boy/down-jackets-and-vests/serapio-down-jacket-navy-blue-K29541A00009597YW778.html"
+  }
+ ],
+ "rows": [
+  {
+   "label": "4y (girls)",
+   "eu": "4A",
+   "height": 104,
+   "chest": 56,
+   "waist": 52,
+   "hips": 62
+  },
+  {
+   "label": "6y (girls)",
+   "eu": "6A",
+   "height": 116,
+   "chest": 60,
+   "waist": 54,
+   "hips": 66
+  },
+  {
+   "label": "8y (girls)",
+   "eu": "8A",
+   "height": 130,
+   "chest": 64,
+   "waist": 58,
+   "hips": 72
+  },
+  {
+   "label": "10y (girls)",
+   "eu": "10A",
+   "height": 140,
+   "chest": 70,
+   "waist": 62,
+   "hips": 78
+  },
+  {
+   "label": "12y (girls)",
+   "eu": "12A",
+   "height": 152,
+   "chest": 76,
+   "waist": 68,
+   "hips": 86
+  },
+  {
+   "label": "14y (girls)",
+   "eu": "14A",
+   "height": 164,
+   "chest": 83,
+   "waist": 72,
+   "hips": 92
+  },
+  {
+   "label": "4y (boys)",
+   "eu": "4A",
+   "height": 104,
+   "chest": 57,
+   "waist": 52,
+   "hips": 62
+  },
+  {
+   "label": "6y (boys)",
+   "eu": "6A",
+   "height": 116,
+   "chest": 62,
+   "waist": 54,
+   "hips": 66
+  },
+  {
+   "label": "8y (boys)",
+   "eu": "8A",
+   "height": 130,
+   "chest": 68,
+   "waist": 58,
+   "hips": 70
+  },
+  {
+   "label": "10y (boys)",
+   "eu": "10A",
+   "height": 140,
+   "chest": 74,
+   "waist": 62,
+   "hips": 76
+  },
+  {
+   "label": "12y (boys)",
+   "eu": "12A",
+   "height": 152,
+   "chest": 80,
+   "waist": 68,
+   "hips": 82
+  },
+  {
+   "label": "14y (boys)",
+   "eu": "14A",
+   "height": 164,
+   "chest": 86,
+   "waist": 72,
+   "hips": 88
+  }
+ ],
+ "audit": "/en-gb/size-guide/ is 404. Product-page size chart used; its 'How to measure' tab describes body measurements (chest, natural waist, fullest hips, inside leg, height). Sizes 4A–14A; girls and boys charts differ on chest and hips (same height, waist and leg), each confirmed on two products. Old rows were ranges with UK sizes shifted up a year and no hips: 3–4y 92–104/57/54 -> 4A 104 cm, chest girls 56 / boys 57, waist 52; 6–8y 110–128/65/57 -> 8A 130 cm, girls 64/58, boys 68/58; 10–12y 134–152/76/64 -> 12A 152 cm, girls 76/68, boys 80/68; 12–14y 146–164/82/67 -> 14A 164 cm, girls 83/72, boys 86/72. Moncler prints single sizes (4A, 6A …), not the double-age bands stored before. UK/US removed (not printed); eu = Moncler size; leg (45–82 cm) not stored. Baby/'Enfant' items were not checked; no rows below 4A are stored."
+}

@@ -1,0 +1,102 @@
+{
+ "id": "minirodini-k",
+ "checked": "2026-12",
+ "chartYear": "2026",
+ "sources": [
+  {
+   "label": "Official Mini Rodini Size Guide (KIDS and BABY size charts, cm)",
+   "url": "https://www.minirodini.com/en-gb/pages/storleksguide"
+  }
+ ],
+ "rows": [
+  {
+   "label": "56/62 (1–4m)",
+   "eu": "56/62",
+   "height": [
+    56,
+    62
+   ],
+   "chest": 43,
+   "waist": 43,
+   "hips": 42
+  },
+  {
+   "label": "68/74 (4–9m)",
+   "eu": "68/74",
+   "height": [
+    68,
+    74
+   ],
+   "chest": 48,
+   "waist": 46.5,
+   "hips": 47.5
+  },
+  {
+   "label": "80/86 (9m–1.5y)",
+   "eu": "80/86",
+   "height": [
+    80,
+    86
+   ],
+   "chest": 51.5,
+   "waist": 49.5,
+   "hips": 52.5
+  },
+  {
+   "label": "92/98 (1.5–3y)",
+   "eu": "92/98",
+   "height": [
+    92,
+    98
+   ],
+   "chest": 54.5,
+   "waist": 52.5,
+   "hips": 57.5
+  },
+  {
+   "label": "104/110 (3–5y)",
+   "eu": "104/110",
+   "height": [
+    104,
+    110
+   ],
+   "chest": 57.5,
+   "waist": 55,
+   "hips": 62.5
+  },
+  {
+   "label": "116/122 (5–7y)",
+   "eu": "116/122",
+   "height": [
+    116,
+    122
+   ],
+   "chest": 61.5,
+   "waist": 57,
+   "hips": 67
+  },
+  {
+   "label": "128/134 (7–9y)",
+   "eu": "128/134",
+   "height": [
+    128,
+    134
+   ],
+   "chest": 67,
+   "waist": 60.5,
+   "hips": 72.5
+  },
+  {
+   "label": "140/146 (9–11y)",
+   "eu": "140/146",
+   "height": [
+    140,
+    146
+   ],
+   "chest": 73.5,
+   "waist": 64,
+   "hips": 78.5
+  }
+ ],
+ "audit": "/pages/size-guide is 404; the site's 'Size Guide' link goes to /en-gb/pages/storleksguide. KIDS chart (80/86 to 140/146) and BABY chart (56/62 to 80/86) used; they agree on 80/86. (A) Length = height range, (B) Chest, (C) Waist, (D) Seat = hips, decimal commas read as points. The FILA collaboration chart (105–150 cm) and the adult chart on the same page are not used. Old chest/waist were 1–4 cm off: 68/74 44/44 -> 48/46.5; 92/98 55/51 -> 54.5/52.5; 104/110 59/53 -> 57.5/55; 116/122 64/56 -> 61.5/57; 128/134 69/59 -> 67/60.5; 140/146 74/62 -> 73.5/64. Age labels now as printed (e.g. 92/98 = 1,5–3 yrs, previously labelled 2–4y). 56/62 and hips added; UK/US removed (not printed); inside leg not stored."
+}

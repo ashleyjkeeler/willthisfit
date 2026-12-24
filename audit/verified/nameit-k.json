@@ -1,0 +1,230 @@
+{
+ "id": "nameit-k",
+ "checked": "2026-12",
+ "chartYear": "2026",
+ "sources": [
+  {
+   "label": "Official NAME IT UK Size guide, NAME IT tab: Baby, Mini, Kids Girl, Kids Boy ('All measurements are in cm', body measurements)",
+   "url": "https://www.nameit.com/en-gb/size-guide.html"
+  }
+ ],
+ "rows": [
+  {
+   "label": "50 (0m)",
+   "eu": "50",
+   "height": 50,
+   "chest": 37,
+   "waist": 37,
+   "hips": 34
+  },
+  {
+   "label": "56 (2m)",
+   "eu": "56",
+   "height": 56,
+   "chest": 39.5,
+   "waist": 39,
+   "hips": 37
+  },
+  {
+   "label": "62 (4m)",
+   "eu": "62",
+   "height": 62,
+   "chest": 42,
+   "waist": 41,
+   "hips": 40
+  },
+  {
+   "label": "68 (6m)",
+   "eu": "68",
+   "height": 68,
+   "chest": 44.5,
+   "waist": 43,
+   "hips": 43
+  },
+  {
+   "label": "74 (9m)",
+   "eu": "74",
+   "height": 74,
+   "chest": 47,
+   "waist": 45,
+   "hips": 46
+  },
+  {
+   "label": "80 (1y)",
+   "eu": "80",
+   "height": 80,
+   "chest": 49,
+   "waist": 47,
+   "hips": 49
+  },
+  {
+   "label": "86 (1.5y)",
+   "eu": "86",
+   "height": 86,
+   "chest": 51,
+   "waist": 49,
+   "hips": 52
+  },
+  {
+   "label": "92 (2y)",
+   "eu": "92",
+   "height": 92,
+   "chest": 53,
+   "waist": 50.5,
+   "hips": 55
+  },
+  {
+   "label": "98 (3y)",
+   "eu": "98",
+   "height": 98,
+   "chest": 55,
+   "waist": 52,
+   "hips": 57.5
+  },
+  {
+   "label": "104 (4y)",
+   "eu": "104",
+   "height": 104,
+   "chest": 57,
+   "waist": 53.5,
+   "hips": 60
+  },
+  {
+   "label": "110 (5y)",
+   "eu": "110",
+   "height": 110,
+   "chest": 59,
+   "waist": 55,
+   "hips": 62
+  },
+  {
+   "label": "116 (6y)",
+   "eu": "116",
+   "height": 116,
+   "chest": 61,
+   "waist": 56.5,
+   "hips": 64
+  },
+  {
+   "label": "122 (7y)",
+   "eu": "122",
+   "height": 122,
+   "chest": 63,
+   "waist": 58,
+   "hips": 66
+  },
+  {
+   "label": "128 (8y, girls)",
+   "eu": "128",
+   "height": 128,
+   "chest": 66,
+   "waist": 59.5,
+   "hips": 70
+  },
+  {
+   "label": "134 (9y, girls)",
+   "eu": "134",
+   "height": 134,
+   "chest": 69,
+   "waist": 61,
+   "hips": 73.5
+  },
+  {
+   "label": "140 (10y, girls)",
+   "eu": "140",
+   "height": 140,
+   "chest": 72,
+   "waist": 62.5,
+   "hips": 77
+  },
+  {
+   "label": "146 (11y, girls)",
+   "eu": "146",
+   "height": 146,
+   "chest": 75,
+   "waist": 64,
+   "hips": 80.5
+  },
+  {
+   "label": "152 (12y, girls)",
+   "eu": "152",
+   "height": 152,
+   "chest": 78,
+   "waist": 65,
+   "hips": 84
+  },
+  {
+   "label": "158 (13y, girls)",
+   "eu": "158",
+   "height": 158,
+   "chest": 81,
+   "waist": 66,
+   "hips": 86
+  },
+  {
+   "label": "164 (14y, girls)",
+   "eu": "164",
+   "height": 164,
+   "chest": 83,
+   "waist": 67,
+   "hips": 88
+  },
+  {
+   "label": "128 (8y, boys)",
+   "eu": "128",
+   "height": 128,
+   "chest": 66,
+   "waist": 60,
+   "hips": 69
+  },
+  {
+   "label": "134 (9y, boys)",
+   "eu": "134",
+   "height": 134,
+   "chest": 69,
+   "waist": 62,
+   "hips": 72
+  },
+  {
+   "label": "140 (10y, boys)",
+   "eu": "140",
+   "height": 140,
+   "chest": 72,
+   "waist": 64,
+   "hips": 75
+  },
+  {
+   "label": "146 (11y, boys)",
+   "eu": "146",
+   "height": 146,
+   "chest": 75,
+   "waist": 66,
+   "hips": 78
+  },
+  {
+   "label": "152 (12y, boys)",
+   "eu": "152",
+   "height": 152,
+   "chest": 78,
+   "waist": 68,
+   "hips": 81
+  },
+  {
+   "label": "158 (13y, boys)",
+   "eu": "158",
+   "height": 158,
+   "chest": 81,
+   "waist": 70,
+   "hips": 84
+  },
+  {
+   "label": "164 (14y, boys)",
+   "eu": "164",
+   "height": 164,
+   "chest": 84,
+   "waist": 72,
+   "hips": 87
+  }
+ ],
+ "audit": "/en-gb/size-guide is 404; the site's 'Size guide' link is /en-gb/size-guide.html. NAME IT tab used (Baby 50–80, Mini 80–110, Kids Girl and Kids Boy 116–164); the Lil' Atelier and LMTD sub-brand tabs on the same page are separate lines and not used. Cells hold cm and inch spans; the cm spans were read. 'Size / Height' = height. Baby and Mini agree on 80; Girl and Boy agree on 116 and 122, then split (waist and hip from 128, chest at 164). Old rows were 1–4 cm off and used height ranges with shifted ages: 92 (2–3y) 86–92/53/51 -> 92 (2Y) 92/53/50.5; 116 (5–6y) 61/55 -> 116 (6Y) 61/56.5; 140 (9–10y) 71/61 -> 140 (10Y) 72, waist girls 62.5 / boys 64; 152 (11–12y) 77/64 -> 152 (12Y) 78, waist girls 65 / boys 68. 50–74, 98, 110, 122, 134, 146, 158 and hips added; UK/US removed (not printed); eu = size/height. Sleeve and inside leg not stored."
+}

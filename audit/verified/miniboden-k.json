@@ -1,0 +1,132 @@
+{
+ "id": "miniboden-k",
+ "checked": "2026-12",
+ "chartYear": "2026",
+ "sources": [
+  {
+   "label": "Official Boden 'Childrens size & fit chart' (body measurements, 'up to' values, cm with inches)",
+   "url": "https://www.boden.com/pages/childrens-size-fit-chart"
+  }
+ ],
+ "rows": [
+  {
+   "label": "18–24m / 2y",
+   "height": 92,
+   "chest": 52,
+   "waist": 50.5
+  },
+  {
+   "label": "2–3y",
+   "height": 98,
+   "chest": 54,
+   "waist": 52
+  },
+  {
+   "label": "3–4y",
+   "height": 104,
+   "chest": 56,
+   "waist": 54
+  },
+  {
+   "label": "4–5y",
+   "height": 110,
+   "chest": 58,
+   "waist": 55
+  },
+  {
+   "label": "5–6y",
+   "height": 116,
+   "chest": 60,
+   "waist": 56
+  },
+  {
+   "label": "6–7y",
+   "height": 122,
+   "chest": 62,
+   "waist": 57
+  },
+  {
+   "label": "7–8y",
+   "height": 128,
+   "chest": 64,
+   "waist": 58
+  },
+  {
+   "label": "8–9y",
+   "height": 134,
+   "chest": 67,
+   "waist": 60
+  },
+  {
+   "label": "9–10y (girls)",
+   "height": 140,
+   "chest": 70,
+   "waist": 62,
+   "hips": 77
+  },
+  {
+   "label": "9–10y (boys)",
+   "height": 140,
+   "chest": 70,
+   "waist": 62,
+   "hips": 74
+  },
+  {
+   "label": "10–11y (girls)",
+   "height": 146,
+   "chest": 74,
+   "waist": 64,
+   "hips": 81
+  },
+  {
+   "label": "10–11y (boys)",
+   "height": 146,
+   "chest": 74,
+   "waist": 64,
+   "hips": 78
+  },
+  {
+   "label": "11–12y (girls)",
+   "height": 152,
+   "chest": 78,
+   "waist": 66,
+   "hips": 84
+  },
+  {
+   "label": "11–12y (boys)",
+   "height": 152,
+   "chest": 78,
+   "waist": 66,
+   "hips": 81
+  },
+  {
+   "label": "12–13y (girls)",
+   "height": 158,
+   "chest": 81,
+   "waist": 67,
+   "hips": 87
+  },
+  {
+   "label": "12–13y (boys)",
+   "height": 158,
+   "chest": 82,
+   "waist": 69,
+   "hips": 84
+  },
+  {
+   "label": "13–14y (girls)",
+   "height": 164,
+   "chest": 83,
+   "waist": 68,
+   "hips": 90
+  },
+  {
+   "label": "13–14y (boys)",
+   "height": 164,
+   "chest": 86,
+   "waist": 72,
+   "hips": 88
+  }
+ ],
+ "audit": "boden.co.uk now redirects to boden.com; the stored help/size-guides/girls URL lands on the home page and /pages/size-guide is 404. Chart found via Boden's own sitemap at /pages/childrens-size-fit-chart. Columns are maximums ('Height (up to)', 'Chest (up to)' etc.), stored as the printed single values. Newborn–12-18M print height and weight only (no chest/waist), so they're not stored. Hips are printed from 9-10Y with separate Girls/Boys values; chest and waist split from 12-13Y; rows split accordingly. Old ranges replaced by the printed maximum height: 2–3y 92–98/54/52 -> 98/54/52; 5–6y 110–116/60/56 -> 116/60/56; 8–9y 128–134/67/60 -> 134/67/60; 9–10y 134–140/70/62 -> 140/70/62 (hips girls 77, boys 74). Stored chest/waist matched the official chart for the rows checked; changes are the height (max not range), the 18-24M/2Y row (92/52/50.5), 12-13Y and 13-14Y added with girls/boys splits, and hips added. Caveat: boys' 13-14Y chest prints '86cm/32\"' (86 cm is 33.9 in); cm stored. UK/US/EU removed (Boden prints garment sizes only)."
+}

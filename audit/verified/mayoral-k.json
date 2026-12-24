@@ -1,0 +1,362 @@
+{
+ "id": "mayoral-k",
+ "checked": "2026-12",
+ "chartYear": "2026",
+ "sources": [
+  {
+   "label": "Official Mayoral UK product-page 'Size guide', Kids 2–10 (girls' long-sleeve T-shirt; identical 2–9 on a girls' jumper and two boys' items; cm)",
+   "url": "https://www.mayoral.com/gb/en/girl-long-sleeve-t-shirt-soy-1604003063-31/"
+  },
+  {
+   "label": "Official Mayoral UK product-page 'Size guide', Kids 2–10 (boys' basic T-shirt; size 10 identical on a boys' basic jumper)",
+   "url": "https://www.mayoral.com/gb/en/basic-t-shirt-for-boys-cream-1600173089-31/"
+  },
+  {
+   "label": "Official Mayoral UK product-page 'Size guide', Pre-Teen girls 8–18 (height/chest/waist identical on a girls' knitted jumper)",
+   "url": "https://www.mayoral.com/gb/en/girls-screen-printed-t-shirt-biscuit-1607001035-31/"
+  },
+  {
+   "label": "Official Mayoral UK product-page 'Size guide', Pre-Teen boys 8–18",
+   "url": "https://www.mayoral.com/gb/en/boys-printed-t-shirt-stone-1607044037-31/"
+  }
+ ],
+ "rows": [
+  {
+   "label": "2y",
+   "eu": "92",
+   "height": [
+    89,
+    95
+   ],
+   "chest": [
+    51,
+    53
+   ],
+   "waist": [
+    49,
+    51
+   ],
+   "hips": [
+    57,
+    59
+   ]
+  },
+  {
+   "label": "3y",
+   "eu": "98",
+   "height": [
+    95,
+    101
+   ],
+   "chest": [
+    53,
+    55
+   ],
+   "waist": [
+    51,
+    53
+   ],
+   "hips": [
+    59,
+    61
+   ]
+  },
+  {
+   "label": "4y",
+   "eu": "104",
+   "height": [
+    101,
+    107
+   ],
+   "chest": [
+    55,
+    57
+   ],
+   "waist": [
+    54,
+    55
+   ],
+   "hips": [
+    61,
+    63
+   ]
+  },
+  {
+   "label": "5y",
+   "eu": "110",
+   "height": [
+    107,
+    113
+   ],
+   "chest": [
+    57,
+    59
+   ],
+   "waist": [
+    55,
+    56
+   ],
+   "hips": [
+    63,
+    65
+   ]
+  },
+  {
+   "label": "6y",
+   "eu": "116",
+   "height": [
+    113,
+    119
+   ],
+   "chest": [
+    59,
+    61
+   ],
+   "waist": [
+    55,
+    57
+   ],
+   "hips": [
+    65,
+    67
+   ]
+  },
+  {
+   "label": "7y",
+   "eu": "122",
+   "height": [
+    119,
+    125
+   ],
+   "chest": [
+    61,
+    63
+   ],
+   "waist": [
+    57,
+    59
+   ],
+   "hips": [
+    67,
+    69
+   ]
+  },
+  {
+   "label": "8y",
+   "eu": "128",
+   "height": [
+    125,
+    131
+   ],
+   "chest": [
+    63,
+    65
+   ],
+   "waist": [
+    59,
+    61
+   ],
+   "hips": [
+    69,
+    71
+   ]
+  },
+  {
+   "label": "9y",
+   "eu": "134",
+   "height": [
+    131,
+    137
+   ],
+   "chest": [
+    65,
+    67
+   ],
+   "waist": [
+    61,
+    63
+   ],
+   "hips": [
+    71,
+    73
+   ]
+  },
+  {
+   "label": "10y (boys)",
+   "eu": "140",
+   "height": 140,
+   "chest": 71.2,
+   "waist": 64,
+   "hips": 74.5
+  },
+  {
+   "label": "8y Pre-Teen (girls)",
+   "eu": "128",
+   "height": [
+    122,
+    134
+   ],
+   "chest": 64,
+   "waist": [
+    59,
+    62
+   ],
+   "hips": 71
+  },
+  {
+   "label": "10y Pre-Teen (girls)",
+   "eu": "140",
+   "height": [
+    134,
+    146
+   ],
+   "chest": 69,
+   "waist": [
+    62,
+    65
+   ],
+   "hips": 76
+  },
+  {
+   "label": "12y Pre-Teen (girls)",
+   "eu": "152",
+   "height": [
+    150,
+    155
+   ],
+   "chest": 73.5,
+   "waist": [
+    65,
+    68
+   ],
+   "hips": 81.5
+  },
+  {
+   "label": "14y Pre-Teen (girls)",
+   "eu": "157-160",
+   "height": [
+    155,
+    160
+   ],
+   "chest": 78.5,
+   "waist": [
+    68,
+    71
+   ],
+   "hips": 86.5
+  },
+  {
+   "label": "16y Pre-Teen (girls)",
+   "eu": "162-166",
+   "height": [
+    160,
+    165
+   ],
+   "chest": 83,
+   "waist": [
+    71,
+    74
+   ],
+   "hips": 92
+  },
+  {
+   "label": "18y Pre-Teen (girls)",
+   "eu": "167-172",
+   "height": [
+    165,
+    170
+   ],
+   "chest": 88,
+   "waist": [
+    74,
+    77
+   ],
+   "hips": 97
+  },
+  {
+   "label": "8y Pre-Teen (boys)",
+   "eu": "128",
+   "height": [
+    122,
+    134
+   ],
+   "chest": 66,
+   "waist": [
+    58,
+    62
+   ],
+   "hips": 70
+  },
+  {
+   "label": "10y Pre-Teen (boys)",
+   "eu": "140",
+   "height": [
+    134,
+    146
+   ],
+   "chest": 71,
+   "waist": [
+    62,
+    66
+   ],
+   "hips": 74.5
+  },
+  {
+   "label": "12y Pre-Teen (boys)",
+   "eu": "152",
+   "height": [
+    148,
+    156
+   ],
+   "chest": 76.5,
+   "waist": [
+    66,
+    70
+   ],
+   "hips": 79
+  },
+  {
+   "label": "14y Pre-Teen (boys)",
+   "eu": "157-160",
+   "height": [
+    157,
+    163
+   ],
+   "chest": 81.5,
+   "waist": [
+    70,
+    74
+   ],
+   "hips": 84
+  },
+  {
+   "label": "16y Pre-Teen (boys)",
+   "eu": "162-166",
+   "height": [
+    163,
+    169
+   ],
+   "chest": 87,
+   "waist": [
+    74,
+    78
+   ],
+   "hips": 88.5
+  },
+  {
+   "label": "18y Pre-Teen (boys)",
+   "eu": "167-172",
+   "height": [
+    169,
+    175
+   ],
+   "chest": 92,
+   "waist": [
+    78,
+    82
+   ],
+   "hips": 93
+  }
+ ],
+ "audit": "Stored URL mayoral.com/en-gb/size-guide is 404 (also /gb/en/size-guide/); no size-guide page in the UK FAQ, so the product-page 'Size guide' (body measurements, 'taken directly from the body of the child', CM view; inches are derived from cm) is used. Kids line 2–10: ranges for height/chest/waist/hip, identical on girls' and boys' items for 2–9. Size 10 differs: boys print 140/71.2/64.0/74.5 (same on two boys' items); girls print 'Chest 690.0', waist 63.0, hip 76.2 on two girls' items, an obvious misprint, so the girls' kids-line 10 row is left out rather than guessed. Pre-Teen line (8–18) is a separate chart with single chest/hip values and height/waist ranges, different for girls and boys; stored as labelled rows. Old values were single numbers with no hips: 2y 92/52/51 -> 89–95/51–53/49–51; 5y 110/59/55 -> 107–113/57–59/55–56; 8y 128/68/61 -> 125–131/63–65/59–61; 10y 140/76/65 -> boys 140/71.2/64; 12y 152/82/68 -> Pre-Teen girls 150–155/73.5/65–68, boys 148–156/76.5/66–70. UK/US removed (not published); eu = cm in the size name. 14y–18y Pre-Teen and hips added."
+}

@@ -1,0 +1,217 @@
+{
+ "id": "newbalance-k",
+ "checked": "2026-12",
+ "chartYear": "2026",
+ "sources": [
+  {
+   "label": "Official New Balance UK product-page 'Size Guide' (Boys Sticker Pack Logo T-Shirt; Boys and Girls tables identical; cm with inches)",
+   "url": "https://www.newbalance.co.uk/pd/sticker-pack-logo-t-shirt/YT62W8OO.html"
+  },
+  {
+   "label": "Official New Balance UK product-page 'Size Guide' (Girls BB Small Logo Crew; identical)",
+   "url": "https://www.newbalance.co.uk/pd/bb-small-logo-crew/LAKG0002.html"
+  }
+ ],
+ "rows": [
+  {
+   "label": "12m",
+   "height": 80,
+   "chest": 49,
+   "waist": 47.5,
+   "hips": 50
+  },
+  {
+   "label": "18m",
+   "height": 86,
+   "chest": 51,
+   "waist": 49,
+   "hips": 51
+  },
+  {
+   "label": "24m",
+   "height": 92,
+   "chest": 52.5,
+   "waist": 50.5,
+   "hips": 53
+  },
+  {
+   "label": "36m",
+   "height": 98,
+   "chest": 54,
+   "waist": 52,
+   "hips": 55.5
+  },
+  {
+   "label": "3–4y",
+   "height": [
+    98,
+    104
+   ],
+   "chest": [
+    55,
+    57
+   ],
+   "waist": [
+    53,
+    54
+   ],
+   "hips": [
+    58,
+    60
+   ]
+  },
+  {
+   "label": "5–6y",
+   "height": [
+    110,
+    116
+   ],
+   "chest": [
+    59,
+    61
+   ],
+   "waist": [
+    55,
+    57
+   ],
+   "hips": [
+    62,
+    65
+   ]
+  },
+  {
+   "label": "7–8y",
+   "height": [
+    122,
+    128
+   ],
+   "chest": [
+    63,
+    67
+   ],
+   "waist": [
+    59,
+    60
+   ],
+   "hips": [
+    68,
+    70
+   ]
+  },
+  {
+   "label": "8–9y",
+   "height": [
+    128,
+    134
+   ],
+   "chest": [
+    67,
+    70
+   ],
+   "waist": [
+    60,
+    62
+   ],
+   "hips": [
+    70,
+    73
+   ]
+  },
+  {
+   "label": "9–10y",
+   "height": [
+    134,
+    140
+   ],
+   "chest": [
+    70,
+    73
+   ],
+   "waist": [
+    62,
+    64
+   ],
+   "hips": [
+    73,
+    76
+   ]
+  },
+  {
+   "label": "10–11y",
+   "height": [
+    140,
+    146
+   ],
+   "chest": [
+    73,
+    76
+   ],
+   "waist": [
+    64,
+    66
+   ],
+   "hips": [
+    76,
+    79
+   ]
+  },
+  {
+   "label": "12–13y",
+   "height": [
+    152,
+    158
+   ],
+   "chest": [
+    79,
+    82
+   ],
+   "waist": [
+    68,
+    70
+   ],
+   "hips": [
+    82,
+    85
+   ]
+  },
+  {
+   "label": "14–15y",
+   "height": [
+    164,
+    170
+   ],
+   "chest": [
+    86,
+    89
+   ],
+   "waist": [
+    72,
+    74
+   ],
+   "hips": [
+    88,
+    91
+   ]
+  },
+  {
+   "label": "15–16y",
+   "height": [
+    170,
+    176
+   ],
+   "chest": [
+    89,
+    92
+   ],
+   "waist": [
+    74,
+    76
+   ],
+   "hips": [
+    91,
+    94
+   ]
+  }
+ ],
+ "audit": "/page/size-guide is 404; the site-wide /size-guide.html covers footwear only. Kids' apparel product pages carry a 'Size Guide' with Boys and Girls tables (Height, Chest, Waist, Hips, cm and inches), identical to each other and on a boys' T-shirt and a girls' crew. The panel doesn't say 'body' in words, but it lists height, so it is read as a body chart. Old rows were 2–6 cm off on chest and waist and had no hips: 4–5y 98–110/58/54 -> 3–4y 98–104/55–57/53–54; 6–7y 110–122/62/56 -> 5–6y 110–116/59–61/55–57; 8–9y 122–134/67/59 -> 128–134/67–70/60–62; 10–11y 134–146/73/62 -> 140–146/73–76/64–66; 12–13y 146–158/79/65 -> 152–158/79–82/68–70; 14–15y 158–170/85/68 -> 164–170/86–89/72–74. The chart prints no 11–12y or 13–14y rows. 12m–36m, 7–8y, 9–10y, 15–16y and hips added; UK/US/EU removed (sizes are printed as ages only)."
+}

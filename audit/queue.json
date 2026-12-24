@@ -4406,7 +4406,9 @@
   "priority": 3,
   "stored_source": "mayoral.com",
   "lastVerified": "2026-03",
-  "status": "todo"
+  "status": "verified",
+  "note": "Product-page Size guide (Kids 2–10 + Pre-Teen 8–18, cm); /en-gb/size-guide 404; girls' size 10 chest misprint '690.0' left out",
+  "checked": "2026-12-24"
  },
  {
   "id": "miniboden-k",
@@ -4415,7 +4417,9 @@
   "priority": 3,
   "stored_source": "boden.co.uk",
   "lastVerified": "2026-03",
-  "status": "todo"
+  "status": "verified",
+  "note": "boden.com/pages/childrens-size-fit-chart ('up to' body chart); old URL redirects to home",
+  "checked": "2026-12-24"
  },
  {
   "id": "minirodini-k",
@@ -4424,7 +4428,9 @@
   "priority": 3,
   "stored_source": "minirodini.com",
   "lastVerified": "2026-03",
-  "status": "todo"
+  "status": "verified",
+  "note": "/en-gb/pages/storleksguide KIDS + BABY charts (cm); /pages/size-guide 404",
+  "checked": "2026-12-24"
  },
  {
   "id": "minymo-k",
@@ -4433,7 +4439,9 @@
   "priority": 3,
   "stored_source": "minymo.eu",
   "lastVerified": "2026-03",
-  "status": "todo"
+  "status": "flagged",
+  "note": "No official chart: minymo.eu cert untrusted, minymo.com parked, minymo.dk one-page brand site",
+  "checked": "2026-12-24"
  },
  {
   "id": "moncler-k",
@@ -4442,7 +4450,9 @@
   "priority": 3,
   "stored_source": "moncler.com",
   "lastVerified": "2026-03",
-  "status": "todo"
+  "status": "verified",
+  "note": "Product-page Size Chart (girls/boys 4A–14A, cm); /en-gb/size-guide 404",
+  "checked": "2026-12-24"
  },
  {
   "id": "mothercare-k",
@@ -4451,7 +4461,9 @@
   "priority": 3,
   "stored_source": "very.co.uk",
   "lastVerified": "2026-03",
-  "status": "todo"
+  "status": "flagged",
+  "note": "mothercare.co.uk -> global region picker, no UK store or size guide; stored source was a retailer",
+  "checked": "2026-12-24"
  },
  {
   "id": "nameit-k",
@@ -4460,7 +4472,9 @@
   "priority": 3,
   "stored_source": "nameit.com",
   "lastVerified": "2026-03",
-  "status": "todo"
+  "status": "verified",
+  "note": "/en-gb/size-guide.html NAME IT tab (Baby, Mini, Kids Girl/Boy, cm); /en-gb/size-guide 404",
+  "checked": "2026-12-24"
  },
  {
   "id": "newbalance-k",
@@ -4469,7 +4483,9 @@
   "priority": 3,
   "stored_source": "newbalance.co.uk",
   "lastVerified": "2026-03",
-  "status": "todo"
+  "status": "verified",
+  "note": "Product-page Size Guide (kids apparel, Boys = Girls, cm); /page/size-guide 404, /size-guide.html footwear only",
+  "checked": "2026-12-24"
  },
  {
   "id": "next-k",
