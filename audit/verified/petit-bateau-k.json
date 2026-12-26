@@ -1,0 +1,229 @@
+{
+ "id": "petit-bateau-k",
+ "checked": "2026-12",
+ "chartYear": "2026",
+ "sources": [
+  {
+   "label": "Official Petit Bateau UK size guide: Baby, Boy and Girl 'Daywear, underwear and night clothing' (cm and inches)",
+   "url": "https://www.petit-bateau.co.uk/size-guide/"
+  }
+ ],
+ "rows": [
+  {
+   "label": "N46",
+   "height": 47,
+   "chest": 32,
+   "_in": {
+    "height": "18.5",
+    "chest": "12.5"
+   }
+  },
+  {
+   "label": "Birth (NAI)",
+   "height": 50,
+   "chest": 34,
+   "_in": {
+    "height": "19.75",
+    "chest": "13.5"
+   }
+  },
+  {
+   "label": "1M",
+   "height": 54,
+   "chest": 35,
+   "_in": {
+    "height": "21.25",
+    "chest": "13.75"
+   }
+  },
+  {
+   "label": "3M",
+   "height": 60,
+   "chest": 40,
+   "_in": {
+    "height": "23.5",
+    "chest": "15.75"
+   }
+  },
+  {
+   "label": "6M",
+   "height": 67,
+   "chest": 44,
+   "_in": {
+    "height": "26.5",
+    "chest": "17.5"
+   }
+  },
+  {
+   "label": "9M",
+   "height": 71,
+   "chest": 45,
+   "_in": {
+    "height": "28",
+    "chest": "17.75"
+   }
+  },
+  {
+   "label": "12M",
+   "height": 74,
+   "chest": 46,
+   "_in": {
+    "height": "29.25",
+    "chest": "18"
+   }
+  },
+  {
+   "label": "18M",
+   "height": 81,
+   "chest": 48,
+   "_in": {
+    "height": "32",
+    "chest": "19"
+   }
+  },
+  {
+   "label": "2Y",
+   "height": 86,
+   "chest": 50,
+   "waist": 48,
+   "hips": 53,
+   "_in": {
+    "height": "34",
+    "chest": "19.75",
+    "waist": "19",
+    "hips": "20.75"
+   }
+  },
+  {
+   "label": "3Y",
+   "height": 95,
+   "chest": 52,
+   "waist": 49,
+   "hips": 55,
+   "_in": {
+    "height": "37.5",
+    "chest": "20.5",
+    "waist": "19.25",
+    "hips": "21.5"
+   }
+  },
+  {
+   "label": "4Y",
+   "height": 104,
+   "chest": 54,
+   "waist": 50,
+   "hips": 57,
+   "_in": {
+    "height": "41",
+    "chest": "21.25",
+    "waist": "19.75",
+    "hips": "22.5"
+   }
+  },
+  {
+   "label": "5Y",
+   "height": 110,
+   "chest": 56,
+   "waist": 51.5,
+   "hips": 60,
+   "_in": {
+    "height": "43.25",
+    "chest": "22",
+    "waist": "20.25",
+    "hips": "23.5"
+   }
+  },
+  {
+   "label": "6Y",
+   "height": 116,
+   "chest": 58,
+   "waist": 53,
+   "hips": 63,
+   "_in": {
+    "height": "45.75",
+    "chest": "22.75",
+    "waist": "20.75",
+    "hips": "24.75"
+   }
+  },
+  {
+   "label": "8Y",
+   "height": 128,
+   "chest": 64,
+   "waist": 57,
+   "hips": 69,
+   "_in": {
+    "height": "50.5",
+    "chest": "25.25",
+    "waist": "22.5",
+    "hips": "27.25"
+   }
+  },
+  {
+   "label": "10Y",
+   "height": 140,
+   "chest": 70,
+   "waist": 61,
+   "hips": 75,
+   "_in": {
+    "height": "55",
+    "chest": "27.5",
+    "waist": "24",
+    "hips": "29.5"
+   }
+  },
+  {
+   "label": "12Y",
+   "height": 152,
+   "chest": 78,
+   "waist": 65,
+   "hips": 84,
+   "_in": {
+    "height": "60",
+    "chest": "30.75",
+    "waist": "25.5",
+    "hips": "33"
+   }
+  },
+  {
+   "label": "14Y",
+   "height": 172,
+   "chest": 84,
+   "waist": 66.5,
+   "hips": 89.5,
+   "_in": {
+    "height": "67.75",
+    "chest": "33",
+    "waist": "26.25",
+    "hips": "35.25"
+   }
+  },
+  {
+   "label": "16Y",
+   "height": 172,
+   "chest": 88,
+   "waist": 70.75,
+   "hips": 93.5,
+   "_in": {
+    "height": "67.75",
+    "chest": "34.75",
+    "waist": "27.75",
+    "hips": "36.75"
+   }
+  },
+  {
+   "label": "18Y",
+   "height": 174,
+   "chest": 92,
+   "waist": 75,
+   "hips": 97.25,
+   "_in": {
+    "height": "68.5",
+    "chest": "36.25",
+    "waist": "29.5",
+    "hips": "38.25"
+   }
+  }
+ ],
+ "audit": "Same URL; HTML tables, each cell cm then inches (decimal comma). Baby chart (N46 to 36M) has height and chest only; Boy and Girl charts are identical (2Y to 18Y: height, chest, waist, hips). 24M and 36M baby rows are not stored separately: they equal 2Y and 3Y (86/50, 95/52) without waist and hips. Old 6m (67) 44/44 -> 6M chest 44, no waist; 2Y 50/48 unchanged; 3Y 52/49 unchanged; 4Y 54/50 unchanged; 6Y 58/53 unchanged; 8Y 64/57 unchanged; 10Y 70/60 -> 70/61; 12Y 76/63 -> 78/65. Height ranges replaced by Petit Bateau's single height; N46, birth, 1M, 3M, 9M, 5Y, 14Y-18Y and hips added; UK/US/EU labels removed. Caveat: the guide prints height 172 cm for both 14Y and 16Y; stored as printed."
+}

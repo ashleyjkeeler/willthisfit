@@ -4494,7 +4494,9 @@
   "priority": 3,
   "stored_source": "zendesk.next.co.uk",
   "lastVerified": "2026-03",
-  "status": "todo"
+  "status": "verified",
+  "note": "Next Help Centre Older Girls/Older Boys and Baby & Youngsters guides (cm).",
+  "checked": "2026-12"
  },
  {
   "id": "next2-k",
@@ -4503,7 +4505,9 @@
   "priority": 3,
   "stored_source": "cathkidston.com",
   "lastVerified": "2026-03",
-  "status": "todo"
+  "status": "flagged",
+  "note": "Next baby guide has height/weight only below 12 months; stored source was Cath Kidston.",
+  "checked": "2026-12"
  },
  {
   "id": "nike-k",
@@ -4512,7 +4516,9 @@
   "priority": 3,
   "stored_source": "nike.com",
   "lastVerified": "2026-03",
-  "status": "todo"
+  "status": "verified",
+  "note": "Nike UK Younger kids' chart and Kids Fit chart (cm).",
+  "checked": "2026-12"
  },
  {
   "id": "organicbasics-k",
@@ -4521,7 +4527,9 @@
   "priority": 3,
   "stored_source": "organicbasics.com",
   "lastVerified": "2026-03",
-  "status": "todo"
+  "status": "flagged",
+  "note": "No kids' range on organicbasics.com.",
+  "checked": "2026-12"
  },
  {
   "id": "oshkosh-k",
@@ -4530,7 +4538,9 @@
   "priority": 3,
   "stored_source": "oshkosh.com",
   "lastVerified": "2026-03",
-  "status": "todo"
+  "status": "flagged",
+  "note": "carters.com tops chart has height/weight only.",
+  "checked": "2026-12"
  },
  {
   "id": "petit-bateau-k",
@@ -4539,7 +4549,9 @@
   "priority": 3,
   "stored_source": "petit-bateau.co.uk",
   "lastVerified": "2026-03",
-  "status": "todo"
+  "status": "verified",
+  "note": "petit-bateau.co.uk/size-guide Baby/Boy/Girl tables.",
+  "checked": "2026-12"
  },
  {
   "id": "piccalilly-k",
@@ -4548,7 +4560,9 @@
   "priority": 3,
   "stored_source": "piccalilly.co.uk",
   "lastVerified": "2026-03",
-  "status": "todo"
+  "status": "flagged",
+  "note": "piccalilly.co.uk certificate error; .com for sale.",
+  "checked": "2026-12"
  },
  {
   "id": "piccolopelo-k",
@@ -4557,7 +4571,9 @@
   "priority": 3,
   "stored_source": "wearepiccolo.com",
   "lastVerified": "2026-03",
-  "status": "todo"
+  "status": "skipped",
+  "note": "wearepiccolo.com failed to load (3 attempts, Dec 2026); retry next run.",
+  "checked": "2026-12"
  },
  {
   "id": "polarn-k",

@@ -1,0 +1,240 @@
+{
+ "id": "next-k",
+ "checked": "2026-12",
+ "chartYear": "2026",
+ "sources": [
+  {
+   "label": "Official Next Help Centre: Older Girls (3 - 16 yrs) Sizing Guide (Single Sized Guide, cm)",
+   "url": "https://zendesk.next.co.uk/hc/en-gb/articles/28404201977617-Older-Girls-3-16-yrs-Sizing-Guide"
+  },
+  {
+   "label": "Official Next Help Centre: Older Boys (3 - 16 yrs) Sizing Guide (Single Sized Guide, cm)",
+   "url": "https://zendesk.next.co.uk/hc/en-gb/articles/28404300755857-Older-Boys-3-16-yrs-Sizing-Guide"
+  },
+  {
+   "label": "Official Next Help Centre: Baby and Youngsters (5lb - 6 Years) Sizing Guide (12 Months - 6 Years, cm)",
+   "url": "https://zendesk.next.co.uk/hc/en-gb/articles/28404280525073-Baby-and-Youngsters-5lb-6-Years-Sizing-Guide"
+  }
+ ],
+ "rows": [
+  {
+   "label": "12–18m",
+   "height": [
+    80,
+    86
+   ],
+   "chest": [
+    49,
+    51
+   ],
+   "waist": [
+    50,
+    51
+   ],
+   "hips": [
+    52,
+    54
+   ]
+  },
+  {
+   "label": "1½–2y",
+   "height": [
+    86,
+    92
+   ],
+   "chest": [
+    51,
+    53
+   ],
+   "waist": [
+    51,
+    52
+   ],
+   "hips": [
+    54,
+    56
+   ]
+  },
+  {
+   "label": "2–3y",
+   "height": [
+    92,
+    98
+   ],
+   "chest": [
+    53,
+    55
+   ],
+   "waist": [
+    52,
+    53
+   ],
+   "hips": [
+    56,
+    58
+   ]
+  },
+  {
+   "label": "3y",
+   "height": 98,
+   "chest": 55,
+   "waist": 53,
+   "hips": 58
+  },
+  {
+   "label": "4y",
+   "height": 104,
+   "chest": 57,
+   "waist": 54,
+   "hips": 60
+  },
+  {
+   "label": "5y",
+   "height": 110,
+   "chest": 59,
+   "waist": 55,
+   "hips": 62
+  },
+  {
+   "label": "6y",
+   "height": 116,
+   "chest": 61,
+   "waist": 57,
+   "hips": 65
+  },
+  {
+   "label": "7y",
+   "height": 122,
+   "chest": 63,
+   "waist": 58,
+   "hips": 68
+  },
+  {
+   "label": "8y (girls)",
+   "height": 128,
+   "chest": 66,
+   "waist": 59,
+   "hips": 71
+  },
+  {
+   "label": "8y (boys)",
+   "height": 128,
+   "chest": 67,
+   "waist": 60,
+   "hips": 70
+  },
+  {
+   "label": "9y (girls)",
+   "height": 134,
+   "chest": 69,
+   "waist": 61,
+   "hips": 74
+  },
+  {
+   "label": "9y (boys)",
+   "height": 134,
+   "chest": 70,
+   "waist": 62,
+   "hips": 73
+  },
+  {
+   "label": "10y (girls)",
+   "height": 140,
+   "chest": 72,
+   "waist": 62,
+   "hips": 78
+  },
+  {
+   "label": "10y (boys)",
+   "height": 140,
+   "chest": 73,
+   "waist": 64,
+   "hips": 76
+  },
+  {
+   "label": "11y (girls)",
+   "height": 146,
+   "chest": 75,
+   "waist": 63,
+   "hips": 81
+  },
+  {
+   "label": "11y (boys)",
+   "height": 146,
+   "chest": 76,
+   "waist": 66,
+   "hips": 79
+  },
+  {
+   "label": "12y (girls)",
+   "height": 152,
+   "chest": 79,
+   "waist": 64,
+   "hips": 84
+  },
+  {
+   "label": "12y (boys)",
+   "height": 152,
+   "chest": 79,
+   "waist": 68,
+   "hips": 82
+  },
+  {
+   "label": "13y (girls)",
+   "height": 158,
+   "chest": 83,
+   "waist": 65,
+   "hips": 86
+  },
+  {
+   "label": "13y (boys)",
+   "height": 158,
+   "chest": 82,
+   "waist": 70,
+   "hips": 85
+  },
+  {
+   "label": "14y (girls)",
+   "height": 164,
+   "chest": 87,
+   "waist": 67,
+   "hips": 92
+  },
+  {
+   "label": "14y (boys)",
+   "height": 164,
+   "chest": 86,
+   "waist": 72,
+   "hips": 88
+  },
+  {
+   "label": "15y (girls)",
+   "height": 166,
+   "chest": 89,
+   "waist": 69,
+   "hips": 94
+  },
+  {
+   "label": "15y (boys)",
+   "height": 170,
+   "chest": 89,
+   "waist": 74,
+   "hips": 91
+  },
+  {
+   "label": "16y (girls)",
+   "height": 168,
+   "chest": 91,
+   "waist": 71,
+   "hips": 96
+  },
+  {
+   "label": "16y (boys)",
+   "height": 176,
+   "chest": 92,
+   "waist": 76,
+   "hips": 94
+  }
+ ],
+ "audit": "Stored section URL now lists 'All sizing guides'; the Children's sizing guide section links to separate Older Girls, Older Boys and Baby & Youngsters articles (HTML tables, cm). 12-18M to 2-3Y from the Youngsters 12 Months - 6 Years table (ranges); 3-16 years from the Single Sized Guides (one height, chest, waist, hips per size). Girls and boys identical to 7y, separate from 8y. Slim-fit and plus-fit waist/hip columns not stored. Old rows 3-6m and 6-12m (chest 44/47) removed: under 12 months Next publishes height and weight only. Old 2y 52/52 -> 1½-2y 51-53/51-52; 5y 58/55 -> 59/55; 8y 66/58 -> 66/59 girls, 67/60 boys; 10y 72/62 -> 72/62 girls, 73/64 boys; 12y 79/65 -> 79/64 girls, 79/68 boys. Odd years, 13y, 15y, 16y and hips added; height ranges replaced by Next's single height; UK/US/EU labels removed (not printed)."
+}

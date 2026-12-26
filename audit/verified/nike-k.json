@@ -1,0 +1,339 @@
+{
+ "id": "nike-k",
+ "checked": "2026-12",
+ "chartYear": "2026",
+ "sources": [
+  {
+   "label": "Official Nike UK: Younger kids' clothing size chart (3T to 6X/7, cm)",
+   "url": "https://www.nike.com/gb/size-fit/little-kids-clothing"
+  },
+  {
+   "label": "Official Nike UK: Kids Fit sizing (older kids XS to XL+, cm and in.)",
+   "url": "https://www.nike.com/gb/size-fit/kids-clothing"
+  }
+ ],
+ "rows": [
+  {
+   "label": "3T (3–4y)",
+   "us": "3T",
+   "height": [
+    92,
+    98
+   ],
+   "chest": [
+    52,
+    53
+   ],
+   "waist": [
+    52,
+    53
+   ]
+  },
+  {
+   "label": "4 / XS (3–4y)",
+   "us": "4",
+   "height": [
+    98,
+    104
+   ],
+   "chest": [
+    56,
+    58
+   ],
+   "waist": [
+    54.5,
+    56
+   ],
+   "hips": [
+    57,
+    60
+   ]
+  },
+  {
+   "label": "5 / S (4–5y)",
+   "us": "5",
+   "height": [
+    104,
+    110
+   ],
+   "chest": [
+    58.5,
+    61
+   ],
+   "waist": [
+    56,
+    57
+   ],
+   "hips": [
+    60,
+    62
+   ]
+  },
+  {
+   "label": "6 / M (5–6y)",
+   "us": "6",
+   "height": [
+    110,
+    116
+   ],
+   "chest": [
+    61,
+    63
+   ],
+   "waist": [
+    57,
+    58.5
+   ],
+   "hips": [
+    62,
+    65
+   ]
+  },
+  {
+   "label": "6X/7 / L (6–7y)",
+   "us": "6X/7",
+   "height": [
+    116,
+    122
+   ],
+   "chest": [
+    63,
+    66
+   ],
+   "waist": [
+    58.5,
+    61
+   ],
+   "hips": [
+    65,
+    67
+   ]
+  },
+  {
+   "label": "Kids Fit XS",
+   "height": [
+    122,
+    128
+   ],
+   "chest": [
+    61.5,
+    65
+   ],
+   "waist": [
+    50,
+    56
+   ],
+   "hips": [
+    63,
+    67
+   ],
+   "_in": {
+    "height": "48 - 50",
+    "chest": "24 - 25.5",
+    "waist": "19.5 - 22",
+    "hips": "25 - 26.5"
+   }
+  },
+  {
+   "label": "Kids Fit S",
+   "height": [
+    128,
+    137
+   ],
+   "chest": [
+    65,
+    70
+   ],
+   "waist": [
+    56,
+    62
+   ],
+   "hips": [
+    67,
+    74
+   ],
+   "_in": {
+    "height": "50 - 54",
+    "chest": "25.5 - 27.5",
+    "waist": "22 - 24.5",
+    "hips": "26.5 - 29"
+   }
+  },
+  {
+   "label": "Kids Fit S+",
+   "height": [
+    131,
+    140
+   ],
+   "chest": [
+    70,
+    78
+   ],
+   "waist": [
+    61,
+    67
+   ],
+   "hips": [
+    78,
+    82
+   ],
+   "_in": {
+    "height": "51 - 55",
+    "chest": "28 - 31",
+    "waist": "24 - 26",
+    "hips": "31 - 33"
+   }
+  },
+  {
+   "label": "Kids Fit M",
+   "height": [
+    137,
+    147
+   ],
+   "chest": [
+    70,
+    77
+   ],
+   "waist": [
+    62,
+    68
+   ],
+   "hips": [
+    74,
+    80
+   ],
+   "_in": {
+    "height": "54 - 58",
+    "chest": "27.5 - 30",
+    "waist": "24.5 - 26.5",
+    "hips": "29 - 31.5"
+   }
+  },
+  {
+   "label": "Kids Fit M+",
+   "height": [
+    140,
+    150
+   ],
+   "chest": [
+    78,
+    86
+   ],
+   "waist": [
+    67,
+    73
+   ],
+   "hips": [
+    82,
+    88
+   ],
+   "_in": {
+    "height": "55 - 59",
+    "chest": "31 - 34",
+    "waist": "26 - 28.5",
+    "hips": "33 - 35"
+   }
+  },
+  {
+   "label": "Kids Fit L",
+   "height": [
+    147,
+    158
+   ],
+   "chest": [
+    77,
+    84
+   ],
+   "waist": [
+    68,
+    74
+   ],
+   "hips": [
+    80,
+    88
+   ],
+   "_in": {
+    "height": "58 - 62",
+    "chest": "30 - 33",
+    "waist": "26.5 - 29",
+    "hips": "31.5 - 34.5"
+   }
+  },
+  {
+   "label": "Kids Fit L+",
+   "height": [
+    150,
+    160
+   ],
+   "chest": [
+    86,
+    94
+   ],
+   "waist": [
+    73,
+    79
+   ],
+   "hips": [
+    88,
+    95
+   ],
+   "_in": {
+    "height": "59 - 63",
+    "chest": "34 - 37",
+    "waist": "28.5 - 31",
+    "hips": "35 - 37"
+   }
+  },
+  {
+   "label": "Kids Fit XL",
+   "height": [
+    158,
+    170
+   ],
+   "chest": [
+    84,
+    91.5
+   ],
+   "waist": [
+    74,
+    80
+   ],
+   "hips": [
+    88,
+    96
+   ],
+   "_in": {
+    "height": "62 - 67",
+    "chest": "33 - 36",
+    "waist": "29 - 31.5",
+    "hips": "34.5 - 38"
+   }
+  },
+  {
+   "label": "Kids Fit XL+",
+   "height": [
+    160,
+    170
+   ],
+   "chest": [
+    94,
+    102
+   ],
+   "waist": [
+    79,
+    85
+   ],
+   "hips": [
+    95,
+    102
+   ],
+   "_in": {
+    "height": "63 - 67",
+    "chest": "37 - 40",
+    "waist": "31 - 34",
+    "hips": "37 - 40"
+   }
+  }
+ ],
+ "audit": "Older kids now use Nike's 'Kids Fit' scale (XS-XL plus extended S+ to XL+), read from the cm view of nike.com/gb/size-fit/kids-clothing (inch originals in _in); no ages are printed for Kids Fit sizes, so age labels were removed. Younger kids (3T-6X/7) from Nike's separate Younger kids' clothing chart (cm only; 3T has no hip value). Old XS (7-8y) 65/60 -> Kids Fit XS 61.5-65/50-56; S 68/62 -> 65-70/56-62; M 72/65 -> 70-77/62-68; L 78/70 -> 77-84/68-74; XL 85/74 -> 84-91.5/74-80; old 3-4y 52/51 -> 3T 52-53/52-53 and 4 (XS) 56-58/54.5-56. Hips and extended (+) sizes added; UK/EU removed (not printed). Nike prints age 3-4 for both 3T and 4."
+}
