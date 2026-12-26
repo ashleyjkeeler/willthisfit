@@ -1,0 +1,170 @@
+{
+ "id": "polarn-k",
+ "checked": "2026-12",
+ "chartYear": "2026",
+ "sources": [
+  {
+   "label": "Official PO.P size guide for children (polarnopyret.co.uk now redirects here)",
+   "url": "https://www.polarnopyret.com/en/uk/pop-magazine/kids-size-guide"
+  },
+  {
+   "label": "Official product-page Size guide (Stormy waterproof shell jacket; same table)",
+   "url": "https://www.polarnopyret.com/en/uk/kids-clothes/outerwear/jackets-coats/waterproof-shell-jacket-stormy-purple-60604318-489"
+  }
+ ],
+ "rows": [
+  {
+   "label": "44 (Premature)",
+   "height": 44,
+   "chest": 38,
+   "waist": 39,
+   "hips": 39,
+   "inseam": 13.5
+  },
+  {
+   "label": "50 (0–1M)",
+   "height": 50,
+   "chest": 40,
+   "waist": 40,
+   "hips": 41,
+   "inseam": 16
+  },
+  {
+   "label": "56 (1–2M)",
+   "height": 56,
+   "chest": 42,
+   "waist": 42,
+   "hips": 43,
+   "inseam": 18.5
+  },
+  {
+   "label": "62 (2–4M)",
+   "height": 62,
+   "chest": 44,
+   "waist": 43,
+   "hips": 45,
+   "inseam": 21
+  },
+  {
+   "label": "68 (4–6M)",
+   "height": 68,
+   "chest": 46,
+   "waist": 45,
+   "hips": 47,
+   "inseam": 23.5
+  },
+  {
+   "label": "74 (6–9M)",
+   "height": 74,
+   "chest": 48,
+   "waist": 46,
+   "hips": 49,
+   "inseam": 26.5
+  },
+  {
+   "label": "80 (9–12M)",
+   "height": 80,
+   "chest": 50,
+   "waist": 47,
+   "hips": 51,
+   "inseam": 29.5
+  },
+  {
+   "label": "86 (1–1½y)",
+   "height": 86,
+   "chest": 52,
+   "waist": 49,
+   "hips": 53,
+   "inseam": 32.5
+  },
+  {
+   "label": "92 (1½–2y)",
+   "height": 92,
+   "chest": 54,
+   "waist": 50,
+   "hips": 55,
+   "inseam": 36.5
+  },
+  {
+   "label": "98 (2–3y)",
+   "height": 98,
+   "chest": 56,
+   "waist": 52,
+   "hips": 57,
+   "inseam": 40
+  },
+  {
+   "label": "104 (3–4y)",
+   "height": 104,
+   "chest": 58,
+   "waist": 53,
+   "hips": 59,
+   "inseam": 44
+  },
+  {
+   "label": "110 (4–5y)",
+   "height": 110,
+   "chest": 60,
+   "waist": 54,
+   "hips": 61,
+   "inseam": 47.5
+  },
+  {
+   "label": "116 (5–6y)",
+   "height": 116,
+   "chest": 62,
+   "waist": 55,
+   "hips": 63,
+   "inseam": 51
+  },
+  {
+   "label": "122 (6–7y)",
+   "height": 122,
+   "chest": 64,
+   "waist": 57,
+   "hips": 66,
+   "inseam": 55
+  },
+  {
+   "label": "128 (7–8y)",
+   "height": 128,
+   "chest": 66,
+   "waist": 59,
+   "hips": 69,
+   "inseam": 58.5
+  },
+  {
+   "label": "134 (8–9y)",
+   "height": 134,
+   "chest": 69,
+   "waist": 61,
+   "hips": 72,
+   "inseam": 62
+  },
+  {
+   "label": "140 (9–10y)",
+   "height": 140,
+   "chest": 72,
+   "waist": 64,
+   "hips": 75,
+   "inseam": 66
+  },
+  {
+   "label": "146 (10–11y)",
+   "height": 146,
+   "chest": 75,
+   "waist": 67,
+   "hips": 78.5,
+   "inseam": 69
+  },
+  {
+   "label": "152 (11–12y)",
+   "height": 152,
+   "chest": 78,
+   "waist": 70,
+   "hips": 82,
+   "inseam": 72.5
+  }
+ ],
+ "audit": "polarnopyret.co.uk/pages/size-guide redirects to polarnopyret.com (UK store). One table, Premature to 11-12 years: one height per size (PO.P sizes are the child's height in cm; 'buy Size 104 when your child is exactly 104 cm tall'), chest, waist, hips, inside leg, all cm; the outerwear product page's Size guide prints the same body columns. Old rows used height bands and different figures, e.g. old 128 (7-8y) 66/57 -> 128 (7-8y) 66/59; old 140 (9-10y) 72/61 -> 72/64; old 152 (11-12y) 78/64 -> 78/70; old 104 (4-5y) 58/54 is now 104 = 3-4 years (58/53). Premature to 9-12M, odd sizes, hips and inside leg added; UK/US/EU fields removed (not printed; the UK store sells by age label, e.g. '3-4 Y'). Shoe-size and head columns not stored. PO.P says it recently resized because customers found its sizing too generous."
+}

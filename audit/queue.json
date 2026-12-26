@@ -4582,7 +4582,9 @@
   "priority": 3,
   "stored_source": "polarnopyret.co.uk",
   "lastVerified": "2026-03",
-  "status": "todo"
+  "status": "verified",
+  "note": "Verified: PO.P children's size guide (polarnopyret.com UK; .co.uk redirects), Premature to 11-12 years, one height per size; product page agrees.",
+  "checked": "2026-12-26"
  },
  {
   "id": "polarnext-k",
@@ -4591,7 +4593,9 @@
   "priority": 3,
   "stored_source": "polarnopyret.co.uk",
   "lastVerified": "2026-03",
-  "status": "todo"
+  "status": "verified",
+  "note": "Verified: no separate 'Extra' range; outerwear product page opens the same children's guide, so same rows as polarn-k (merge candidate).",
+  "checked": "2026-12-26"
  },
  {
   "id": "primark-k",
@@ -4600,7 +4604,9 @@
   "priority": 3,
   "stored_source": "primark.com",
   "lastVerified": "2026-03",
-  "status": "todo"
+  "status": "verified",
+  "note": "Verified: product-page Girls Clothing and Boys Clothing charts, 1.5-2 to 12-13 years; old URL 404.",
+  "checked": "2026-12-26"
  },
  {
   "id": "protest-k",
@@ -4609,7 +4615,9 @@
   "priority": 3,
   "stored_source": "protest.eu",
   "lastVerified": "2026-03",
-  "status": "todo"
+  "status": "verified",
+  "note": "Verified: product-page size guides (girls' jackets/T-shirts, boys' hoodies), sizes 104-176; old URL 404.",
+  "checked": "2026-12-26"
  },
  {
   "id": "puffa-k",
@@ -4618,7 +4626,9 @@
   "priority": 3,
   "stored_source": "puffa.co.uk",
   "lastVerified": "2026-03",
-  "status": "todo"
+  "status": "skipped",
+  "note": "Skipped: puffa.co.uk never finished loading in the built-in browser (3 attempts, Dec 2026); retry next run.",
+  "checked": "2026-12-26"
  },
  {
   "id": "puma-k",
@@ -4627,7 +4637,9 @@
   "priority": 3,
   "stored_source": "eu.puma.com",
   "lastVerified": "2026-03",
-  "status": "todo"
+  "status": "flagged",
+  "note": "Flagged: product size guides show the adult chart on youth items and the infants' chart (to 3-4 Y) on a 98-122 kids' item; no kids' body chart found.",
+  "checked": "2026-12-26"
  },
  {
   "id": "purebaby-k",
@@ -4636,7 +4648,9 @@
   "priority": 3,
   "stored_source": "purebaby.co.uk",
   "lastVerified": "2026-03",
-  "status": "todo"
+  "status": "flagged",
+  "note": "Flagged: official guide (purebaby.com.au) gives weight and 'up to' height only; no chest or waist.",
+  "checked": "2026-12-26"
  },
  {
   "id": "ralphlauren-k",
@@ -4645,7 +4659,9 @@
   "priority": 3,
   "stored_source": "ralphlauren.co.uk",
   "lastVerified": "2026-03",
-  "status": "todo"
+  "status": "flagged",
+  "note": "Flagged: product-page body charts give height and waist only, no chest; figures recorded in flags.json.",
+  "checked": "2026-12-26"
  },
  {
   "id": "ralphkids-k",

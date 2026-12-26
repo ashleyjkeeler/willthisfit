@@ -1,0 +1,260 @@
+{
+ "id": "protest-k",
+ "checked": "2026-12",
+ "chartYear": "2026",
+ "sources": [
+  {
+   "label": "Official Protest product-page Size guide for Girls jackets (PRTSENNAY JR)",
+   "url": "https://www.protest.eu/en/gb/prtsennay-jr-ski-jacket-juniper-2022-02"
+  },
+  {
+   "label": "Official Protest product-page Size guide for Girls T-shirts (PRTMADELON JR; same body length, chest, waist)",
+   "url": "https://www.protest.eu/en/gb/prtmadelon-jr-t-shirt-true-black-2022-01"
+  },
+  {
+   "label": "Official Protest product-page Size guide for Boys hoodies (PRTTEUN JR)",
+   "url": "https://www.protest.eu/en/gb/prtteun-jr-hoodie-deep-grey-2022-02"
+  }
+ ],
+ "rows": [
+  {
+   "label": "104 (girls)",
+   "height": [
+    102,
+    106
+   ],
+   "chest": [
+    55,
+    57
+   ],
+   "waist": [
+    52,
+    54
+   ],
+   "hips": [
+    58,
+    60
+   ]
+  },
+  {
+   "label": "104 (boys)",
+   "height": [
+    102,
+    106
+   ],
+   "chest": [
+    56,
+    58
+   ],
+   "waist": [
+    52,
+    54
+   ]
+  },
+  {
+   "label": "116 (girls)",
+   "height": [
+    112,
+    118
+   ],
+   "chest": [
+    57,
+    59
+   ],
+   "waist": [
+    54,
+    56
+   ],
+   "hips": [
+    61.5,
+    64.5
+   ]
+  },
+  {
+   "label": "116 (boys)",
+   "height": [
+    112,
+    118
+   ],
+   "chest": [
+    59,
+    62
+   ],
+   "waist": [
+    54,
+    56
+   ]
+  },
+  {
+   "label": "128 (girls)",
+   "height": [
+    124,
+    130
+   ],
+   "chest": [
+    61,
+    65
+   ],
+   "waist": [
+    56,
+    58
+   ],
+   "hips": [
+    66,
+    70
+   ]
+  },
+  {
+   "label": "128 (boys)",
+   "height": [
+    124,
+    130
+   ],
+   "chest": [
+    63,
+    66
+   ],
+   "waist": [
+    57,
+    59
+   ]
+  },
+  {
+   "label": "140 (girls)",
+   "height": [
+    136,
+    142
+   ],
+   "chest": [
+    67,
+    71
+   ],
+   "waist": [
+    59.5,
+    62.5
+   ],
+   "hips": [
+    72,
+    76
+   ]
+  },
+  {
+   "label": "140 (boys)",
+   "height": [
+    136,
+    142
+   ],
+   "chest": [
+    67,
+    71
+   ],
+   "waist": [
+    61,
+    63
+   ]
+  },
+  {
+   "label": "152 (girls)",
+   "height": [
+    148,
+    154
+   ],
+   "chest": [
+    73,
+    77
+   ],
+   "waist": [
+    63.5,
+    66.5
+   ],
+   "hips": [
+    78.5,
+    82.5
+   ]
+  },
+  {
+   "label": "152 (boys)",
+   "height": [
+    148,
+    154
+   ],
+   "chest": [
+    72,
+    76
+   ],
+   "waist": [
+    65,
+    67
+   ]
+  },
+  {
+   "label": "164 (girls)",
+   "height": [
+    160,
+    166
+   ],
+   "chest": [
+    79,
+    83
+   ],
+   "waist": [
+    67,
+    69
+   ],
+   "hips": [
+    84.5,
+    89.5
+   ]
+  },
+  {
+   "label": "164 (boys)",
+   "height": [
+    160,
+    166
+   ],
+   "chest": [
+    77,
+    81
+   ],
+   "waist": [
+    69,
+    71
+   ]
+  },
+  {
+   "label": "176 (girls)",
+   "height": [
+    172,
+    178
+   ],
+   "chest": [
+    85,
+    89
+   ],
+   "waist": [
+    69,
+    71
+   ],
+   "hips": [
+    92.5,
+    97.5
+   ]
+  },
+  {
+   "label": "176 (boys)",
+   "height": [
+    172,
+    178
+   ],
+   "chest": [
+    83,
+    87
+   ],
+   "waist": [
+    73,
+    75
+   ]
+  }
+ ],
+ "audit": "protest.eu/en/size-guide is 404 (UK store is protest.eu/en/gb; no size-guide page in customer service). Product 'Size chart' opens a size guide per product type: sizes 104-176 with body length (stored as height), chest, waist (and hips on the girls' jackets chart), all cm ranges. Girls' T-shirt and jacket charts agree on body length, chest and waist. Boys' figures from the boys' hoodies chart, which has no hips. Old labels were ages with single values: old 4-5y 104-110 57/54 -> 104 = 102-106 cm, chest 55-57 girls / 56-58 boys; old 7-8y 122-128 66/60 -> 128 = 124-130 cm, chest 61-65 girls / 63-66 boys, waist 56-58 / 57-59; old 8-9y 128-134 70/62 -> 140 = 136-142 cm, chest 67-71, waist 59.5-62.5 girls / 61-63 boys. 140 to 176 and girls' hips added; ages and UK/US/EU removed (not printed). Toddler sizes not checked."
+}

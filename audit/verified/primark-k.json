@@ -1,0 +1,198 @@
+{
+ "id": "primark-k",
+ "checked": "2026-12",
+ "chartYear": "2026",
+ "sources": [
+  {
+   "label": "Official Primark product-page Size Guide: Girls Clothing (girls' 1-9yrs sweatshirt; same on a girls' 7-15yrs jogger)",
+   "url": "https://www.primark.com/en-gb/p/1-9yrs-disneys-101-dalmatians-sweatshirt-ecru-991195921108"
+  },
+  {
+   "label": "Official Primark product-page Size Guide: Boys Clothing (boys' 7-15yrs polo jumper)",
+   "url": "https://www.primark.com/en-gb/p/7-15yrs-cotton-polo-jumper-navy-991189773528"
+  }
+ ],
+ "rows": [
+  {
+   "label": "1½–2y",
+   "height": [
+    86,
+    92
+   ],
+   "chest": 52.5,
+   "waist": 50.5,
+   "hips": 53.25
+  },
+  {
+   "label": "2–3y",
+   "height": [
+    92,
+    98
+   ],
+   "chest": 54.25,
+   "waist": 52,
+   "hips": 55.5
+  },
+  {
+   "label": "3–4y",
+   "height": [
+    98,
+    104
+   ],
+   "chest": 56.25,
+   "waist": 53.5,
+   "hips": 58
+  },
+  {
+   "label": "4–5y",
+   "height": [
+    104,
+    110
+   ],
+   "chest": 58.25,
+   "waist": 55,
+   "hips": 60.5
+  },
+  {
+   "label": "5–6y",
+   "height": [
+    110,
+    116
+   ],
+   "chest": 60.5,
+   "waist": 56.5,
+   "hips": 63.25
+  },
+  {
+   "label": "6–7y",
+   "height": [
+    116,
+    122
+   ],
+   "chest": 62.75,
+   "waist": 58,
+   "hips": 66
+  },
+  {
+   "label": "7–8y (girls)",
+   "height": [
+    122,
+    128
+   ],
+   "chest": 67.75,
+   "waist": 59.5,
+   "hips": 69.5
+  },
+  {
+   "label": "7–8y (boys)",
+   "height": [
+    122,
+    128
+   ],
+   "chest": 66,
+   "waist": 61,
+   "hips": 69.25
+  },
+  {
+   "label": "8–9y (girls)",
+   "height": [
+    128,
+    134
+   ],
+   "chest": 70,
+   "waist": 61.5,
+   "hips": 73
+  },
+  {
+   "label": "8–9y (boys)",
+   "height": [
+    128,
+    134
+   ],
+   "chest": 69,
+   "waist": 63.5,
+   "hips": 72
+  },
+  {
+   "label": "9–10y (girls)",
+   "height": [
+    134,
+    140
+   ],
+   "chest": 72.25,
+   "waist": 63.5,
+   "hips": 76.5
+  },
+  {
+   "label": "9–10y (boys)",
+   "height": [
+    134,
+    140
+   ],
+   "chest": 72,
+   "waist": 66,
+   "hips": 75
+  },
+  {
+   "label": "10–11y (girls)",
+   "height": [
+    140,
+    146
+   ],
+   "chest": 75.5,
+   "waist": 65.5,
+   "hips": 80
+  },
+  {
+   "label": "10–11y (boys)",
+   "height": [
+    140,
+    146
+   ],
+   "chest": 75,
+   "waist": 68.25,
+   "hips": 77.8
+  },
+  {
+   "label": "11–12y (girls)",
+   "height": [
+    146,
+    152
+   ],
+   "chest": 78.75,
+   "waist": 67.5,
+   "hips": 83.5
+  },
+  {
+   "label": "11–12y (boys)",
+   "height": [
+    146,
+    152
+   ],
+   "chest": 78,
+   "waist": 70.5,
+   "hips": 80.75
+  },
+  {
+   "label": "12–13y (girls)",
+   "height": [
+    152,
+    158
+   ],
+   "chest": 81.75,
+   "waist": 69.5,
+   "hips": 86.75
+  },
+  {
+   "label": "12–13y (boys)",
+   "height": [
+    152,
+    158
+   ],
+   "chest": 82,
+   "waist": 75.5,
+   "hips": 84.9
+  }
+ ],
+ "audit": "Stored URL primark.com/en-gb/a/size-guides is 404; primark.com/en-gb/size-charts/kids now has only a shoe chart link. Product-page 'Size Guide' prints Girls Clothing and Boys Clothing body charts (cm, inches also printed), 1 1/2-2 to 12-13 years, identical to 6-7 years and separate from 7-8 years. Old 7-8y 65/57 -> girls 67.75/59.5, boys 66/61; old 9-10y 70/61 -> girls 72.25/63.5, boys 72/66; old 11-12y 76/64 -> girls 78.75/67.5, boys 78/70.5; old 13-14y 82/67 removed (the 13-14 and 14-15 rows print height only: 164 cm, and 165 girls / 170 boys). 12-13y and hips added, heights corrected (old 5-6y 104-116 -> 110-116); UK/US/EU removed. A second table maps XS = 9-10, S = 11-12, M = 13-14, L = 14-15 (not stored). cm used: the girls' inch rows have slips (7-8 chest 25 5/8 in vs 67.75 cm; 7-8 waist 22 1/2 in, below 6-7's 22 3/4; 8-9 hip 29 3/4 in vs 73 cm)."
+}
