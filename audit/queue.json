@@ -4670,7 +4670,9 @@
   "priority": 3,
   "stored_source": "ralphlauren.co.uk",
   "lastVerified": "2026-03",
-  "status": "todo"
+  "status": "flagged",
+  "note": "Flagged: duplicate of ralphlauren-k; body chart gives height and waist only, no chest.",
+  "checked": "2026-12-27"
  },
  {
   "id": "reebok-k",
@@ -4679,7 +4681,9 @@
   "priority": 3,
   "stored_source": "reebok.com",
   "lastVerified": "2026-03",
-  "status": "todo"
+  "status": "flagged",
+  "note": "Flagged: no kids' clothing chart; Reebok's kids' range is shoes and socks.",
+  "checked": "2026-12-27"
  },
  {
   "id": "regatta-k",
@@ -4688,7 +4692,9 @@
   "priority": 3,
   "stored_source": "regatta.com",
   "lastVerified": "2026-03",
-  "status": "todo"
+  "status": "verified",
+  "note": "Verified from regatta.com/size-guide (Kids' Unisex Chest Size Chart: height, chest, USA).",
+  "checked": "2026-12-27"
  },
  {
   "id": "reserved-k",
@@ -4697,7 +4703,9 @@
   "priority": 3,
   "stored_source": "reserved.com",
   "lastVerified": "2026-03",
-  "status": "todo"
+  "status": "verified",
+  "note": "Verified from reserved.com/gb/en/help-size-guide (Kids girl/boy tables).",
+  "checked": "2026-12-27"
  },
  {
   "id": "river-k",
@@ -4706,7 +4714,9 @@
   "priority": 3,
   "stored_source": "riverisland.com",
   "lastVerified": "2026-03",
-  "status": "todo"
+  "status": "verified",
+  "note": "Verified from riverisland.com/how-can-we-help/size-guides/girls and /boys (Mini + Single Size Guide).",
+  "checked": "2026-12-27"
  },
  {
   "id": "rockabyrose-k",
@@ -4715,7 +4725,9 @@
   "priority": 3,
   "stored_source": "rockabyelondon.com",
   "lastVerified": "2026-03",
-  "status": "todo"
+  "status": "flagged",
+  "note": "Flagged: rockabyelondon.com fails to load; no official site found for the brand.",
+  "checked": "2026-12-27"
  },
  {
   "id": "saltwater-k",
@@ -4724,7 +4736,9 @@
   "priority": 3,
   "stored_source": "saltwater.co.uk",
   "lastVerified": "2026-03",
-  "status": "todo"
+  "status": "flagged",
+  "note": "Flagged: saltwater.co.uk is an artist's holding page, not a kids' clothing shop.",
+  "checked": "2026-12-27"
  },
  {
   "id": "senseorg-k",
@@ -4733,7 +4747,9 @@
   "priority": 3,
   "stored_source": "sense-organics.com",
   "lastVerified": "2026-03",
-  "status": "todo"
+  "status": "flagged",
+  "note": "Flagged: size guide is an image only (no DOM table).",
+  "checked": "2026-12-27"
  },
  {
   "id": "speedo-k",

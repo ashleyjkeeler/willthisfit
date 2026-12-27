@@ -1,0 +1,23 @@
+{
+ "id": "regatta-k",
+ "checked": "2026-12",
+ "chartYear": "2026",
+ "sources": [
+  {
+   "label": "Official Regatta Size Guide > Kids > Jackets & Trousers (Kids' Unisex Chest Size Chart: Kids' Jackets, Fleeces, Gilets, Shirts & T-Shirts)",
+   "url": "https://www.regatta.com/size-guide/"
+  }
+ ],
+ "rows": [
+  {"label": "2 Years", "us": "2", "height": 92, "chest": [53, 55]},
+  {"label": "3–4 Years", "us": "3–4", "height": [98, 104], "chest": [55, 57]},
+  {"label": "5–6 Years", "us": "5–6", "height": [110, 116], "chest": [59, 61]},
+  {"label": "7–8 Years", "us": "7–8", "height": [122, 128], "chest": [63, 67]},
+  {"label": "9–10 Years", "us": "9–10", "height": [135, 140], "chest": [69, 73]},
+  {"label": "11–12 Years", "us": "11–12", "height": [146, 152], "chest": [75, 79]},
+  {"label": "13 Years", "us": "13", "height": [153, 158], "chest": 82},
+  {"label": "14 Years", "us": "14", "height": [164, 170], "chest": 86},
+  {"label": "15–16 Years", "us": "15–16", "height": [170, 176], "chest": [89, 92]}
+ ],
+ "audit": "Same URL. Regatta's kids' guide has one body chart (Kids' Unisex Chest Size Chart, used for jackets, fleeces, gilets, shirts and T-shirts): height, chest and USA size, 2 Years to 15–16 Years; the page DOM holds no other kids' body table (the rest of the kids' section is hats, gloves and footwear), so no kids' waist chart is published (the 'how to measure' text mentions waist only). Old rows were single years 3–4y to 10–11y with invented waists and odd/even mixing: old 7–8y 66/60 -> 7–8 Years chest 63–67, no waist; old 9–10y 74/64 -> 69–73; old 10–11y 78/66 -> 11–12 Years 75–79. 2 Years, 13, 14 and 15–16 Years added; waist, UK and EU removed (not printed); USA kept as printed."
+}
