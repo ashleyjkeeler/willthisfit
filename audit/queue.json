@@ -4758,7 +4758,9 @@
   "priority": 3,
   "stored_source": "speedo.co.uk",
   "lastVerified": "2026-03",
-  "status": "todo"
+  "status": "verified",
+  "note": "Verified from speedo.com (GB store) product-page size guides: separate girls' and boys' swim charts, cm.",
+  "checked": "2026-12-28"
  },
  {
   "id": "sproetsprout-k",
@@ -4767,7 +4769,9 @@
   "priority": 3,
   "stored_source": "sproetandsprout.com",
   "lastVerified": "2026-03",
-  "status": "todo"
+  "status": "skipped",
+  "note": "Skipped: sproetandsprout.com failed to load (3 attempts, incl. /size-guide and /en/); retry next run.",
+  "checked": "2026-12-28"
  },
  {
   "id": "staccato-k",
@@ -4776,7 +4780,9 @@
   "priority": 3,
   "stored_source": "staccato.com",
   "lastVerified": "2026-03",
-  "status": "todo"
+  "status": "flagged",
+  "note": "Flagged: staccato.com is a Chinese women's shoe/bag brand; no official Staccato kids' site found.",
+  "checked": "2026-12-28"
  },
  {
   "id": "stellamcc-k",
@@ -4785,7 +4791,9 @@
   "priority": 3,
   "stored_source": "stellamccartney.com",
   "lastVerified": "2026-03",
-  "status": "todo"
+  "status": "verified",
+  "note": "Verified from product-page Size Guide (kids 2–14+, height/chest/waist/hip; same on girls' and boys' items).",
+  "checked": "2026-12-28"
  },
  {
   "id": "sunuva-k",
@@ -4794,7 +4802,9 @@
   "priority": 3,
   "stored_source": "sunuva.com",
   "lastVerified": "2026-03",
-  "status": "todo"
+  "status": "flagged",
+  "note": "Flagged: sunuva.com certificate is for a different address (ERR_CERT_COMMON_NAME_INVALID); sunuva.co.uk timed out.",
+  "checked": "2026-12-28"
  },
  {
   "id": "tchibo-k",
@@ -4803,7 +4813,9 @@
   "priority": 3,
   "stored_source": "tchibo.co.uk",
   "lastVerified": "2026-03",
-  "status": "todo"
+  "status": "verified",
+  "note": "Verified from tchibo.de Größentabellen für Babys & Kinder (Jungen/Mädchen, 98/104–170/176); tchibo.co.uk gone.",
+  "checked": "2026-12-28"
  },
  {
   "id": "thenewsociety-k",
@@ -4812,7 +4824,9 @@
   "priority": 3,
   "stored_source": "thenewsociety.com",
   "lastVerified": "2026-03",
-  "status": "todo"
+  "status": "flagged",
+  "note": "Flagged: thenewsociety.com is a domain-for-sale page; no official site found.",
+  "checked": "2026-12-28"
  },
  {
   "id": "thought-k",
@@ -4821,7 +4835,9 @@
   "priority": 3,
   "stored_source": "thoughtclothing.com",
   "lastVerified": "2026-03",
-  "status": "todo"
+  "status": "flagged",
+  "note": "Flagged: site redirects to thoughtsocks.com; kids' range is socks only.",
+  "checked": "2026-12-28"
  },
  {
   "id": "tiger-k",

@@ -1,0 +1,118 @@
+{
+ "id": "stellamcc-k",
+ "checked": "2026-12",
+ "chartYear": "2026",
+ "sources": [
+  {
+   "label": "Official Stella McCartney UK product-page Size Guide (kids' size conversions: years, height, chest, waist, hip), girls' T-shirt",
+   "url": "https://www.stellamccartney.com/gb/en/kids/t-shirts-and-tops/sunrise-ringer-t-shirt-K05744PK13529002.html"
+  },
+  {
+   "label": "Same chart on a boys' T-shirt",
+   "url": "https://www.stellamccartney.com/gb/en/kids/kids-autumn-winter-26/soccer-graphic-t-shirt-K05995PK13524013.html"
+  }
+ ],
+ "rows": [
+  {
+   "label": "2y",
+   "height": [
+    83,
+    89
+   ],
+   "chest": 52,
+   "waist": 48,
+   "hips": 56
+  },
+  {
+   "label": "3y",
+   "height": [
+    90,
+    97
+   ],
+   "chest": 54,
+   "waist": 50,
+   "hips": 58
+  },
+  {
+   "label": "4y",
+   "height": [
+    98,
+    104
+   ],
+   "chest": 56,
+   "waist": 52,
+   "hips": 60
+  },
+  {
+   "label": "5y",
+   "height": [
+    105,
+    110
+   ],
+   "chest": 58,
+   "waist": 53,
+   "hips": 62
+  },
+  {
+   "label": "6y",
+   "height": [
+    111,
+    116
+   ],
+   "chest": 60,
+   "waist": 54,
+   "hips": 64
+  },
+  {
+   "label": "8y",
+   "height": [
+    117,
+    128
+   ],
+   "chest": 64,
+   "waist": 57,
+   "hips": 70
+  },
+  {
+   "label": "10y",
+   "height": [
+    129,
+    140
+   ],
+   "chest": 70,
+   "waist": 61,
+   "hips": 76
+  },
+  {
+   "label": "12y",
+   "height": [
+    141,
+    152
+   ],
+   "chest": 78,
+   "waist": 65,
+   "hips": 82
+  },
+  {
+   "label": "14y",
+   "height": [
+    153,
+    160
+   ],
+   "chest": 82,
+   "waist": 67,
+   "hips": 88
+  },
+  {
+   "label": "14+ (14H)",
+   "height": [
+    161,
+    168
+   ],
+   "chest": 85,
+   "waist": 69,
+   "hips": 92
+  }
+ ],
+ "audit": "Stored /gb/en/kids/size-guide returns 404. Product-page 'Size Guide' (identical on a girls' and a boys' T-shirt) has one kids' chart: YEARS 2, 3, 4, 5, 6, 8, 10, 12, 14, 14+ (sold as 14H) with height range, chest, waist and hip. The table prints no unit; the figures are cm (heights 83–168 can only be cm, and chest/waist/hip sit on the same scale). Unisex. Old 2y 52/50 → 52/48; old 4y 57/52 → 56/52; old 6y 62/55 → 60/54; old 8y 66/58 → 64/57; old 10y 71/61 → 70/61; old 12y 77/64 → 78/65. Ages 3 and 5, 14 and 14+, hips and height ranges added (old single heights 90…152 replaced); UK/EU/US removed (not printed)."
+}

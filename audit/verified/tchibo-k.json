@@ -1,0 +1,222 @@
+{
+ "id": "tchibo-k",
+ "checked": "2026-12",
+ "chartYear": "2026",
+ "sources": [
+  {
+   "label": "Official Tchibo Größentabellen für Babys & Kinder (tchibo.de): Jungen and Mädchen tables, cm",
+   "url": "https://www.tchibo.de/c/ratgeber-fashion-style-groessenratgeber-groessenratgeber-fuer-babys-kinder"
+  }
+ ],
+ "rows": [
+  {
+   "label": "98/104",
+   "eu": "98/104",
+   "chest": [
+    54,
+    58
+   ],
+   "waist": [
+    52,
+    55
+   ],
+   "hips": [
+    58,
+    62
+   ]
+  },
+  {
+   "label": "110/116 (girls)",
+   "eu": "110/116",
+   "chest": [
+    58,
+    62
+   ],
+   "waist": [
+    55,
+    57
+   ],
+   "hips": [
+    62,
+    67
+   ]
+  },
+  {
+   "label": "110/116 (boys)",
+   "eu": "110/116",
+   "chest": [
+    58,
+    62
+   ],
+   "waist": [
+    55,
+    57
+   ],
+   "hips": [
+    62,
+    66
+   ]
+  },
+  {
+   "label": "122/128 (girls)",
+   "eu": "122/128",
+   "chest": [
+    62,
+    68
+   ],
+   "waist": [
+    57,
+    60
+   ],
+   "hips": [
+    67,
+    73
+   ]
+  },
+  {
+   "label": "122/128 (boys)",
+   "eu": "122/128",
+   "chest": [
+    62,
+    67
+   ],
+   "waist": [
+    57,
+    61
+   ],
+   "hips": [
+    66,
+    70
+   ]
+  },
+  {
+   "label": "134/140 (girls)",
+   "eu": "134/140",
+   "chest": [
+    68,
+    74
+   ],
+   "waist": [
+    60,
+    63
+   ],
+   "hips": [
+    73,
+    80
+   ]
+  },
+  {
+   "label": "134/140 (boys)",
+   "eu": "134/140",
+   "chest": [
+    67,
+    74
+   ],
+   "waist": [
+    61,
+    65
+   ],
+   "hips": [
+    70,
+    76
+   ]
+  },
+  {
+   "label": "146/152 (girls)",
+   "eu": "146/152",
+   "chest": [
+    74,
+    80
+   ],
+   "waist": [
+    63,
+    66
+   ],
+   "hips": [
+    80,
+    86
+   ]
+  },
+  {
+   "label": "146/152 (boys)",
+   "eu": "146/152",
+   "chest": [
+    74,
+    81
+   ],
+   "waist": [
+    65,
+    70
+   ],
+   "hips": [
+    76,
+    85
+   ]
+  },
+  {
+   "label": "158/164 (girls)",
+   "eu": "158/164",
+   "chest": [
+    80,
+    85
+   ],
+   "waist": [
+    66,
+    68
+   ],
+   "hips": [
+    86,
+    90
+   ]
+  },
+  {
+   "label": "158/164 (boys)",
+   "eu": "158/164",
+   "chest": [
+    81,
+    89
+   ],
+   "waist": [
+    70,
+    75
+   ],
+   "hips": [
+    85,
+    92
+   ]
+  },
+  {
+   "label": "170/176 (girls)",
+   "eu": "170/176",
+   "chest": [
+    85,
+    90
+   ],
+   "waist": [
+    68,
+    70
+   ],
+   "hips": [
+    90,
+    94
+   ]
+  },
+  {
+   "label": "170/176 (boys)",
+   "eu": "170/176",
+   "chest": [
+    89,
+    95
+   ],
+   "waist": [
+    75,
+    80
+   ],
+   "hips": [
+    92,
+    97
+   ]
+  }
+ ],
+ "audit": "tchibo.co.uk no longer loads (Tchibo no longer trades online in the UK); the brand's own German site has a kids' size guide with separate Jungen (boys) and Mädchen (girls) tables in double sizes 98/104 to 170/176, each with chest, waist and hip ranges in cm. Identical at 98/104; from 110/116 the hip (and from 122/128 all) ranges differ, so separate rows. The size column is headed 'Größe / Körperhöhe in cm' but gives only the two size numbers, so no height is stored (EU size kept). The baby table (38/44 to 86/92) gives age, weight and head circumference only, so not stored. Old 3–4y 54/52 → 98/104 54–58/52–55; old 6–7y 63/58 → 122/128 girls 62–68/57–60, boys 62–67/57–61; old 8–9y 70/62 → 134/140 girls 68–74/60–63, boys 67–74/61–65; old 9–10y 74/64 → same 134/140 row. Old single-age rows (one size per year, from an unconfirmed source) replaced by Tchibo's double sizes; hips and 146/152 to 170/176 added; UK/US removed."
+}

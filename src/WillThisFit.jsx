@@ -47,7 +47,7 @@ const CONFIG = {
   DEMO_MODE: false,
 };
 const GOOGLE_READY = /\.apps\.googleusercontent\.com$/.test(CONFIG.GOOGLE_CLIENT_ID);
-export const APP_VERSION = "v1.6.21";
+export const APP_VERSION = "v1.6.22";
 
 // ─── URL AUDIT REPORT (2026-03) ─────────────────────────────────────────────
 // Systematic review of all size chart source URLs. Network fetch not possible
@@ -7014,6 +7014,7 @@ const KIDS_BRANDS = [
     sources:[{label:"Official size guide",url:"https://thenewsociety.com/pages/size-guide",checked:"2026-03"}],
     notes:"Barcelona-based sustainable children's brand. Beautiful minimalist designs in certified organic cotton and linen. EU sizing, very slim European cut — size up 2 years vs UK. Premium quality with strong second-hand resale value.",
     fit:"Slim European — size UP 2 years vs UK", inconsistencyWarning:true, confidence:78,
+    auditFlag:"Not verified: thenewsociety.com is now a 'domain for sale' page (Dec 2026) and no other official The New Society site could be found (the brand is sold through retailers). These figures are unverified.", verifiedBy:"unverified",
     sizes:[
       {label:"2y",uk:"3–4",eu:"92",us:"2T",height:"86–92",chest:52,waist:51},
       {label:"4y",uk:"5–6",eu:"104",us:"4",height:"98–104",chest:56,waist:53},
@@ -7802,19 +7803,26 @@ const KIDS_BRANDS = [
 ],
   },
   {
-    id:"tchibo-k", name:"Tchibo (Kids)", origin:"DE", tier:"value", lastVerified:"2026-03", chartYear:"2026",
-    sources:[{label:"Official size guide",url:"https://www.tchibo.co.uk/t/content-size-guide",checked:"2026-03"}],
+    id:"tchibo-k", name:"Tchibo (Kids)", origin:"DE", tier:"value", lastVerified:"2026-12", chartYear:"2026",
+    sources:[{label:"Official Tchibo Größentabellen für Babys & Kinder (tchibo.de): Jungen and Mädchen tables, cm",url:"https://www.tchibo.de/c/ratgeber-fashion-style-groessenratgeber-groessenratgeber-fuer-babys-kinder",checked:"2026-12"}],
     notes:"German multi-category retailer with good-value kids' clothing. EU sizing, comfortable regular fit. Sold in stores and online. Very practical everyday wear at low prices. Easy to size — true to EU/height.",
     fit:"Comfortable EU sizing — true to height", inconsistencyWarning:false, confidence:71,
+    verifiedBy:"official-page",
     sizes:[
-      {label:"3–4y",uk:"3–4",eu:"98–104",us:"3–4",height:"98–104",chest:54,waist:52},
-      {label:"4–5y",uk:"4–5",eu:"104–110",us:"4–5",height:"104–110",chest:57,waist:54},
-      {label:"5–6y",uk:"5–6",eu:"110–116",us:"5–6",height:"110–116",chest:60,waist:56},
-      {label:"6–7y",uk:"6–7",eu:"116–122",us:"6–7",height:"116–122",chest:63,waist:58},
-      {label:"7–8y",uk:"7–8",eu:"122–128",us:"7–8",height:"122–128",chest:66,waist:60},
-      {label:"8–9y",uk:"8–9",eu:"128–134",us:"8–9",height:"128–134",chest:70,waist:62},
-      {label:"9–10y",uk:"9–10",eu:"134–140",us:"9–10",height:"134–140",chest:74,waist:64},
-],
+      {label:"98/104",eu:"98/104",chest:56,waist:53.5,hips:60,rng:{chest:[54,58],waist:[52,55],hips:[58,62]}},
+      {label:"110/116 (girls)",eu:"110/116",chest:60,waist:56,hips:64.5,rng:{chest:[58,62],waist:[55,57],hips:[62,67]}},
+      {label:"110/116 (boys)",eu:"110/116",chest:60,waist:56,hips:64,rng:{chest:[58,62],waist:[55,57],hips:[62,66]}},
+      {label:"122/128 (girls)",eu:"122/128",chest:65,waist:58.5,hips:70,rng:{chest:[62,68],waist:[57,60],hips:[67,73]}},
+      {label:"122/128 (boys)",eu:"122/128",chest:64.5,waist:59,hips:68,rng:{chest:[62,67],waist:[57,61],hips:[66,70]}},
+      {label:"134/140 (girls)",eu:"134/140",chest:71,waist:61.5,hips:76.5,rng:{chest:[68,74],waist:[60,63],hips:[73,80]}},
+      {label:"134/140 (boys)",eu:"134/140",chest:70.5,waist:63,hips:73,rng:{chest:[67,74],waist:[61,65],hips:[70,76]}},
+      {label:"146/152 (girls)",eu:"146/152",chest:77,waist:64.5,hips:83,rng:{chest:[74,80],waist:[63,66],hips:[80,86]}},
+      {label:"146/152 (boys)",eu:"146/152",chest:77.5,waist:67.5,hips:80.5,rng:{chest:[74,81],waist:[65,70],hips:[76,85]}},
+      {label:"158/164 (girls)",eu:"158/164",chest:82.5,waist:67,hips:88,rng:{chest:[80,85],waist:[66,68],hips:[86,90]}},
+      {label:"158/164 (boys)",eu:"158/164",chest:85,waist:72.5,hips:88.5,rng:{chest:[81,89],waist:[70,75],hips:[85,92]}},
+      {label:"170/176 (girls)",eu:"170/176",chest:87.5,waist:69,hips:92,rng:{chest:[85,90],waist:[68,70],hips:[90,94]}},
+      {label:"170/176 (boys)",eu:"170/176",chest:92,waist:77.5,hips:94.5,rng:{chest:[89,95],waist:[75,80],hips:[92,97]}},
+    ],
   },
   {
     id:"decathlon-k", name:"Decathlon (Kids)", origin:"FR", tier:"value", lastVerified:"2026-12", chartYear:"2026",
@@ -7999,17 +8007,22 @@ const KIDS_BRANDS = [
     ],
   },
   {
-    id:"stellamcc-k", name:"Stella McCartney Kids", origin:"UK", tier:"premium", lastVerified:"2026-03", chartYear:"2026",
-    sources:[{label:"Official size guide",url:"https://www.stellamccartney.com/gb/en/kids/size-guide",checked:"2026-03"}],
+    id:"stellamcc-k", name:"Stella McCartney Kids", origin:"UK", tier:"premium", lastVerified:"2026-12", chartYear:"2026",
+    sources:[{label:"Official Stella McCartney UK product-page Size Guide (kids' size conversions: years, height, chest, waist, hip), girls' T-shirt",url:"https://www.stellamccartney.com/gb/en/kids/t-shirts-and-tops/sunrise-ringer-t-shirt-K05744PK13529002.html",checked:"2026-12"},{label:"Same chart on a boys' T-shirt",url:"https://www.stellamccartney.com/gb/en/kids/kids-autumn-winter-26/soccer-graphic-t-shirt-K05995PK13524013.html",checked:"2026-12"}],
     notes:"Luxury sustainable kids label from Stella McCartney. Ethical materials and production, classic silhouettes with a relaxed British fit. Sizing by age runs true for average UK children. Excellent secondhand find — pieces are timeless and quality is exceptional.",
     fit:"True to UK age — relaxed British fit", inconsistencyWarning:false, confidence:80,
+    verifiedBy:"official-page",
     sizes:[
-      {label:"2y",uk:"2",eu:"92",us:"2T",height:"90",chest:52,waist:50},
-      {label:"4y",uk:"4",eu:"104",us:"4T",height:"104",chest:57,waist:52},
-      {label:"6y",uk:"6",eu:"116",us:"6",height:"116",chest:62,waist:55},
-      {label:"8y",uk:"8",eu:"128",us:"8",height:"128",chest:66,waist:58},
-      {label:"10y",uk:"10",eu:"140",us:"10",height:"140",chest:71,waist:61},
-      {label:"12y",uk:"12",eu:"152",us:"12",height:"152",chest:77,waist:64},
+      {label:"2y",chest:52,waist:48,hips:56,height:86,rng:{height:[83,89]}},
+      {label:"3y",chest:54,waist:50,hips:58,height:93.5,rng:{height:[90,97]}},
+      {label:"4y",chest:56,waist:52,hips:60,height:101,rng:{height:[98,104]}},
+      {label:"5y",chest:58,waist:53,hips:62,height:107.5,rng:{height:[105,110]}},
+      {label:"6y",chest:60,waist:54,hips:64,height:113.5,rng:{height:[111,116]}},
+      {label:"8y",chest:64,waist:57,hips:70,height:122.5,rng:{height:[117,128]}},
+      {label:"10y",chest:70,waist:61,hips:76,height:134.5,rng:{height:[129,140]}},
+      {label:"12y",chest:78,waist:65,hips:82,height:146.5,rng:{height:[141,152]}},
+      {label:"14y",chest:82,waist:67,hips:88,height:156.5,rng:{height:[153,160]}},
+      {label:"14+ (14H)",chest:85,waist:69,hips:92,height:164.5,rng:{height:[161,168]}},
     ],
   },
   {
@@ -8200,6 +8213,7 @@ const KIDS_BRANDS = [
     sources:[{label:"Official size guide",url:"https://www.sunuva.com/size-guide",checked:"2026-03"}],
     notes:"British luxury swimwear and holiday clothing brand. UPF50+ fabric, vibrant prints. UK age sizing true to size — swimwear has good stretch. An excellent secondhand find as swimwear barely wears out and the prints are distinctive.",
     fit:"True to UK age — swimwear has generous stretch", inconsistencyWarning:false, confidence:72,
+    auditFlag:"Not verified: sunuva.com would not load because its security certificate belongs to a different address, and sunuva.co.uk did not finish loading (Dec 2026), so no official Sunuva size guide could be read. These figures are unverified.", verifiedBy:"unverified",
     sizes:[
       {label:"3–4y",uk:"3–4",eu:"98–104",us:"3–4",height:"98–104",chest:55,waist:53},
       {label:"4–5y",uk:"4–5",eu:"104–110",us:"4–5",height:"104–110",chest:57,waist:55},
@@ -8538,6 +8552,7 @@ const KIDS_BRANDS = [
     sources:[{label:"Official size guide",url:"https://www.staccato.com/size-guide",checked:"2026-03"}],
     notes:"Chinese kids fashion brand with European sizing conventions. EU height-based sizing — runs true. Growing on UK secondhand platforms. Good quality for the price point.",
     fit:"True to EU height", inconsistencyWarning:false, confidence:70,
+    auditFlag:"Not verified: staccato.com is now the store of a Chinese women's shoe and bag brand (STACCATO, shop.staccato.com) with no kidswear or kids' size guide (Dec 2026). The German children's label Staccato is sold through retailers, and no official Staccato kids' site could be found. These figures are unverified and the entry may mix two different brands.", verifiedBy:"unverified",
     sizes:[
       {label:"3–4y",uk:"3–4",eu:"98–104",us:"3–4",height:"98–104",chest:54,waist:52},
       {label:"4–5y",uk:"4–5",eu:"104–110",us:"4–5",height:"104–110",chest:57,waist:54},
@@ -8552,6 +8567,7 @@ const KIDS_BRANDS = [
     sources:[{label:"Official size guide",url:"https://www.thoughtclothing.com/pages/size-guide",checked:"2026-03"}],
     notes:"UK ethical brand using bamboo, organic cotton and recycled fibres. Small kids range with UK age sizing — true to size, comfortable and relaxed fit. A rare sustainable brand doing kids — sought after secondhand.",
     fit:"True to UK age — relaxed comfortable fit", inconsistencyWarning:false, confidence:81,
+    auditFlag:"No official chart: Thought's old site now redirects to thoughtsocks.com, whose kids' range is socks only (no kids' clothing or kids' size chart, Dec 2026). These figures are unverified.", verifiedBy:"unverified",
     sizes:[
       {label:"3–4y",uk:"3–4",eu:"98/104",us:"4T",height:"98–104",chest:55,waist:52},
       {label:"5–6y",uk:"5–6",eu:"110/116",us:"6",height:"110–116",chest:60,waist:54},
@@ -8626,16 +8642,29 @@ const KIDS_BRANDS = [
 ],
   },
   {
-    id:"speedo-k", name:"Speedo Kids", origin:"AU", tier:"sports", lastVerified:"2026-03", chartYear:"2026",
-    sources:[{label:"Official size guide",url:"https://www.speedo.co.uk/size-guide",checked:"2026-03"}],
+    id:"speedo-k", name:"Speedo Kids", origin:"AU", tier:"sports", lastVerified:"2026-12", chartYear:"2026",
+    sources:[{label:"Official Speedo UK store (speedo.com, GB/GBP) product-page Size guide: girls' swimwear, CM tab (inches in _in)",url:"https://speedo.com/products/girls-endurance-medalist-swimsuit-black-8134570001",checked:"2026-12"},{label:"Same girls' chart on a second girls' swimsuit",url:"https://speedo.com/collections/girls-one-piece/products/girls-placement-muscleback-swimsuit-black-peach-80832418692",checked:"2026-12"},{label:"Official Speedo product-page Size guide: boys' swimwear, CM tab, plus size conversion table (USA, EU height)",url:"https://speedo.com/products/boys-medley-logo-jammer-navy-blue-812411003",checked:"2026-12"}],
     notes:"Global swimming brand. Kids swimwear sized by age but fit depends on build — sizing runs slightly small vs UK age, especially for swimsuits. Check chest measurement for accuracy. Swim shorts fit more generously.",
     fit:"Swimsuits run small — size up one; shorts true to age", inconsistencyWarning:true, confidence:83,
+    verifiedBy:"official-page",
     sizes:[
-      {label:"4–5y",uk:"4–5",eu:"110",us:"5",height:"104–110",chest:57,waist:53},
-      {label:"6–7y",uk:"6–7",eu:"116/122",us:"7",height:"110–122",chest:61,waist:55},
-      {label:"8–9y",uk:"8–9",eu:"128/134",us:"9",height:"122–134",chest:65,waist:57},
-      {label:"10–11y",uk:"10–11",eu:"140/146",us:"11",height:"134–146",chest:71,waist:61},
-      {label:"12–13y",uk:"12–13",eu:"152/158",us:"13",height:"146–158",chest:77,waist:64},
+      {label:"4 Yrs (Speedo 22, girls)",chest:55.5,waist:53,hips:58},
+      {label:"5–6 Yrs (Speedo 24, girls)",chest:61,waist:56,hips:64},
+      {label:"7 Yrs (Speedo 26, girls)",chest:64,waist:57,hips:66},
+      {label:"7–8 Yrs (Speedo 26, girls)",chest:66.5,waist:59,hips:70},
+      {label:"9–10 Yrs (Speedo 28, girls)",chest:72,waist:62,hips:76},
+      {label:"11–12 Yrs (Speedo 30, girls)",chest:77.5,waist:65,hips:84},
+      {label:"13–14 Yrs (Speedo 32, girls)",chest:84,waist:69,hips:90},
+      {label:"15–16 Yrs (Speedo 34, girls)",chest:90.5,waist:73,hips:96},
+      {label:"17–18 Yrs (Speedo 36, girls)",chest:97,waist:77,hips:102},
+      {label:"2 Yrs (Speedo 20, boys)",us:"2/3 Yrs",eu:"92",chest:49.5,waist:48,hips:55},
+      {label:"4 Yrs (Speedo 22, boys)",us:"4/5 Yrs",eu:"104",chest:54.5,waist:53.5,hips:60},
+      {label:"5–6 Yrs (Speedo 24, boys)",us:"6/7 Yrs",eu:"116",chest:60,waist:58,hips:65},
+      {label:"7–8 Yrs (Speedo 26, boys)",us:"8/9 Yrs",eu:"128",chest:65.5,waist:61.5,hips:70},
+      {label:"9–10 Yrs (Speedo 28, boys)",us:"10/12 Yrs",eu:"140",chest:71,waist:66,hips:75},
+      {label:"11–12 Yrs (Speedo 30, boys)",us:"14/16 Yrs",eu:"152",chest:78,waist:71,hips:81.5},
+      {label:"13–14 Yrs (Speedo 32, boys)",us:"16/18 Yrs",eu:"164",chest:84,waist:76,hips:88},
+      {label:"15–16 Yrs (Speedo 34, boys)",us:"18/20 Yrs",eu:"176",chest:91,waist:81,hips:94.5},
     ],
   },
   {
@@ -13537,6 +13566,7 @@ function MeasureGuideModal({ gender, onClose }) {
 
 // ─── ABOUT MODAL ─────────────────────────────────────────────────────────────
 const CHANGELOG = [
+  ["v1.6.22","2026-12-28","Data audit, batch 56 (kids' brands): Speedo Kids, Stella McCartney Kids and Tchibo (Kids) re-checked against the brands' own size guides and corrected (e.g. Speedo now has its separate girls' and boys' swim charts, so 9–10 Yrs is a 72 cm chest and 62 cm waist for girls and 71/66 for boys, not 71/61, with hips and sizes up to 17–18 Yrs for girls; Stella McCartney now runs 2 to 14+ years with height ranges and hips, so 12y is a 78 cm chest and 65 cm waist, not 77/64; Tchibo now uses its own double sizes 98/104 to 170/176 with separate girls' and boys' ranges, e.g. 134/140 is a 68–74 cm chest for girls and 67–74 for boys). Staccato (Kids), Sunuva, The New Society and Thought Clothing (Kids) flagged: their old sites now belong to a different brand, are for sale, sell socks only, or would not load, so those figures stay marked unverified. Sproet & Sprout skipped (site would not load) and will be retried."],
   ["v1.6.21","2026-12-27","Data audit, batch 55 (kids' brands): Regatta (Kids), Reserved Kids and River Island Kids re-checked against the brands' own size guides and corrected (e.g. Regatta publishes height and chest only, so its kids' rows now run 2 Years to 15–16 Years with chest ranges such as 7–8 Years 63–67 cm and no waist; Reserved now uses its single heights with separate girls' and boys' rows from 7–8 yrs, so 10 yrs (146 cm) is a 74 cm chest with a 63 cm waist for girls and 65 for boys, not 73/62; River Island now uses its Mini and single-size charts, so size 10 (140 cm) is 71.5/62 for girls and 71/63.5 for boys, and hips are added). Ralph Lauren Kids (Polo), Reebok Kids, Rock A Bye Rosie, Saltwater and Sense Organics flagged: no readable official kids' body chart was found (height and waist only, shoes only, site gone or unrelated, or an image-only guide), so those figures stay marked unverified."],
   ["v1.6.20","2026-12-26","Data audit, batch 54 (kids' brands): Polarn O. Pyret, Polarn O. Pyret (Extra), Primark (Kids) and Protest (Kids) re-checked against the brands' own size guides and corrected (e.g. Polarn O. Pyret now uses its single height sizes from Premature to 152, so 140 (9–10y) is a 72 cm chest with a 64 cm waist, not 61, and hips and inside leg are added; Primark now has separate girls' and boys' rows from 7–8y, so 9–10y is a 72.25 cm chest with a 63.5 cm waist for girls and 72/66 for boys, not 70/61; Protest now uses its sizes 104–176 with ranges, so 128 is a 61–65 cm chest for girls and 63–66 for boys). Puma Kids, Purebaby and Ralph Lauren (Kids) flagged: their official guides print no usable kids' chest measurements, so those figures stay marked unverified. Puffa Kids skipped (site would not load)."],
   ["v1.6.19","2026-12-26","Data audit, batch 53 (kids' brands): Next, Nike Kids and Petit Bateau re-checked against the brands' own size guides and corrected (e.g. Next now uses its single sizes 3–16 years with separate girls' and boys' rows from 8y, so 12y is a 79 cm chest with a 64 cm waist for girls and 68 for boys, not 65; Nike older kids now use its Kids Fit scale XS–XL+, with M a 70–77 cm chest and 62–68 cm waist, not 72/65; Petit Bateau 12Y is a 78 cm chest and 65 cm waist, not 76/63, and now runs N46 to 18Y with hips). Flagged as unverified: Next (Baby & Toddler), Organic Basics (Kids), OshKosh B'Gosh and Piccalilly, whose official sites give no chest chart for these sizes, no longer sell kidswear or don't load. Piccolo skipped (site not loading) and will be retried."],

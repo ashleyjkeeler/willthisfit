@@ -1,0 +1,225 @@
+{
+ "id": "speedo-k",
+ "checked": "2026-12",
+ "chartYear": "2026",
+ "sources": [
+  {
+   "label": "Official Speedo UK store (speedo.com, GB/GBP) product-page Size guide: girls' swimwear, CM tab (inches in _in)",
+   "url": "https://speedo.com/products/girls-endurance-medalist-swimsuit-black-8134570001"
+  },
+  {
+   "label": "Same girls' chart on a second girls' swimsuit",
+   "url": "https://speedo.com/collections/girls-one-piece/products/girls-placement-muscleback-swimsuit-black-peach-80832418692"
+  },
+  {
+   "label": "Official Speedo product-page Size guide: boys' swimwear, CM tab, plus size conversion table (USA, EU height)",
+   "url": "https://speedo.com/products/boys-medley-logo-jammer-navy-blue-812411003"
+  }
+ ],
+ "rows": [
+  {
+   "label": "4 Yrs (Speedo 22, girls)",
+   "chest": 55.5,
+   "waist": 53,
+   "hips": 58,
+   "_in": {
+    "chest": "22.0",
+    "waist": "21.0",
+    "hips": "23.0"
+   }
+  },
+  {
+   "label": "5–6 Yrs (Speedo 24, girls)",
+   "chest": 61,
+   "waist": 56,
+   "hips": 64,
+   "_in": {
+    "chest": "24.0",
+    "waist": "22.0",
+    "hips": "25.0"
+   }
+  },
+  {
+   "label": "7 Yrs (Speedo 26, girls)",
+   "chest": 64,
+   "waist": 57,
+   "hips": 66,
+   "_in": {
+    "chest": "25",
+    "waist": "22.5",
+    "hips": "26.5"
+   }
+  },
+  {
+   "label": "7–8 Yrs (Speedo 26, girls)",
+   "chest": 66.5,
+   "waist": 59,
+   "hips": 70,
+   "_in": {
+    "chest": "26.0",
+    "waist": "23.0",
+    "hips": "27.5"
+   }
+  },
+  {
+   "label": "9–10 Yrs (Speedo 28, girls)",
+   "chest": 72,
+   "waist": 62,
+   "hips": 76,
+   "_in": {
+    "chest": "28.5",
+    "waist": "24.5",
+    "hips": "30.0"
+   }
+  },
+  {
+   "label": "11–12 Yrs (Speedo 30, girls)",
+   "chest": 77.5,
+   "waist": 65,
+   "hips": 84,
+   "_in": {
+    "chest": "30.5",
+    "waist": "25.5",
+    "hips": "33.0"
+   }
+  },
+  {
+   "label": "13–14 Yrs (Speedo 32, girls)",
+   "chest": 84,
+   "waist": 69,
+   "hips": 90,
+   "_in": {
+    "chest": "33.0",
+    "waist": "27.0",
+    "hips": "35.5"
+   }
+  },
+  {
+   "label": "15–16 Yrs (Speedo 34, girls)",
+   "chest": 90.5,
+   "waist": 73,
+   "hips": 96,
+   "_in": {
+    "chest": "35.5",
+    "waist": "28.5",
+    "hips": "38.0"
+   }
+  },
+  {
+   "label": "17–18 Yrs (Speedo 36, girls)",
+   "chest": 97,
+   "waist": 77,
+   "hips": 102,
+   "_in": {
+    "chest": "38",
+    "waist": "30.5",
+    "hips": "40"
+   }
+  },
+  {
+   "label": "2 Yrs (Speedo 20, boys)",
+   "us": "2/3 Yrs",
+   "eu": "92",
+   "chest": 49.5,
+   "waist": 48,
+   "hips": 55,
+   "_in": {
+    "chest": "19.5",
+    "waist": "19",
+    "hips": "21.5"
+   }
+  },
+  {
+   "label": "4 Yrs (Speedo 22, boys)",
+   "us": "4/5 Yrs",
+   "eu": "104",
+   "chest": 54.5,
+   "waist": 53.5,
+   "hips": 60,
+   "_in": {
+    "chest": "21.5",
+    "waist": "21",
+    "hips": "23.5"
+   }
+  },
+  {
+   "label": "5–6 Yrs (Speedo 24, boys)",
+   "us": "6/7 Yrs",
+   "eu": "116",
+   "chest": 60,
+   "waist": 58,
+   "hips": 65,
+   "_in": {
+    "chest": "23.5",
+    "waist": "23",
+    "hips": "25.5"
+   }
+  },
+  {
+   "label": "7–8 Yrs (Speedo 26, boys)",
+   "us": "8/9 Yrs",
+   "eu": "128",
+   "chest": 65.5,
+   "waist": 61.5,
+   "hips": 70,
+   "_in": {
+    "chest": "25.5",
+    "waist": "24",
+    "hips": "27.5"
+   }
+  },
+  {
+   "label": "9–10 Yrs (Speedo 28, boys)",
+   "us": "10/12 Yrs",
+   "eu": "140",
+   "chest": 71,
+   "waist": 66,
+   "hips": 75,
+   "_in": {
+    "chest": "28",
+    "waist": "26",
+    "hips": "29.5"
+   }
+  },
+  {
+   "label": "11–12 Yrs (Speedo 30, boys)",
+   "us": "14/16 Yrs",
+   "eu": "152",
+   "chest": 78,
+   "waist": 71,
+   "hips": 81.5,
+   "_in": {
+    "chest": "30.5",
+    "waist": "28",
+    "hips": "32"
+   }
+  },
+  {
+   "label": "13–14 Yrs (Speedo 32, boys)",
+   "us": "16/18 Yrs",
+   "eu": "164",
+   "chest": 84,
+   "waist": 76,
+   "hips": 88,
+   "_in": {
+    "chest": "33",
+    "waist": "30",
+    "hips": "34.5"
+   }
+  },
+  {
+   "label": "15–16 Yrs (Speedo 34, boys)",
+   "us": "18/20 Yrs",
+   "eu": "176",
+   "chest": 91,
+   "waist": 81,
+   "hips": 94.5,
+   "_in": {
+    "chest": "36",
+    "waist": "32",
+    "hips": "37"
+   }
+  }
+ ],
+ "audit": "speedo.co.uk/size-guide and speedo.co.uk would not load (50 s timeouts); speedo.com is Speedo's own store serving GB/GBP, and its /pages/size-guides buyers' guide has no tables, pointing to each product's Size guide. Girls' and boys' swim charts differ (separate rows). Girls' chart: Speedo sizes 22–36 = 4 Yrs to 17–18 Yrs, chest/waist/hips; size 26 is printed twice (7 Yrs and 7-8 Yrs), both kept. Boys' chart: Speedo sizes 20–34 = 2 Yrs to 15–16 Yrs, with USA and EU (cm height) from the boys' conversion table; the girls' guide has no conversion table, so no US/EU on girls' rows. The cm tab was stored as printed (it does not always equal inches x 2.54, e.g. girls 4 Yrs 22 in vs 55.5 cm). Old ages did not line up with Speedo's: old 4–5y 57/53 → 4 Yrs girls 55.5/53, boys 54.5/53.5; old 6–7y 61/55 → 5–6 Yrs girls 61/56, boys 60/58; old 10–11y 71/61 → 9–10 Yrs girls 72/62, boys 71/66; old 12–13y 77/64 → 11–12 Yrs girls 77.5/65, boys 78/71. Hips, 2 Yrs boys and 13–14 to 17–18 Yrs added; old height ranges and UK/EU/US mappings removed (Speedo prints no height on the girls' chart)."
+}
