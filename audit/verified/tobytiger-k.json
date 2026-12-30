@@ -1,0 +1,136 @@
+{
+ "id": "tobytiger-k",
+ "sources": [
+  {
+   "label": "Official Toby Tiger size guide (Tops and Bottoms tables, cm)",
+   "url": "https://www.tobytiger.co.uk/pages/size-guide"
+  }
+ ],
+ "rows": [
+  {
+   "label": "0–3m",
+   "eu": "56",
+   "chest": 42.5,
+   "waist": 43
+  },
+  {
+   "label": "3–6m",
+   "eu": "68",
+   "height": [
+    56,
+    68
+   ],
+   "chest": 45.5,
+   "waist": 45
+  },
+  {
+   "label": "6–12m",
+   "eu": "80",
+   "height": [
+    68,
+    80
+   ],
+   "chest": 49,
+   "waist": 49
+  },
+  {
+   "label": "12–18m",
+   "eu": "86",
+   "height": [
+    80,
+    86
+   ],
+   "chest": 51,
+   "waist": 50.5
+  },
+  {
+   "label": "18–24m",
+   "eu": "92",
+   "height": [
+    86,
+    92
+   ],
+   "chest": 51,
+   "waist": 50.5
+  },
+  {
+   "label": "1–2y",
+   "eu": "92",
+   "height": [
+    80,
+    92
+   ],
+   "chest": 51,
+   "waist": 50.5
+  },
+  {
+   "label": "2–3y",
+   "eu": "98",
+   "height": [
+    92,
+    98
+   ],
+   "chest": 54,
+   "waist": 52,
+   "hips": 56
+  },
+  {
+   "label": "3–4y",
+   "eu": "104",
+   "height": [
+    98,
+    104
+   ],
+   "chest": 56,
+   "waist": 54,
+   "hips": 60
+  },
+  {
+   "label": "4–5y",
+   "eu": "110",
+   "height": [
+    104,
+    110
+   ],
+   "chest": 58,
+   "waist": 55,
+   "hips": 62
+  },
+  {
+   "label": "5–6y",
+   "eu": "116",
+   "height": [
+    110,
+    116
+   ],
+   "chest": 61,
+   "waist": 56,
+   "hips": 64
+  },
+  {
+   "label": "6–7y",
+   "eu": "122",
+   "height": [
+    116,
+    122
+   ],
+   "chest": 63,
+   "waist": 57,
+   "hips": 66
+  },
+  {
+   "label": "7–8y",
+   "eu": "128",
+   "height": [
+    122,
+    128
+   ],
+   "chest": 64,
+   "waist": 59,
+   "hips": 68
+  }
+ ],
+ "audit": "Stored /size-guide moved to /pages/size-guide. TOPS table: size, EU, height range, chest, waist, 0-3m to 7-8y; hip taken from the BOTTOMS table on the same page (same size rows; hip printed from 2-3y only). The tops row printed '18-24cm' is stored as 18–24m (the bottoms table prints 18-24m with the same EU 92 / height 86-92). 0-3m height is 'up to 56cm' (no lower bound), so no height stored for it. Old 0–3m 40/40 → 42.5/43; old 6–12m 46/44 → 49/49; old 1–2y 51/49 → 51/50.5; old 3–4y 57/53 → 56/54; old 4–5y 60/55 → 58/55; old 5–6y 63/57 → 61/56. 12-18m, 18-24m, 6-7y, 7-8y and hips added; UK/US removed and EU set to the printed single value (old 74/80, 86/92 pairs not printed).",
+ "checked": "2026-12",
+ "chartYear": "2026"
+}

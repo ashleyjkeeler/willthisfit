@@ -4846,7 +4846,9 @@
   "priority": 3,
   "stored_source": "tigerandbunny.co.uk",
   "lastVerified": "2026-03",
-  "status": "todo"
+  "status": "flagged",
+  "note": "No official site: .co.uk fails, .com is a domain-for-sale page.",
+  "checked": "2026-12-30"
  },
  {
   "id": "tinycottons-k",
@@ -4855,7 +4857,9 @@
   "priority": 3,
   "stored_source": "tinycottons.com",
   "lastVerified": "2026-03",
-  "status": "todo"
+  "status": "verified",
+  "note": "Verified from tinycottons.com/en-gb/pages/guia-de-tallas (KIDS 2Y–12Y, BABY 3M–24M, cm).",
+  "checked": "2026-12-30"
  },
  {
   "id": "tobias-k",
@@ -4864,7 +4868,9 @@
   "priority": 3,
   "stored_source": "tobiasandthebear.co.uk",
   "lastVerified": "2026-03",
-  "status": "todo"
+  "status": "flagged",
+  "note": "No official site: .co.uk parked, .com 'Store unavailable' (402).",
+  "checked": "2026-12-30"
  },
  {
   "id": "tobytiger-k",
@@ -4873,7 +4879,9 @@
   "priority": 3,
   "stored_source": "tobytiger.co.uk",
   "lastVerified": "2026-03",
-  "status": "todo"
+  "status": "verified",
+  "note": "Verified from tobytiger.co.uk/pages/size-guide (Tops chest/waist, Bottoms hip, 0-3m–7-8y).",
+  "checked": "2026-12-30"
  },
  {
   "id": "trotters-k",
@@ -4882,7 +4890,9 @@
   "priority": 3,
   "stored_source": "trotters.co.uk",
   "lastVerified": "2026-03",
-  "status": "todo"
+  "status": "verified",
+  "note": "Verified from trotters.co.uk/pages/childrens-clothing-size-guide (2 Y–12 Y, cm).",
+  "checked": "2026-12-30"
  },
  {
   "id": "tu-k",
@@ -4891,7 +4901,9 @@
   "priority": 3,
   "stored_source": "sainsburys.co.uk",
   "lastVerified": "2026-03",
-  "status": "todo"
+  "status": "verified",
+  "note": "Verified from Tu product-page Size Guide (Kids Full Body 9m–7y; Girls/Boys 8–18y).",
+  "checked": "2026-12-30"
  },
  {
   "id": "tuc-tuc-k",
@@ -4900,7 +4912,9 @@
   "priority": 3,
   "stored_source": "tuctuc.com",
   "lastVerified": "2026-03",
-  "status": "todo"
+  "status": "verified",
+  "note": "Verified from tuctuc.com/en-gb/pages/guia-de-tallas (Baby 6M–10Y, Kids 4–16Y).",
+  "checked": "2026-12-30"
  },
  {
   "id": "underarmour-k",
@@ -4909,7 +4923,9 @@
   "priority": 3,
   "stored_source": "underarmour.co.uk",
   "lastVerified": "2026-03",
-  "status": "todo"
+  "status": "verified",
+  "note": "Verified from underarmour.co.uk boys-tops/girls-tops charts (inches; cm tab has a YSM waist error).",
+  "checked": "2026-12-30"
  },
  {
   "id": "uniqlo-k",

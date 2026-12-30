@@ -1,0 +1,105 @@
+{
+ "id": "tinycottons-k",
+ "sources": [
+  {
+   "label": "Official Tinycottons size guide (KIDS and BABY tabs, cm)",
+   "url": "https://tinycottons.com/en-gb/pages/guia-de-tallas"
+  }
+ ],
+ "rows": [
+  {
+   "label": "3M",
+   "height": 62,
+   "chest": 43,
+   "waist": 43,
+   "hips": 42
+  },
+  {
+   "label": "6M",
+   "height": 68,
+   "chest": 45,
+   "waist": 45,
+   "hips": 45
+  },
+  {
+   "label": "9M",
+   "height": 74,
+   "chest": 47,
+   "waist": 46,
+   "hips": 47
+  },
+  {
+   "label": "12M",
+   "height": 80,
+   "chest": 49,
+   "waist": 48,
+   "hips": 50
+  },
+  {
+   "label": "18M",
+   "height": 86,
+   "chest": 50,
+   "waist": 50,
+   "hips": 51
+  },
+  {
+   "label": "24M",
+   "height": 92,
+   "chest": 52,
+   "waist": 50,
+   "hips": 53
+  },
+  {
+   "label": "2Y",
+   "height": 92,
+   "chest": 52,
+   "waist": 50,
+   "hips": 53
+  },
+  {
+   "label": "3Y",
+   "height": 98,
+   "chest": 54,
+   "waist": 52,
+   "hips": 56
+  },
+  {
+   "label": "4Y",
+   "height": 104,
+   "chest": 56,
+   "waist": 54,
+   "hips": 60
+  },
+  {
+   "label": "6Y",
+   "height": 116,
+   "chest": 60,
+   "waist": 56,
+   "hips": 64
+  },
+  {
+   "label": "8Y",
+   "height": 128,
+   "chest": 64,
+   "waist": 59,
+   "hips": 68
+  },
+  {
+   "label": "10Y",
+   "height": 140,
+   "chest": 71,
+   "waist": 62,
+   "hips": 77
+  },
+  {
+   "label": "12Y",
+   "height": 152,
+   "chest": 78,
+   "waist": 68,
+   "hips": 81
+  }
+ ],
+ "audit": "Stored /size-guide is 404; the guide is at /en-gb/pages/guia-de-tallas (Tinycottons' own KiwiSizing tables, cm selected). BABY tab 3M–24M and KIDS tab 2Y–12Y, each with one height, chest, waist, hip (and inseam, not stored). 24M and 2Y print identical figures (92/52/50/53); both kept. Old 1–2y 50/48 → 18M 50/50 or 24M 52/50; old 4y 56/52 → 56/54; old 6y 61/55 → 60/56; old 8y 67/59 → 64/59; old 10y 73/63 → 71/62; old 12y 79/67 → 78/68. Baby sizes 3M–24M, 3Y and hips added; old age-range rows (1–2y, 2–3y) replaced by the printed single sizes; UK/EU/US removed (not printed).",
+ "checked": "2026-12",
+ "chartYear": "2026"
+}

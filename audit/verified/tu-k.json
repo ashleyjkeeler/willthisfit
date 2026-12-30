@@ -1,0 +1,254 @@
+{
+ "id": "tu-k",
+ "sources": [
+  {
+   "label": "Official Tu product-page Size Guide (Kids Full Body; Girls; Boys), girls' T-shirt 7-pack",
+   "url": "https://tuclothing.sainsburys.co.uk/product/tuc148713226"
+  },
+  {
+   "label": "Same guide on a boys' rugby top",
+   "url": "https://tuclothing.sainsburys.co.uk/product/tuc148600731"
+  }
+ ],
+ "rows": [
+  {
+   "label": "9-12 mths",
+   "height": 80,
+   "chest": 50,
+   "waist": 48.5,
+   "hips": 50,
+   "altLabel": "9-12mths"
+  },
+  {
+   "label": "12-18 mths/1-1.5 yrs",
+   "height": 86,
+   "chest": 51,
+   "waist": 50,
+   "hips": 51.5,
+   "altLabel": "12-18mths/1yr-1.5yrs"
+  },
+  {
+   "label": "18-24 mths/1.5-2 yrs",
+   "height": 92,
+   "chest": 52.5,
+   "waist": 50.5,
+   "hips": 53,
+   "altLabel": "18mths-2yrs/1.5yrs-2yrs"
+  },
+  {
+   "label": "2-3 yrs",
+   "height": 99,
+   "chest": 53,
+   "waist": 53,
+   "hips": 56,
+   "altLabel": "3 yrs"
+  },
+  {
+   "label": "3-4 yrs",
+   "height": 104,
+   "chest": 56,
+   "waist": 53,
+   "hips": 61,
+   "altLabel": "4 yrs"
+  },
+  {
+   "label": "4-5 yrs",
+   "height": 109,
+   "chest": 58,
+   "waist": 56,
+   "hips": 61,
+   "altLabel": "5 yrs"
+  },
+  {
+   "label": "5-6 yrs",
+   "height": 117,
+   "chest": 61,
+   "waist": 56,
+   "hips": 64,
+   "altLabel": "6 yrs"
+  },
+  {
+   "label": "6-7 yrs",
+   "height": 122,
+   "chest": 64,
+   "waist": 56,
+   "hips": 66,
+   "altLabel": "7 yrs"
+  },
+  {
+   "label": "7-8 yrs (girls)",
+   "height": 128,
+   "chest": 64,
+   "waist": 58,
+   "hips": 70,
+   "altLabel": "8 yrs"
+  },
+  {
+   "label": "8-9 yrs (girls)",
+   "height": 134,
+   "chest": 67,
+   "waist": 59.5,
+   "hips": 73.5,
+   "altLabel": "9 yrs"
+  },
+  {
+   "label": "9-10 yrs (girls)",
+   "height": 140,
+   "chest": 71.5,
+   "waist": 61.5,
+   "hips": 77,
+   "altLabel": "10 yrs"
+  },
+  {
+   "label": "10-11 yrs (girls)",
+   "height": 146,
+   "chest": 74.5,
+   "waist": 63,
+   "hips": 80.5,
+   "altLabel": "11 yrs"
+  },
+  {
+   "label": "11-12 yrs (girls)",
+   "height": 152,
+   "chest": 78,
+   "waist": 65,
+   "hips": 84,
+   "altLabel": "12 yrs"
+  },
+  {
+   "label": "12-13 yrs (girls)",
+   "height": 158,
+   "chest": 80,
+   "waist": 66,
+   "hips": 86,
+   "altLabel": "13 yrs"
+  },
+  {
+   "label": "13-14 yrs (girls)",
+   "height": 164,
+   "chest": 82.5,
+   "waist": 67.5,
+   "hips": 88,
+   "altLabel": "14 yrs"
+  },
+  {
+   "label": "14-15 yrs (girls)",
+   "height": 166,
+   "chest": 84.5,
+   "waist": 68.5,
+   "hips": 90,
+   "altLabel": "15 yrs"
+  },
+  {
+   "label": "15-16 yrs (girls)",
+   "height": 166,
+   "chest": 87,
+   "waist": 69,
+   "hips": 92,
+   "altLabel": "16 yrs"
+  },
+  {
+   "label": "16-17 yrs (girls)",
+   "height": 170,
+   "chest": 88.5,
+   "waist": 70,
+   "altLabel": "17 yrs"
+  },
+  {
+   "label": "17-18 yrs (girls)",
+   "height": 176,
+   "chest": 90,
+   "waist": 71,
+   "altLabel": "18 yrs"
+  },
+  {
+   "label": "7-8 yrs (boys)",
+   "height": 128,
+   "chest": 64,
+   "waist": 59,
+   "hips": 68,
+   "altLabel": "8 yrs"
+  },
+  {
+   "label": "8-9 yrs (boys)",
+   "height": 134,
+   "chest": 67.5,
+   "waist": 61,
+   "hips": 71,
+   "altLabel": "9 yrs"
+  },
+  {
+   "label": "9-10 yrs (boys)",
+   "height": 140,
+   "chest": 71,
+   "waist": 63.5,
+   "hips": 74,
+   "altLabel": "10 yrs"
+  },
+  {
+   "label": "10-11 yrs (boys)",
+   "height": 146,
+   "chest": 74.5,
+   "waist": 65.5,
+   "hips": 77.5,
+   "altLabel": "11 yrs"
+  },
+  {
+   "label": "11-12 yrs (boys)",
+   "height": 152,
+   "chest": 78,
+   "waist": 68,
+   "hips": 81,
+   "altLabel": "12 yrs"
+  },
+  {
+   "label": "12-13 yrs (boys)",
+   "height": 158,
+   "chest": 83.5,
+   "waist": 70,
+   "hips": 85,
+   "altLabel": "13 yrs"
+  },
+  {
+   "label": "13-14 yrs (boys)",
+   "height": 164,
+   "chest": 86,
+   "waist": 73,
+   "hips": 89,
+   "altLabel": "14 yrs"
+  },
+  {
+   "label": "14-15 yrs (boys)",
+   "height": 170,
+   "chest": 88.5,
+   "waist": 74.5,
+   "hips": 91.5,
+   "altLabel": "15 yrs"
+  },
+  {
+   "label": "15-16 yrs (boys)",
+   "height": 176,
+   "chest": 91.5,
+   "waist": 76,
+   "hips": 94,
+   "altLabel": "16 yrs"
+  },
+  {
+   "label": "16-17 yrs (boys)",
+   "height": 178,
+   "chest": 97,
+   "waist": 82,
+   "altLabel": "17 yrs"
+  },
+  {
+   "label": "17-18 yrs (boys)",
+   "height": 180,
+   "chest": 102,
+   "waist": 88,
+   "altLabel": "18 yrs"
+  }
+ ],
+ "audit": "Stored sainsburys.co.uk/gol-ui/page/tu-size-guide is a 404 page; tuclothing.sainsburys.co.uk/size-guide gave 504 and /help/size-guide 404. The product-page 'Size Guide' (identical on a girls' and a boys' Tu product) has 'Kids Full Body' tables: All Kids 9 months–7 years (one table), then separate Girls and Boys tables 8–18 years; each row prints Size and Dual Size (e.g. '3 yrs' / '2-3 yrs'), height, chest, waist, hip, inside leg. No unit is printed in the tables; read as cm (heights 80–180, and the guide's own fit notes are in cm). Labels use the Dual Size, with the single size as altLabel. 17 and 18 yrs print no hip. Old 1–2y 50/51 → 18-24 mths 52.5/50.5; old 2–3y 53/52 → 53/53; old 3–4y 56/53 → 56/53; old 5–6y 61/55 → 61/56; old 7–8y 65/57 → girls 64/58, boys 64/59; old 9–10y 71/61 → girls 71.5/61.5, boys 71/63.5; old 11–12y 77/64 → girls 78/65, boys 78/68. 9-12 mths, 6-7 yrs, 8-18 yrs girls/boys, hips and single heights added; old height ranges and UK/EU/US removed (not printed). Fancy-dress table not used.",
+ "checked": "2026-12",
+ "chartYear": "2026"
+}

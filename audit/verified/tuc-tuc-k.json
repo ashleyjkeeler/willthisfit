@@ -1,0 +1,149 @@
+{
+ "id": "tuc-tuc-k",
+ "sources": [
+  {
+   "label": "Official tuc tuc Size Guide (UK site): Baby 6 months–10 years and Kids 4–16 years tables, cm",
+   "url": "https://www.tuctuc.com/en-gb/pages/guia-de-tallas"
+  }
+ ],
+ "rows": [
+  {
+   "label": "6M",
+   "height": [
+    63,
+    68
+   ],
+   "chest": 46,
+   "waist": 46
+  },
+  {
+   "label": "9M",
+   "height": [
+    69,
+    71
+   ],
+   "chest": 47,
+   "waist": 47
+  },
+  {
+   "label": "12M",
+   "height": [
+    72,
+    74
+   ],
+   "chest": 48,
+   "waist": 46
+  },
+  {
+   "label": "18M",
+   "height": [
+    75,
+    83
+   ],
+   "chest": 48,
+   "waist": 50
+  },
+  {
+   "label": "2Y",
+   "height": [
+    84,
+    92
+   ],
+   "chest": 52,
+   "waist": 50
+  },
+  {
+   "label": "3Y",
+   "height": [
+    93,
+    98
+   ],
+   "chest": 54,
+   "waist": 51.5
+  },
+  {
+   "label": "4Y",
+   "height": [
+    99,
+    104
+   ],
+   "chest": 56,
+   "waist": 53
+  },
+  {
+   "label": "5Y",
+   "height": [
+    105,
+    110
+   ],
+   "chest": 58,
+   "waist": 54
+  },
+  {
+   "label": "6Y",
+   "height": [
+    111,
+    116
+   ],
+   "chest": 60,
+   "waist": 56
+  },
+  {
+   "label": "7Y",
+   "height": [
+    117,
+    122
+   ],
+   "chest": 62,
+   "waist": 57.5
+  },
+  {
+   "label": "8Y",
+   "height": [
+    123,
+    128
+   ],
+   "chest": 64,
+   "waist": 59
+  },
+  {
+   "label": "10Y",
+   "height": [
+    129,
+    136
+   ],
+   "chest": 67.5,
+   "waist": 62
+  },
+  {
+   "label": "12Y",
+   "height": [
+    137,
+    144
+   ],
+   "chest": 71,
+   "waist": 64.5
+  },
+  {
+   "label": "14Y",
+   "height": [
+    145,
+    152
+   ],
+   "chest": 74,
+   "waist": 67
+  },
+  {
+   "label": "16Y",
+   "height": [
+    153,
+    160
+   ],
+   "chest": 77,
+   "waist": 69
+  }
+ ],
+ "audit": "Stored /en/size-guide redirects to a 404; the UK guide is /en-gb/pages/guia-de-tallas. 'BABY 6 MONTHS–10 YEARS' (6M–10Y) and 'KIDS 4–16 YEARS' (4Y–16Y) tables give height range (cm), chest and waist (cm; decimal commas converted); both print identical figures for 4Y–10Y. Rows are as printed: 12M waist 46 is below 9M's 47. The 'NEW BORN 0–24 MONTHS' table gives heights only (not stored). Old 6m 44/44 → 46/46; old 12m 48/48 → 48/46; old 18m 51/50 → 48/50; old 2y 53/51 → 52/50; old 3y 55/52 → 54/51.5; old 4y 57/53 → 56/53. Old 1m and 3m rows removed (no chest/waist published); 5Y–16Y added; height ranges replaced by printed ranges; UK/US/EU mapping removed (not printed).",
+ "checked": "2026-12",
+ "chartYear": "2026"
+}
